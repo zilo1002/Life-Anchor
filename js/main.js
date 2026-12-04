@@ -394,6 +394,76 @@ const bilingualContent = [
     {zh: "对自己温柔一点。", en: "Be gentle with yourself.", source: "心理学"}
 ];
 
+// ========== 出处（人物 / 作品）英译 ==========
+// 英文模式下，语录下方的出处也显示英文；没有对应译名的沿用中文原文。
+// 双语模式显示“中文 · English”。
+const sourceTranslations = {
+    "中国谚语": "Chinese Proverb",
+    "亚里士多德": "Aristotle",
+    "亨利·大卫·梭罗《瓦尔登湖》": "Henry David Thoreau, Walden",
+    "保罗·柯艾略《牧羊少年奇幻之旅》": "Paulo Coelho, The Alchemist",
+    "克尔凯郭尔": "Søren Kierkegaard",
+    "凯瑟琳·布恩": "Catherine Boon",
+    "刘禹锡": "Liu Yuxi",
+    "加缪": "Albert Camus",
+    "加缪《反抗者》": "Albert Camus, The Rebel",
+    "加缪《西西弗斯神话》": "Albert Camus, The Myth of Sisyphus",
+    "卡尔·罗杰斯": "Carl Rogers",
+    "哲学": "Philosophy",
+    "埃里克森": "Erik Erikson",
+    "塞涅卡": "Seneca",
+    "孔子": "Confucius",
+    "存在主义": "Existentialism",
+    "存在主义智慧": "Existential Wisdom",
+    "尼采": "Friedrich Nietzsche",
+    "康德": "Immanuel Kant",
+    "弗洛姆": "Erich Fromm",
+    "弗洛姆《逃避自由》": "Erich Fromm, Escape from Freedom",
+    "张爱玲": "Eileen Chang",
+    "彼得·德鲁克": "Peter Drucker",
+    "心理学": "Psychology",
+    "文学": "Literature",
+    "文学智慧": "Literary Wisdom",
+    "柏拉图": "Plato",
+    "海德格尔": "Martin Heidegger",
+    "海德格尔《存在与时间》": "Martin Heidegger, Being and Time",
+    "海明威": "Ernest Hemingway",
+    "海明威《老人与海》": "Ernest Hemingway, The Old Man and the Sea",
+    "王阳明龙场悟道": "Wang Yangming, Enlightenment at Longchang",
+    "生活智慧": "Life Wisdom",
+    "白居易": "Bai Juyi",
+    "禅宗": "Zen",
+    "禅宗语录": "Zen Sayings",
+    "福克纳": "William Faulkner",
+    "维克多·弗兰克尔《活出意义来》": "Viktor Frankl, Man's Search for Meaning",
+    "罗杰斯": "Carl Rogers",
+    "罗杰斯《成为一个人》": "Carl Rogers, On Becoming a Person",
+    "苏格拉底": "Socrates",
+    "荣格《红书》": "Carl Jung, The Red Book",
+    "萨特": "Jean-Paul Sartre",
+    "萨特《存在与虚无》": "Jean-Paul Sartre, Being and Nothingness",
+    "薇依": "Simone Weil",
+    "路易·费迪南·塞利纳": "Louis-Ferdinand Céline",
+    "阿德勒": "Alfred Adler",
+    "陆游": "Lu You",
+    "雅斯贝尔斯": "Karl Jaspers",
+    "马斯洛": "Abraham Maslow",
+    "鲁迅": "Lu Xun",
+    "黑塞": "Hermann Hesse",
+    "黑塞《德米安》": "Hermann Hesse, Demian",
+    "黑塞《悉达多》": "Hermann Hesse, Siddhartha"
+};
+
+// 按当前语言取出处文字：英文取译名，双语取“中文 · English”，中文取原文。
+function getSourceText(item) {
+    const zh = item.source || '';
+    if (!zh) return '';
+    const en = sourceTranslations[zh];
+    if (state.language === 'en') return en || zh;
+    if (state.language === 'both') return en ? zh + ' · ' + en : zh;
+    return zh;
+}
+
 // ========== 每日内容池逻辑 ==========
 function getDateSeed(date) {
     const year = date.getFullYear();
@@ -456,13 +526,13 @@ function getCurrentContent() {
     const unknownSource = uiText[getUILang()].unknownSource;
     switch(state.language) {
         case 'zh':
-            return dailyContent.map(item => ({ story: item.zh || item.en || '', source: item.source || unknownSource }));
+            return dailyContent.map(item => ({ story: item.zh || item.en || '', source: getSourceText(item) || unknownSource }));
         case 'en':
-            return dailyContent.map(item => ({ story: item.en || item.zh || '', source: item.source || unknownSource }));
+            return dailyContent.map(item => ({ story: item.en || item.zh || '', source: getSourceText(item) || unknownSource }));
         case 'both':
-            return dailyContent;
+            return dailyContent.map(item => ({ zh: item.zh, en: item.en, story: item.zh, source: getSourceText(item) || unknownSource }));
         default:
-            return dailyContent.map(item => ({ story: item.zh || item.en || '', source: item.source || unknownSource }));
+            return dailyContent.map(item => ({ story: item.zh || item.en || '', source: getSourceText(item) || unknownSource }));
     }
 }
 
