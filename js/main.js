@@ -3,6 +3,18 @@
    Main JavaScript
    ================================ */
 
+// Default language: respect the user's saved choice first; on first visit,
+// follow the browser language — non-Chinese browsers (i.e. overseas users)
+// get English by default, Chinese browsers get Chinese.
+function detectDefaultLanguage() {
+    try {
+        const lang = (navigator.language || navigator.userLanguage || 'zh').toLowerCase();
+        return lang.indexOf('zh') === 0 ? 'zh' : 'en';
+    } catch (e) {
+        return 'zh';
+    }
+}
+
 // State Management
 const state = {
     theme: localStorage.getItem('theme') || 'light',
@@ -14,7 +26,7 @@ const state = {
     dailyPool: [],
     touchStartX: 0,
     touchEndX: 0,
-    language: localStorage.getItem('language') || 'zh',
+    language: localStorage.getItem('language') || detectDefaultLanguage(),
     lastDate: null
 };
 
@@ -149,15 +161,119 @@ const sounds = {
     }
 };
 
+// Sound names in both languages ('both' mode uses the English chrome)
 const soundNames = {
-    water: '水滴声',
-    click: '轻柔点击',
-    'mechanical-red': '机械红轴',
-    'mechanical-blue': '机械青轴',
-    'mechanical-brown': '机械茶轴',
-    'mechanical-silent': '静音红轴',
-    bell: '风铃'
+    zh: {
+        water: '水滴声',
+        click: '轻柔点击',
+        'mechanical-red': '机械红轴',
+        'mechanical-blue': '机械青轴',
+        'mechanical-brown': '机械茶轴',
+        'mechanical-silent': '静音红轴',
+        bell: '风铃'
+    },
+    en: {
+        water: 'Water Drop',
+        click: 'Soft Click',
+        'mechanical-red': 'Red Switch',
+        'mechanical-blue': 'Blue Switch',
+        'mechanical-brown': 'Brown Switch',
+        'mechanical-silent': 'Silent Red Switch',
+        bell: 'Wind Chime'
+    }
 };
+
+// Page chrome text in both languages. The language menu only used to switch
+// the quotes — the title, buttons and hints stayed Chinese. Overseas users
+// defaulting to English need the whole page in English, so the chrome
+// follows the same language ('both' mode uses the English chrome).
+const uiText = {
+    zh: {
+        pageTitle: '活下去的理由 - Life Anchor',
+        description: '一个为迷失灵魂提供庇护的数字港湾。当你按下按钮的那一刻，网站用温暖的方式告诉你：你并不孤单，这个世界需要你。',
+        title: '活下去的理由',
+        footer: '人是被抛入世界的。但如何面对被抛入的状态，才是你真正的存在。',
+        closeHint: '点击任意处关闭',
+        prev: '上一条',
+        next: '下一条',
+        both: '上英文下中文',
+        soundLabel: '选择音效',
+        langLabel: '选择语言',
+        themeLabel: '切换主题',
+        anchorLabel: '按下这个按钮',
+        loading: '内容加载中...',
+        unknownSource: '未知来源'
+    },
+    en: {
+        pageTitle: 'Reasons to Live - Life Anchor',
+        description: 'A digital haven for lost souls. When you press the button, the site tells you warmly: you are not alone, the world needs you.',
+        title: 'Reasons to Live',
+        footer: 'Man is thrown into the world. But how you face being thrown is your true existence.',
+        closeHint: 'Click anywhere to close',
+        prev: 'Previous',
+        next: 'Next',
+        both: 'Bilingual',
+        soundLabel: 'Choose sound',
+        langLabel: 'Choose language',
+        themeLabel: 'Switch theme',
+        anchorLabel: 'Press this button',
+        loading: 'Loading...',
+        unknownSource: 'Unknown source'
+    }
+};
+
+// Chrome language: 'zh' stays Chinese, 'en' and 'both' use English chrome.
+function getUILang() {
+    return state.language === 'zh' ? 'zh' : 'en';
+}
+
+function getSoundName(key) {
+    const lang = getUILang();
+    return (soundNames[lang] && soundNames[lang][key]) || soundNames.zh[key] || key;
+}
+
+function applyUILanguage() {
+    const t = uiText[getUILang()];
+    document.documentElement.setAttribute('lang', getUILang() === 'zh' ? 'zh-CN' : 'en');
+    document.title = t.pageTitle;
+    const metaDesc = document.querySelector('meta[name="description"]');
+    if (metaDesc) metaDesc.setAttribute('content', t.description);
+
+    const titleEl = document.querySelector('.title');
+    if (titleEl) {
+        for (const node of titleEl.childNodes) {
+            if (node.nodeType === 3) { node.textContent = t.title; break; }
+        }
+    }
+    const footerEl = document.querySelector('.footer-quote');
+    if (footerEl) footerEl.textContent = t.footer;
+    const closeHintEl = document.querySelector('.close-hint');
+    if (closeHintEl) closeHintEl.textContent = t.closeHint;
+
+    if (soundBtn) soundBtn.setAttribute('aria-label', t.soundLabel);
+    if (langBtn) langBtn.setAttribute('aria-label', t.langLabel);
+    if (themeToggle) themeToggle.setAttribute('aria-label', t.themeLabel);
+    if (anchorButton) anchorButton.setAttribute('aria-label', t.anchorLabel);
+    if (soundLabel) soundLabel.textContent = getSoundName(state.currentSound);
+    document.querySelectorAll('.sound-option').forEach(opt => {
+        opt.textContent = getSoundName(opt.dataset.sound);
+    });
+    const bothOpt = document.querySelector('.lang-option[data-lang="both"]');
+    if (bothOpt) bothOpt.textContent = t.both;
+
+    if (navPrev) navPrev.setAttribute('aria-label', t.prev);
+    if (navNext) navNext.setAttribute('aria-label', t.next);
+    if (navPrevMobile) {
+        navPrevMobile.setAttribute('aria-label', t.prev);
+        const span = navPrevMobile.querySelector('span');
+        if (span) span.textContent = t.prev;
+    }
+    if (navNextMobile) {
+        navNextMobile.setAttribute('aria-label', t.next);
+        const span = navNextMobile.querySelector('span');
+        if (span) span.textContent = t.next;
+    }
+}
 
 const languageNames = {
     zh: '中文',
@@ -337,15 +453,16 @@ function getDailyPool() {
 
 function getCurrentContent() {
     const dailyContent = getDailyPool();
+    const unknownSource = uiText[getUILang()].unknownSource;
     switch(state.language) {
         case 'zh':
-            return dailyContent.map(item => ({ story: item.zh || item.en || '', source: item.source || '未知来源' }));
+            return dailyContent.map(item => ({ story: item.zh || item.en || '', source: item.source || unknownSource }));
         case 'en':
-            return dailyContent.map(item => ({ story: item.en || item.zh || '', source: item.source || 'Unknown' }));
+            return dailyContent.map(item => ({ story: item.en || item.zh || '', source: item.source || unknownSource }));
         case 'both':
             return dailyContent;
         default:
-            return dailyContent.map(item => ({ story: item.zh || item.en || '', source: item.source || '未知来源' }));
+            return dailyContent.map(item => ({ story: item.zh || item.en || '', source: item.source || unknownSource }));
     }
 }
 
@@ -377,7 +494,7 @@ function initTheme() {
 }
 
 function initSound() {
-    soundLabel.textContent = soundNames[state.currentSound];
+    soundLabel.textContent = getSoundName(state.currentSound);
     document.querySelectorAll('.sound-option').forEach(opt => {
         opt.classList.toggle('active', opt.dataset.sound === state.currentSound);
     });
@@ -388,6 +505,7 @@ function initLanguage() {
     document.querySelectorAll('.lang-option').forEach(opt => {
         opt.classList.toggle('active', opt.dataset.lang === state.language);
     });
+    applyUILanguage();
 }
 
 function setupThemeToggle() {
@@ -407,7 +525,7 @@ function setupSoundMenu() {
     document.querySelectorAll('.sound-option').forEach(opt => {
         opt.addEventListener('click', () => {
             state.currentSound = opt.dataset.sound;
-            soundLabel.textContent = soundNames[state.currentSound];
+            soundLabel.textContent = getSoundName(state.currentSound);
             localStorage.setItem('sound', state.currentSound);
             document.querySelectorAll('.sound-option').forEach(o => o.classList.remove('active'));
             opt.classList.add('active');
@@ -432,6 +550,7 @@ function setupLanguageMenu() {
             document.querySelectorAll('.lang-option').forEach(o => o.classList.remove('active'));
             opt.classList.add('active');
             langMenu.classList.remove('show');
+            applyUILanguage();
             if (state.activated) {
                 prepareContentPool();
                 showCurrentContent();
@@ -496,9 +615,9 @@ function showCurrentContent(direction = null) {
     if (state.language === 'both') {
         mainMessage.innerHTML = `<span class="zh-text">${content.zh || content.story || ''}</span><span class="en-text">${content.en || ''}</span>`;
     } else {
-        mainMessage.textContent = content.story || content.zh || content.en || '内容加载中...';
+        mainMessage.textContent = content.story || content.zh || content.en || uiText[getUILang()].loading;
     }
-    storySource.textContent = content.source || '未知来源';
+    storySource.textContent = content.source || uiText[getUILang()].unknownSource;
 }
 
 function navigateContent(direction) {
