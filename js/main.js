@@ -4,11 +4,13 @@
    ================================ */
 
 // Default language: respect the user's saved choice first; on first visit,
-// follow the browser language — non-Chinese browsers (i.e. overseas users)
-// get English by default, Chinese browsers get Chinese.
+// follow the browser language — Traditional-Chinese browsers (zh-TW / zh-HK
+// / zh-MO) get Traditional, other Chinese browsers get Simplified, and
+// non-Chinese browsers (i.e. overseas users) get English by default.
 function detectDefaultLanguage() {
     try {
         const lang = (navigator.language || navigator.userLanguage || 'zh').toLowerCase();
+        if (lang.indexOf('zh-tw') === 0 || lang.indexOf('zh-hk') === 0 || lang.indexOf('zh-mo') === 0 || lang.indexOf('hant') !== -1) return 'hant';
         return lang.indexOf('zh') === 0 ? 'zh' : 'en';
     } catch (e) {
         return 'zh';
@@ -161,7 +163,7 @@ const sounds = {
     }
 };
 
-// Sound names in both languages ('both' mode uses the English chrome)
+// Sound names in all languages ('both' mode uses the English chrome)
 const soundNames = {
     zh: {
         water: '水滴声',
@@ -171,6 +173,15 @@ const soundNames = {
         'mechanical-brown': '机械茶轴',
         'mechanical-silent': '静音红轴',
         bell: '风铃'
+    },
+    hant: {
+        water: '水滴聲',
+        click: '輕柔點擊',
+        'mechanical-red': '機械紅軸',
+        'mechanical-blue': '機械青軸',
+        'mechanical-brown': '機械茶軸',
+        'mechanical-silent': '靜音紅軸',
+        bell: '風鈴'
     },
     en: {
         water: 'Water Drop',
@@ -183,7 +194,7 @@ const soundNames = {
     }
 };
 
-// Page chrome text in both languages. The language menu only used to switch
+// Page chrome text in all languages. The language menu only used to switch
 // the quotes — the title, buttons and hints stayed Chinese. Overseas users
 // defaulting to English need the whole page in English, so the chrome
 // follows the same language ('both' mode uses the English chrome).
@@ -204,6 +215,22 @@ const uiText = {
         loading: '内容加载中...',
         unknownSource: '未知来源'
     },
+    hant: {
+        pageTitle: '活下去的理由 - Life Anchor',
+        description: '一個為迷失靈魂提供庇護的數字港灣。當你按下按鈕的那一刻，網站用溫暖的方式告訴你：你並不孤單，這個世界需要你。',
+        title: '活下去的理由',
+        footer: '人是被拋入世界的。但如何面對被拋入的狀態，才是你真正的存在。',
+        closeHint: '點擊任意處關閉',
+        prev: '上一條',
+        next: '下一條',
+        both: '上英文下中文',
+        soundLabel: '選擇音效',
+        langLabel: '選擇語言',
+        themeLabel: '切換主題',
+        anchorLabel: '按下這個按鈕',
+        loading: '內容加載中...',
+        unknownSource: '未知來源'
+    },
     en: {
         pageTitle: 'Reasons to Live - Life Anchor',
         description: 'A digital haven for lost souls. When you press the button, the site tells you warmly: you are not alone, the world needs you.',
@@ -222,9 +249,12 @@ const uiText = {
     }
 };
 
-// Chrome language: 'zh' stays Chinese, 'en' and 'both' use English chrome.
+// Chrome language: 'zh' stays Simplified, 'hant' uses Traditional,
+// 'en' and 'both' use English chrome.
 function getUILang() {
-    return state.language === 'zh' ? 'zh' : 'en';
+    if (state.language === 'zh') return 'zh';
+    if (state.language === 'hant') return 'hant';
+    return 'en';
 }
 
 function getSoundName(key) {
@@ -234,7 +264,8 @@ function getSoundName(key) {
 
 function applyUILanguage() {
     const t = uiText[getUILang()];
-    document.documentElement.setAttribute('lang', getUILang() === 'zh' ? 'zh-CN' : 'en');
+    const htmlLang = getUILang() === 'zh' ? 'zh-CN' : (getUILang() === 'hant' ? 'zh-Hant' : 'en');
+    document.documentElement.setAttribute('lang', htmlLang);
     document.title = t.pageTitle;
     const metaDesc = document.querySelector('meta[name="description"]');
     if (metaDesc) metaDesc.setAttribute('content', t.description);
@@ -277,11 +308,12 @@ function applyUILanguage() {
 
 const languageNames = {
     zh: '中文',
+    hant: '繁體中文',
     en: 'English',
     both: '双语'
 };
 
-// ========== 双语内容库 ==========
+// ========== 内容库（简体 / 繁體 / English） ==========
 const bilingualContent = [
     {zh: "存在不是一种状态，而是一种选择。每时每刻，我们都在选择成为什么样的人。", en: "Existence is not a state, but a choice. Every moment, we choose who we become.", source: "萨特《存在与虚无》"},
     {zh: "人是被抛入世界的。但如何面对被抛入的状态，才是你真正的存在。", en: "Man is thrown into the world. But how you face being thrown is your true existence.", source: "海德格尔《存在与时间》"},
@@ -391,7 +423,18 @@ const bilingualContent = [
     {zh: "自由是一个可怕的概念。但它也是最美丽的礼物。", en: "Freedom is a terrifying concept. But it is also the most beautiful gift.", source: "萨特"},
     {zh: "因为懂得，所以慈悲。你懂得自己的痛苦，这是慈悲的开始。", en: "Because we understand, we are compassionate. You understand your pain; this is the beginning of compassion.", source: "张爱玲"},
     {zh: "温柔是最大的力量。", en: "Gentleness is the greatest strength.", source: "文学"},
-    {zh: "对自己温柔一点。", en: "Be gentle with yourself.", source: "心理学"}
+    {zh: "对自己温柔一点。", en: "Be gentle with yourself.", source: "心理学"},
+    // ---- 2026-12-04 上新：存在主义 / 生存哲学（10 句，简 / 繁 / 英）----
+    {zh: "生命只能向后理解，但必须向前度过。", en: "Life can only be understood backwards; but it must be lived forwards.", hant: "生命只能向後理解，但必須向前度過。", source: "克尔凯郭尔《日记》"},
+    {zh: "知道为什么而活的人，便能忍受任何一种生活。", en: "He who has a why to live for can bear almost any how.", hant: "知道為什麼而活的人，便能忍受任何一種生活。", source: "尼采《偶像的黄昏》"},
+    {zh: "自由不是想做什么就做什么，而是能够超越既定，走向开放的未来。", en: "To be free is not to have the power to do anything you like; it is to be able to surpass the given toward an open future.", hant: "自由不是想做什麼就做什麼，而是能夠超越既定，走向開放的未來。", source: "西蒙·波伏瓦《模棱两可的伦理》"},
+    {zh: "一切都可以从一个人身上夺走，除了最后一样自由——在任何境遇中选择自己态度的自由，选择自己道路的自由。", en: "Everything can be taken from a man but one thing: the last of the human freedoms — to choose one's attitude in any given set of circumstances, to choose one's own way.", hant: "一切都可以從一個人身上奪走，除了最後一樣自由——在任何境遇中選擇自己態度的自由，選擇自己道路的自由。", source: "维克多·弗兰克尔《活出意义来》"},
+    {zh: "曾经尝试过，曾经失败过，没关系。再试一次，再失败一次，失败得更好。", en: "Ever tried. Ever failed. No matter. Try again. Fail again. Fail better.", hant: "曾經嘗試過，曾經失敗過，沒關係。再試一次，再失敗一次，失敗得更好。", source: "塞缪尔·贝克特《最坏的打算》"},
+    {zh: "迈出新的一步，说出新的话，是人们最害怕的事。", en: "Taking a new step, uttering a new word is what people fear most.", hant: "邁出新的一步，說出新的話，是人們最害怕的事。", source: "陀思妥耶夫斯基《罪与罚》"},
+    {zh: "因为我们在世界之中，我们注定要追寻意义；我们所做、所说的每一件事，都会在历史中获得一个名字。", en: "Because we are in the world, we are condemned to meaning, and we cannot do or say anything without its acquiring a name in history.", hant: "因為我們在世界之中，我們注定要追尋意義；我們所做、所說的每一件事，都會在歷史中獲得一個名字。", source: "梅洛-庞蒂《知觉现象学》"},
+    {zh: "一切真正的生命，都是相遇。", en: "All real living is meeting.", hant: "一切真正的生命，都是相遇。", source: "马丁·布伯《我与你》"},
+    {zh: "如果你一直追问幸福是什么，你就永远不会幸福；如果你一直在寻找生命的意义，你就永远无法生活。", en: "You will never be happy if you continue to search for what happiness consists of. You will never live if you are looking for the meaning of life.", hant: "如果你一直追問幸福是什麼，你就永遠不會幸福；如果你一直在尋找生命的意義，你就永遠無法生活。", source: "加缪《青年习作》"},
+    {zh: "我们不知道自己想要什么，可我们要为自己是什么负责——这就是事实。", en: "We do not know what we want and yet we are responsible for what we are — that is the fact.", hant: "我們不知道自己想要什麼，可我們要為自己是什麼負責——這就是事實。", source: "萨特《存在与虚无》"}
 ];
 
 // ========== 出处（人物 / 作品）英译 ==========
@@ -451,7 +494,82 @@ const sourceTranslations = {
     "鲁迅": "Lu Xun",
     "黑塞": "Hermann Hesse",
     "黑塞《德米安》": "Hermann Hesse, Demian",
-    "黑塞《悉达多》": "Hermann Hesse, Siddhartha"
+    "黑塞《悉达多》": "Hermann Hesse, Siddhartha",
+    "克尔凯郭尔《日记》": "Søren Kierkegaard, Journals",
+    "尼采《偶像的黄昏》": "Friedrich Nietzsche, Twilight of the Idols",
+    "西蒙·波伏瓦《模棱两可的伦理》": "Simone de Beauvoir, The Ethics of Ambiguity",
+    "塞缪尔·贝克特《最坏的打算》": "Samuel Beckett, Worstward Ho",
+    "陀思妥耶夫斯基《罪与罚》": "Fyodor Dostoevsky, Crime and Punishment",
+    "梅洛-庞蒂《知觉现象学》": "Maurice Merleau-Ponty, Phenomenology of Perception",
+    "马丁·布伯《我与你》": "Martin Buber, I and Thou",
+    "加缪《青年习作》": "Albert Camus, Youthful Writings"
+};
+
+// ========== 出处（人物 / 作品）繁体 ==========
+// 繁體模式下，语录下方的出处也显示繁體；没有对应译名的沿用原文。
+const sourceHantTranslations = {
+    "中国谚语": "中國諺語",
+    "亚里士多德": "亞里士多德",
+    "亨利·大卫·梭罗《瓦尔登湖》": "亨利·大衛·梭羅《瓦爾登湖》",
+    "保罗·柯艾略《牧羊少年奇幻之旅》": "保羅·柯艾略《牧羊少年奇幻之旅》",
+    "克尔凯郭尔": "克爾凱郭爾",
+    "凯瑟琳·布恩": "凱瑟琳·布恩",
+    "刘禹锡": "劉禹錫",
+    "加缪": "加繆",
+    "加缪《反抗者》": "加繆《反抗者》",
+    "加缪《西西弗斯神话》": "加繆《西西弗斯神話》",
+    "卡尔·罗杰斯": "卡爾·羅傑斯",
+    "哲学": "哲學",
+    "埃里克森": "埃里克森",
+    "塞涅卡": "塞涅卡",
+    "孔子": "孔子",
+    "存在主义": "存在主義",
+    "存在主义智慧": "存在主義智慧",
+    "尼采": "尼采",
+    "康德": "康德",
+    "弗洛姆": "弗洛姆",
+    "弗洛姆《逃避自由》": "弗洛姆《逃避自由》",
+    "张爱玲": "張愛玲",
+    "彼得·德鲁克": "彼得·德魯克",
+    "心理学": "心理學",
+    "文学": "文學",
+    "文学智慧": "文學智慧",
+    "柏拉图": "柏拉圖",
+    "海德格尔": "海德格爾",
+    "海德格尔《存在与时间》": "海德格爾《存在與時間》",
+    "海明威": "海明威",
+    "海明威《老人与海》": "海明威《老人與海》",
+    "王阳明龙场悟道": "王陽明龍場悟道",
+    "生活智慧": "生活智慧",
+    "白居易": "白居易",
+    "禅宗": "禪宗",
+    "禅宗语录": "禪宗語錄",
+    "福克纳": "福克納",
+    "维克多·弗兰克尔《活出意义来》": "維克多·弗蘭克爾《活出意義來》",
+    "罗杰斯": "羅傑斯",
+    "罗杰斯《成为一个人》": "羅傑斯《成為一個人》",
+    "苏格拉底": "蘇格拉底",
+    "荣格《红书》": "榮格《紅書》",
+    "萨特": "薩特",
+    "萨特《存在与虚无》": "薩特《存在與虛無》",
+    "薇依": "薇依",
+    "路易·费迪南·塞利纳": "路易·費迪南·塞利納",
+    "阿德勒": "阿德勒",
+    "陆游": "陸游",
+    "雅斯贝尔斯": "雅斯貝爾斯",
+    "马斯洛": "馬斯洛",
+    "鲁迅": "魯迅",
+    "黑塞": "黑塞",
+    "黑塞《德米安》": "黑塞《德米安》",
+    "黑塞《悉达多》": "黑塞《悉達多》",
+    "克尔凯郭尔《日记》": "克爾凱郭爾《日記》",
+    "尼采《偶像的黄昏》": "尼采《偶像的黃昏》",
+    "西蒙·波伏瓦《模棱两可的伦理》": "西蒙·波伏瓦《模棱兩可的倫理》",
+    "塞缪尔·贝克特《最坏的打算》": "塞繆爾·貝克特《最壞的打算》",
+    "陀思妥耶夫斯基《罪与罚》": "陀思妥耶夫斯基《罪與罰》",
+    "梅洛-庞蒂《知觉现象学》": "梅洛-龐蒂《知覺現象學》",
+    "马丁·布伯《我与你》": "馬丁·布伯《我與你》",
+    "加缪《青年习作》": "加繆《青年習作》"
 };
 
 // 按当前语言取出处文字：英文取译名，双语取“中文 · English”，中文取原文。
@@ -461,6 +579,7 @@ function getSourceText(item) {
     const en = sourceTranslations[zh];
     if (state.language === 'en') return en || zh;
     if (state.language === 'both') return en ? zh + ' · ' + en : zh;
+    if (state.language === 'hant') return sourceHantTranslations[zh] || zh;
     return zh;
 }
 
@@ -527,6 +646,10 @@ function getCurrentContent() {
     switch(state.language) {
         case 'zh':
             return dailyContent.map(item => ({ story: item.zh || item.en || '', source: getSourceText(item) || unknownSource }));
+        case 'hant':
+            // New items carry a hant text; older ones fall back to Simplified
+            // until they get a Traditional version in a later update.
+            return dailyContent.map(item => ({ story: item.hant || item.zh || item.en || '', source: getSourceText(item) || unknownSource }));
         case 'en':
             return dailyContent.map(item => ({ story: item.en || item.zh || '', source: getSourceText(item) || unknownSource }));
         case 'both':
