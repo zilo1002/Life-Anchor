@@ -434,7 +434,18 @@ const bilingualContent = [
     {zh: "因为我们在世界之中，我们注定要追寻意义；我们所做、所说的每一件事，都会在历史中获得一个名字。", en: "Because we are in the world, we are condemned to meaning, and we cannot do or say anything without its acquiring a name in history.", hant: "因為我們在世界之中，我們注定要追尋意義；我們所做、所說的每一件事，都會在歷史中獲得一個名字。", source: "梅洛-庞蒂《知觉现象学》"},
     {zh: "一切真正的生命，都是相遇。", en: "All real living is meeting.", hant: "一切真正的生命，都是相遇。", source: "马丁·布伯《我与你》"},
     {zh: "如果你一直追问幸福是什么，你就永远不会幸福；如果你一直在寻找生命的意义，你就永远无法生活。", en: "You will never be happy if you continue to search for what happiness consists of. You will never live if you are looking for the meaning of life.", hant: "如果你一直追問幸福是什麼，你就永遠不會幸福；如果你一直在尋找生命的意義，你就永遠無法生活。", source: "加缪《青年习作》"},
-    {zh: "我们不知道自己想要什么，可我们要为自己是什么负责——这就是事实。", en: "We do not know what we want and yet we are responsible for what we are — that is the fact.", hant: "我們不知道自己想要什麼，可我們要為自己是什麼負責——這就是事實。", source: "萨特《存在与虚无》"}
+    {zh: "我们不知道自己想要什么，可我们要为自己是什么负责——这就是事实。", en: "We do not know what we want and yet we are responsible for what we are — that is the fact.", hant: "我們不知道自己想要什麼，可我們要為自己是什麼負責——這就是事實。", source: "萨特《存在与虚无》"},
+    // ---- 2026-12-05 上新：存在主义 / 生存哲学（10 句，简 / 繁 / 英）----
+    {zh: "最关键的是找到一个对我而言为真的真理，找到一个我愿意为之生、为之死的信念。", en: "The crucial thing is to find a truth which is truth for me, to find the idea for which I am willing to live and die.", hant: "最關鍵的是找到一個對我而言為真的真理，找到一個我願意為之生、為之死的信念。", source: "克尔凯郭尔《日记》"},
+    {zh: "人不是别的，正是他自己造就的。", en: "Man is nothing else but that which he makes of himself.", hant: "人不是別的，正是他自己造就的。", source: "萨特《存在主义是一种人道主义》"},
+    {zh: "我们必须想象，西西弗斯是幸福的。", en: "One must imagine Sisyphus happy.", hant: "我們必須想像，西西弗斯是幸福的。", source: "加缪《西西弗斯神话》"},
+    {zh: "人注定是自由的。", en: "Man is condemned to be free.", hant: "人注定是自由的。", source: "萨特《存在主义是一种人道主义》"},
+    {zh: "杀不死我的，终将使我更强大。", en: "What does not kill me, makes me stronger.", hant: "殺不死我的，終將使我更強大。", source: "尼采《偶像的黄昏》"},
+    {zh: "当我们再也无法改变处境时，我们就被要求改变自己。", en: "When we are no longer able to change a situation, we are challenged to change ourselves.", hant: "當我們再也無法改變處境時，我們就被要求改變自己。", source: "维克多·弗兰克尔《活出意义来》"},
+    {zh: "一个人的生命之所以有价值，是因为他以爱、友谊、义愤与同情，赋予他人的生命以价值。", en: "One's life has value so long as one attributes value to the life of others, by means of love, friendship, indignation and compassion.", hant: "一個人的生命之所以有價值，是因為他以愛、友誼、義憤與同情，賦予他人的生命以價值。", source: "西蒙·波伏瓦《衰老》"},
+    {zh: "可能性高于现实性。", en: "Higher than actuality stands possibility.", hant: "可能性高於現實性。", source: "海德格尔《存在与时间》"},
+    {zh: "人类存在的奥秘，不在于仅仅活着，而在于找到活着的理由。", en: "The mystery of human existence lies not in just staying alive, but in finding something to live for.", hant: "人類存在的奧秘，不在於僅僅活著，而在於找到活著的理由。", source: "陀思妥耶夫斯基《卡拉马佐夫兄弟》"},
+    {zh: "我走不下去了。我还要走下去。", en: "I can't go on. I'll go on.", hant: "我走不下去了。我還要走下去。", source: "塞缪尔·贝克特《无名者》"}
 ];
 
 // ========== 出处（人物 / 作品）英译 ==========
@@ -502,7 +513,11 @@ const sourceTranslations = {
     "陀思妥耶夫斯基《罪与罚》": "Fyodor Dostoevsky, Crime and Punishment",
     "梅洛-庞蒂《知觉现象学》": "Maurice Merleau-Ponty, Phenomenology of Perception",
     "马丁·布伯《我与你》": "Martin Buber, I and Thou",
-    "加缪《青年习作》": "Albert Camus, Youthful Writings"
+    "加缪《青年习作》": "Albert Camus, Youthful Writings",
+    "萨特《存在主义是一种人道主义》": "Jean-Paul Sartre, Existentialism Is a Humanism",
+    "西蒙·波伏瓦《衰老》": "Simone de Beauvoir, The Coming of Age",
+    "塞缪尔·贝克特《无名者》": "Samuel Beckett, The Unnamable",
+    "陀思妥耶夫斯基《卡拉马佐夫兄弟》": "Fyodor Dostoevsky, The Brothers Karamazov"
 };
 
 // ========== 出处（人物 / 作品）繁体 ==========
@@ -569,7 +584,11 @@ const sourceHantTranslations = {
     "陀思妥耶夫斯基《罪与罚》": "陀思妥耶夫斯基《罪與罰》",
     "梅洛-庞蒂《知觉现象学》": "梅洛-龐蒂《知覺現象學》",
     "马丁·布伯《我与你》": "馬丁·布伯《我與你》",
-    "加缪《青年习作》": "加繆《青年習作》"
+    "加缪《青年习作》": "加繆《青年習作》",
+    "萨特《存在主义是一种人道主义》": "薩特《存在主義是一種人道主義》",
+    "西蒙·波伏瓦《衰老》": "西蒙·波伏瓦《衰老》",
+    "塞缪尔·贝克特《无名者》": "塞繆爾·貝克特《無名者》",
+    "陀思妥耶夫斯基《卡拉马佐夫兄弟》": "陀思妥耶夫斯基《卡拉馬佐夫兄弟》"
 };
 
 // 按当前语言取出处文字：英文取译名，双语取“中文 · English”，中文取原文。
