@@ -445,7 +445,18 @@ const bilingualContent = [
     {zh: "一个人的生命之所以有价值，是因为他以爱、友谊、义愤与同情，赋予他人的生命以价值。", en: "One's life has value so long as one attributes value to the life of others, by means of love, friendship, indignation and compassion.", hant: "一個人的生命之所以有價值，是因為他以愛、友誼、義憤與同情，賦予他人的生命以價值。", source: "西蒙·波伏瓦《衰老》"},
     {zh: "可能性高于现实性。", en: "Higher than actuality stands possibility.", hant: "可能性高於現實性。", source: "海德格尔《存在与时间》"},
     {zh: "人类存在的奥秘，不在于仅仅活着，而在于找到活着的理由。", en: "The mystery of human existence lies not in just staying alive, but in finding something to live for.", hant: "人類存在的奧秘，不在於僅僅活著，而在於找到活著的理由。", source: "陀思妥耶夫斯基《卡拉马佐夫兄弟》"},
-    {zh: "我走不下去了。我还要走下去。", en: "I can't go on. I'll go on.", hant: "我走不下去了。我還要走下去。", source: "塞缪尔·贝克特《无名者》"}
+    {zh: "我走不下去了。我还要走下去。", en: "I can't go on. I'll go on.", hant: "我走不下去了。我還要走下去。", source: "塞缪尔·贝克特《无名者》"},
+    // ---- 2026-12-07 上新：存在主义 / 生存哲学（10 句，简 / 繁 / 英）----
+    {zh: "人必须心中仍有混沌，才能诞生一颗会跳舞的星星。", en: "One must still have chaos in oneself to be able to give birth to a dancing star.", hant: "人必須心中仍有混沌，才能誕生一顆會跳舞的星星。", source: "尼采《查拉图斯特拉如是说》"},
+    {zh: "专注是最稀有、最纯粹的慷慨。", en: "Attention is the rarest and purest form of generosity.", hant: "專注是最稀有、最純粹的慷慨。", source: "薇依"},
+    {zh: "怀疑不是信仰的对立面，而是信仰的一部分。", en: "Doubt is not the opposite of faith; it is an element of faith.", hant: "懷疑不是信仰的對立面，而是信仰的一部分。", source: "保罗·蒂利希《信仰的动力》"},
+    {zh: "人不是万物的主宰，而是存在的守护者。", en: "The human being is not the lord of beings, but the shepherd of Being.", hant: "人不是萬物的主宰，而是存在的守護者。", source: "海德格尔《论人道主义》"},
+    {zh: "守护内心的自由、走向内心未知的新疆域，比昂首挺立地捍卫外在的自由，更需要勇气。", en: "It requires greater courage to preserve inner freedom, to move on in one's inward journey into new realms, than to stand defiantly for outer freedom.", hant: "守護內心的自由、走向內心未知的新疆域，比昂首挺立地捍衛外在的自由，更需要勇氣。", source: "罗洛·梅《寻找自我的人》"},
+    {zh: "身体不是一件东西，而是一种处境。", en: "The body is not a thing, it is a situation.", hant: "身體不是一件東西，而是一種處境。", source: "西蒙·波伏瓦《第二性》"},
+    {zh: "最大的危险，是悄无声息地失去自我。", en: "The greatest danger, that of losing one's own self, may pass off as quietly as if it were nothing.", hant: "最大的危險，是悄無聲息地失去自我。", source: "克尔凯郭尔《致死的疾病》"},
+    {zh: "与孩子在一起，心灵会得到疗愈。", en: "The soul is healed by being with children.", hant: "與孩子在一起，心靈會得到療癒。", source: "陀思妥耶夫斯基《白痴》"},
+    {zh: "成为你自己。", en: "Become who you are.", hant: "成為你自己。", source: "尼采《快乐的科学》"},
+    {zh: "人的生命，在绝望的另一边才真正开始。", en: "Human life begins on the far side of despair.", hant: "人的生命，在絕望的另一邊才真正開始。", source: "萨特《苍蝇》"}
 ];
 
 // ========== 出处（人物 / 作品）英译 ==========
@@ -517,7 +528,16 @@ const sourceTranslations = {
     "萨特《存在主义是一种人道主义》": "Jean-Paul Sartre, Existentialism Is a Humanism",
     "西蒙·波伏瓦《衰老》": "Simone de Beauvoir, The Coming of Age",
     "塞缪尔·贝克特《无名者》": "Samuel Beckett, The Unnamable",
-    "陀思妥耶夫斯基《卡拉马佐夫兄弟》": "Fyodor Dostoevsky, The Brothers Karamazov"
+    "陀思妥耶夫斯基《卡拉马佐夫兄弟》": "Fyodor Dostoevsky, The Brothers Karamazov",
+    "尼采《查拉图斯特拉如是说》": "Friedrich Nietzsche, Thus Spoke Zarathustra",
+    "保罗·蒂利希《信仰的动力》": "Paul Tillich, Dynamics of Faith",
+    "海德格尔《论人道主义》": "Martin Heidegger, Letter on Humanism",
+    "罗洛·梅《寻找自我的人》": "Rollo May, Man's Search for Himself",
+    "西蒙·波伏瓦《第二性》": "Simone de Beauvoir, The Second Sex",
+    "克尔凯郭尔《致死的疾病》": "Søren Kierkegaard, The Sickness Unto Death",
+    "陀思妥耶夫斯基《白痴》": "Fyodor Dostoevsky, The Idiot",
+    "尼采《快乐的科学》": "Friedrich Nietzsche, The Gay Science",
+    "萨特《苍蝇》": "Jean-Paul Sartre, The Flies"
 };
 
 // ========== 出处（人物 / 作品）繁体 ==========
@@ -588,7 +608,16 @@ const sourceHantTranslations = {
     "萨特《存在主义是一种人道主义》": "薩特《存在主義是一種人道主義》",
     "西蒙·波伏瓦《衰老》": "西蒙·波伏瓦《衰老》",
     "塞缪尔·贝克特《无名者》": "塞繆爾·貝克特《無名者》",
-    "陀思妥耶夫斯基《卡拉马佐夫兄弟》": "陀思妥耶夫斯基《卡拉馬佐夫兄弟》"
+    "陀思妥耶夫斯基《卡拉马佐夫兄弟》": "陀思妥耶夫斯基《卡拉馬佐夫兄弟》",
+    "尼采《查拉图斯特拉如是说》": "尼采《查拉圖斯特拉如是說》",
+    "保罗·蒂利希《信仰的动力》": "保羅·蒂利希《信仰的動力》",
+    "海德格尔《论人道主义》": "海德格爾《論人道主義》",
+    "罗洛·梅《寻找自我的人》": "羅洛·梅《尋找自我的人》",
+    "西蒙·波伏瓦《第二性》": "西蒙·波伏瓦《第二性》",
+    "克尔凯郭尔《致死的疾病》": "克爾凱郭爾《致死的疾病》",
+    "陀思妥耶夫斯基《白痴》": "陀思妥耶夫斯基《白痴》",
+    "尼采《快乐的科学》": "尼采《快樂的科學》",
+    "萨特《苍蝇》": "薩特《蒼蠅》"
 };
 
 // 按当前语言取出处文字：英文取译名，双语取“中文 · English”，中文取原文。
