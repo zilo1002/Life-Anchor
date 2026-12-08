@@ -671,9 +671,24 @@ function seededShuffle(array, seed) {
     return result;
 }
 
+// 真随机洗牌：每次重新打开窗口时用，把当天这 50 句的顺序打乱。
+function shuffleRandom(array) {
+    const result = [...array];
+    for (let i = result.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [result[i], result[j]] = [result[j], result[i]];
+    }
+    return result;
+}
+
 function getDailyPool() {
     const today = new Date();
     const dateString = `${today.getFullYear()}-${today.getMonth() + 1}-${today.getDate()}`;
+
+    // 同一次打开内顺序固定：切语言、上下条翻页都不重新洗牌。
+    if (state.dailyPool && state.dailyPool.length > 0 && state.lastDate === dateString) {
+        return state.dailyPool;
+    }
 
     // 始终验证缓存数据有效性
     const saved = localStorage.getItem('dailyPool');
@@ -684,7 +699,16 @@ function getDailyPool() {
             const parsed = JSON.parse(saved);
             // 验证数据格式是否正确（包含必要字段）
             if (Array.isArray(parsed) && parsed.length > 0 && parsed[0].zh && parsed[0].source) {
-                state.dailyPool = parsed;
+                // 每次重新打开窗口，都把今天这 50 句重新洗一次牌：
+                // 牌还是同一副（当天这 50 句不变），只是顺序每次都不同。
+                state.dailyPool = shuffleRandom(parsed);
+                state.lastDate = dateString;
+                try {
+                    localStorage.setItem('lastDate', dateString);
+                    localStorage.setItem('dailyPool', JSON.stringify(state.dailyPool));
+                } catch (e) {
+                    console.warn('无法保存到localStorage');
+                }
                 return state.dailyPool;
             }
         } catch (e) {
@@ -692,11 +716,12 @@ function getDailyPool() {
         }
     }
 
-    // 生成新的每日池
+    // 生成新的每日池（日期种子决定当天是哪 50 句，全天同一副牌）
     state.lastDate = dateString;
     const seed = getDateSeed(today);
     const shuffled = seededShuffle(bilingualContent, seed);
-    state.dailyPool = shuffled.slice(0, Math.min(50, shuffled.length));
+    // 当天第一次打开也洗一次：第一次看到的顺序也是随机的
+    state.dailyPool = shuffleRandom(shuffled.slice(0, Math.min(50, shuffled.length)));
 
     // 保存到localStorage
     try {
