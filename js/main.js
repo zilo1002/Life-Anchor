@@ -456,7 +456,18 @@ const bilingualContent = [
     {zh: "最大的危险，是悄无声息地失去自我。", en: "The greatest danger, that of losing one's own self, may pass off as quietly as if it were nothing.", hant: "最大的危險，是悄無聲息地失去自我。", source: "克尔凯郭尔《致死的疾病》"},
     {zh: "与孩子在一起，心灵会得到疗愈。", en: "The soul is healed by being with children.", hant: "與孩子在一起，心靈會得到療癒。", source: "陀思妥耶夫斯基《白痴》"},
     {zh: "成为你自己。", en: "Become who you are.", hant: "成為你自己。", source: "尼采《快乐的科学》"},
-    {zh: "人的生命，在绝望的另一边才真正开始。", en: "Human life begins on the far side of despair.", hant: "人的生命，在絕望的另一邊才真正開始。", source: "萨特《苍蝇》"}
+    {zh: "人的生命，在绝望的另一边才真正开始。", en: "Human life begins on the far side of despair.", hant: "人的生命，在絕望的另一邊才真正開始。", source: "萨特《苍蝇》"},
+    // ---- 2026-12-08 上新：存在主义 / 生存哲学（10 句，简 / 繁 / 英）----
+    {zh: "向高处攀登的奋斗本身，就足以充实一颗人心。", en: "The struggle itself toward the heights is enough to fill a man's heart.", hant: "向高處攀登的奮鬥本身，就足以充實一顆人心。", source: "加缪《西西弗斯神话》"},
+    {zh: "语言明智地觉察到了独处的两面：它造出'孤独'一词，来表达独处时的痛苦；又造出'独处'一词，来表达独处时的荣耀。", en: "Our language has wisely sensed these two sides of man's being alone. It has created the word loneliness to express the pain of being alone. And it has created the word solitude to express the glory of being alone.", hant: "語言明智地覺察到了獨處的兩面：它造出'孤獨'一詞，來表達獨處時的痛苦；又造出'獨處'一詞，來表達獨處時的榮耀。", source: "保罗·蒂利希《永恒的当下》"},
+    {zh: "爱一个人，就是对他说：你，你不会死去。", en: "To love a being is to say to him: you, you will not die.", hant: "愛一個人，就是對他說：你，你不會死去。", source: "加布里埃尔·马塞尔《漫游者》"},
+    {zh: "在每个真正的人心里，都藏着一个想玩耍的孩子。", en: "In the true man there is a child hidden: it wanteth to play.", hant: "在每個真正的人心裏，都藏著一個想玩耍的孩子。", source: "尼采《查拉图斯特拉如是说》"},
+    {zh: "美将拯救世界。", en: "Beauty will save the world.", hant: "美將拯救世界。", source: "陀思妥耶夫斯基《白痴》"},
+    {zh: "你必须准备好在自己的火焰中燃烧：若不先化为灰烬，又怎能重新升起？", en: "You must be ready to burn yourself in your own flame; how could you rise anew if you have not first become ashes?", hant: "你必須準備好在自己的火焰中燃燒：若不先化為灰燼，又怎能重新升起？", source: "尼采《查拉图斯特拉如是说》"},
+    {zh: "生活从来不是被处境变得无法忍受，而是因为缺少意义和目标。", en: "Life is never made unbearable by circumstances, but only by lack of meaning and purpose.", hant: "生活從來不是被處境變得無法忍受，而是因為缺少意義和目標。", source: "维克多·弗兰克尔《活出意义来》"},
+    {zh: "我们不该盼望烦恼消失，而该祈求恩典，将它们转化。", en: "In general we must not wish for the disappearance of any of our troubles, but grace to transform them.", hant: "我們不該盼望煩惱消失，而該祈求恩典，將它們轉化。", source: "薇依《重负与神恩》"},
+    {zh: "大多数人追逐快乐时匆匆忙忙，以至于与快乐擦肩而过。", en: "Most men pursue pleasure with such breathless haste that they hurry past it.", hant: "大多數人追逐快樂時匆匆忙忙，以至於與快樂擦肩而過。", source: "克尔凯郭尔《非此即彼》"},
+    {zh: "出于爱而做的事，永远发生在善恶之外。", en: "What is done out of love always takes place beyond good and evil.", hant: "出於愛而做的事，永遠發生在善惡之外。", source: "尼采《善恶的彼岸》"}
 ];
 
 // ========== 出处（人物 / 作品）英译 ==========
@@ -537,7 +548,12 @@ const sourceTranslations = {
     "克尔凯郭尔《致死的疾病》": "Søren Kierkegaard, The Sickness Unto Death",
     "陀思妥耶夫斯基《白痴》": "Fyodor Dostoevsky, The Idiot",
     "尼采《快乐的科学》": "Friedrich Nietzsche, The Gay Science",
-    "萨特《苍蝇》": "Jean-Paul Sartre, The Flies"
+    "萨特《苍蝇》": "Jean-Paul Sartre, The Flies",
+    "保罗·蒂利希《永恒的当下》": "Paul Tillich, The Eternal Now",
+    "加布里埃尔·马塞尔《漫游者》": "Gabriel Marcel, Homo Viator",
+    "薇依《重负与神恩》": "Simone Weil, Gravity and Grace",
+    "克尔凯郭尔《非此即彼》": "Søren Kierkegaard, Either/Or",
+    "尼采《善恶的彼岸》": "Friedrich Nietzsche, Beyond Good and Evil"
 };
 
 // ========== 出处（人物 / 作品）繁体 ==========
@@ -617,7 +633,12 @@ const sourceHantTranslations = {
     "克尔凯郭尔《致死的疾病》": "克爾凱郭爾《致死的疾病》",
     "陀思妥耶夫斯基《白痴》": "陀思妥耶夫斯基《白痴》",
     "尼采《快乐的科学》": "尼采《快樂的科學》",
-    "萨特《苍蝇》": "薩特《蒼蠅》"
+    "萨特《苍蝇》": "薩特《蒼蠅》",
+    "保罗·蒂利希《永恒的当下》": "保羅·蒂利希《永恆的當下》",
+    "加布里埃尔·马塞尔《漫游者》": "加布里埃爾·馬塞爾《漫遊者》",
+    "薇依《重负与神恩》": "薇依《重負與神恩》",
+    "克尔凯郭尔《非此即彼》": "克爾凱郭爾《非此即彼》",
+    "尼采《善恶的彼岸》": "尼采《善惡的彼岸》"
 };
 
 // 按当前语言取出处文字：英文取译名，双语取“中文 · English”，中文取原文。
