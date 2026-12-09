@@ -434,7 +434,28 @@ const bilingualContent = [
     {zh: "生活从来不是被处境变得无法忍受，而是因为缺少意义和目标。", en: "Life is never made unbearable by circumstances, but only by lack of meaning and purpose.", hant: "生活從來不是被處境變得無法忍受，而是因為缺少意義和目標。", source: "维克多·弗兰克尔《活出意义来》"},
     {zh: "我们不该盼望烦恼消失，而该祈求恩典，将它们转化。", en: "In general we must not wish for the disappearance of any of our troubles, but grace to transform them.", hant: "我們不該盼望煩惱消失，而該祈求恩典，將它們轉化。", source: "薇依《重负与神恩》"},
     {zh: "大多数人追逐快乐时匆匆忙忙，以至于与快乐擦肩而过。", en: "Most men pursue pleasure with such breathless haste that they hurry past it.", hant: "大多數人追逐快樂時匆匆忙忙，以至於與快樂擦肩而過。", source: "克尔凯郭尔《非此即彼》"},
-    {zh: "出于爱而做的事，永远发生在善恶之外。", en: "What is done out of love always takes place beyond good and evil.", hant: "出於愛而做的事，永遠發生在善惡之外。", source: "尼采《善恶的彼岸》"}
+    {zh: "出于爱而做的事，永远发生在善恶之外。", en: "What is done out of love always takes place beyond good and evil.", hant: "出於愛而做的事，永遠發生在善惡之外。", source: "尼采《善恶的彼岸》"},
+    // ---- 2026-12-09 上新：存在主义 / 生存哲学（20 句，简 / 繁 / 英）----
+    {zh: "意识到生活是荒诞的，这不是终点，而只是一个开始。", en: "The realization that life is absurd cannot be an end, but only a beginning.", hant: "意識到生活是荒誕的，這不是終點，而只是一個開始。", source: "加缪"},
+    {zh: "如果说对生命有一种罪，那与其说是对生命绝望，不如说是寄望于来生、逃避此生不可抗拒的壮丽。", en: "If there is a sin against life, it consists perhaps not so much in despairing of life as in hoping for another life and in eluding the implacable grandeur of this life.", hant: "如果說對生命有一種罪，那與其說是對生命絕望，不如說是寄望於來生、逃避此生不可抗拒的壯麗。", source: "加缪《西西弗斯神话》"},
+    {zh: "要幸福，需要时间，很多很多时间。幸福本身，也是一场长久的耐心。", en: "Only it takes time to be happy. A lot of time. Happiness, too, is a long patience.", hant: "要幸福，需要時間，很多很多時間。幸福本身，也是一場長久的耐心。", source: "加缪《快乐的死亡》"},
+    {zh: "除了死亡这一唯一的定数之外，其余一切，欢乐也好，幸福也好，都是自由。", en: "Outside of that single fatality of death, everything, joy or happiness, is liberty.", hant: "除了死亡這一唯一的定數之外，其餘一切，歡樂也好，幸福也好，都是自由。", source: "加缪《西西弗斯神话》"},
+    {zh: "趁我们还有机会，做点什么吧！不是每天都有人需要我们。", en: "Let us do something, while we have the chance! It is not every day that we are needed.", hant: "趁我們還有機會，做點什麼吧！不是每天都有人需要我們。", source: "塞缪尔·贝克特《等待戈多》"},
+    {zh: "也许我最好的年华已经过去了，那时还有幸福的机会。但我不想让它回来——我心里的火，如今正旺。", en: "Perhaps my best years are gone. When there was a chance of happiness. But I wouldn't want them back. Not with the fire in me now.", hant: "也許我最好的年華已經過去了，那時還有幸福的機會。但我不想讓它回來——我心裏的火，如今正旺。", source: "塞缪尔·贝克特《克拉普最后的录音带》"},
+    {zh: "焦虑是自由的眩晕——当精神想要确立自身、自由俯瞰无限可能时，眩晕便产生了。", en: "Anxiety is the dizziness of freedom, which emerges when the spirit wants to posit the synthesis and freedom looks down into possibility, laying hold of finiteness to support itself.", hant: "焦慮是自由的眩暈——當精神想要確立自身、自由俯瞰無限可能時，眩暈便產生了。", source: "克尔凯郭尔《焦虑的概念》"},
+    {zh: "当苦难的黑夜里，精明连一手之遥都看不见时，信仰却能看见上帝——因为信仰在黑暗中看得最清楚。", en: "When in the dark night of suffering sagacity cannot see a handbreadth ahead of it, then faith can see God, since faith sees best in the dark.", hant: "當苦難的黑夜裏，精明連一手之遙都看不見時，信仰卻能看見上帝——因為信仰在黑暗中看得最清楚。", source: "克尔凯郭尔《不同精神中的造就讲道》"},
+    {zh: "一个人只有先在内心认识了自己，看清自己要走的路，他的生命才获得安宁与意义。", en: "Not until a person has inwardly understood himself and then sees the course he is to take does his life gain peace and meaning.", hant: "一個人只有先在內心認識了自己，看清自己要走的路，他的生命才獲得安寧與意義。", source: "克尔凯郭尔《日记》"},
+    {zh: "没有音乐，生命就是一个错误。", en: "Without music, life would be a mistake.", hant: "沒有音樂，生命就是一個錯誤。", source: "尼采《偶像的黄昏》"},
+    {zh: "没有人能替你造好那座桥，让你跨过生命的河流——除了你自己，无人能替。", en: "No one can construct for you the bridge upon which precisely you must cross the stream of life, no one but you yourself alone.", hant: "沒有人能替你造好那座橋，讓你跨過生命的河流——除了你自己，無人能替。", source: "尼采《不合时宜的沉思》"},
+    {zh: "那就是生命吗？好吧，再来一次！", en: "Was that life? Well then! Once more!", hant: "那就是生命嗎？好吧，再來一次！", source: "尼采《查拉图斯特拉如是说》"},
+    {zh: "我看见了真相，我知道，人可以美丽、可以幸福，而不必失去在人间生活的能力。我绝不相信，恶是人类的常态。", en: "I have seen the truth; I have seen and I know that people can be beautiful and happy without losing the power of living on earth. I will not and cannot believe that evil is the normal condition of mankind.", hant: "我看見了真相，我知道，人可以美麗、可以幸福，而不必失去在人間生活的能力。我絕不相信，惡是人類的常態。", source: "陀思妥耶夫斯基《荒唐人的梦》"},
+    {zh: "最重要的是，不要对自己撒谎。对自己撒谎的人，听着自己的谎言，终会分不清自己内心和身边的真相，于是失去对自己和他人的尊重。", en: "Above all, do not lie to yourself. A man who lies to himself and listens to his own lie comes to a point where he does not discern any truth either in himself or anywhere around him, and thus falls into disrespect towards himself and others.", hant: "最重要的是，不要對自己撒謊。對自己撒謊的人，聽著自己的謊言，終會分不清自己內心和身邊的真相，於是失去對自己和他人的尊重。", source: "陀思妥耶夫斯基《卡拉马佐夫兄弟》"},
+    {zh: "人的救赎，在爱之中，也借爱而成。", en: "The salvation of man is through love and in love.", hant: "人的救贖，在愛之中，也借愛而成。", source: "维克多·弗兰克尔《活出意义来》"},
+    {zh: "世上没有什么比这更能帮助一个人熬过最艰难的处境：知道自己的生命是有意义的。", en: "There is nothing in the world, I venture to say, that would so effectively help one to survive even the worst conditions, as the knowledge that there is a meaning in one's life.", hant: "世上沒有什麼比這更能幫助一個人熬過最艱難的處境：知道自己的生命是有意義的。", source: "维克多·弗兰克尔《活出意义来》"},
+    {zh: "总有一天，我会把这场游戏玩得更好。总有一天，我会学会笑。", en: "One day I would be a better hand at the game. One day I would learn how to laugh.", hant: "總有一天，我會把這場遊戲玩得更好。總有一天，我會學會笑。", source: "黑塞《荒原狼》"},
+    {zh: "我们生活的这个世界纵容——甚至似乎在劝人——彻底绝望，然而也唯有这样的世界，才能生出不可征服的希望。", en: "The world we live in permits — and may even seem to counsel — absolute despair, yet it is only such a world that can give rise to an unconquerable hope.", hant: "我們生活的這個世界縱容——甚至似乎在勸人——徹底絕望，然而也唯有這樣的世界，才能生出不可征服的希望。", source: "加布里埃尔·马塞尔"},
+    {zh: "爱不是慰藉，而是光。", en: "Love is not consolation, it is light.", hant: "愛不是慰藉，而是光。", source: "薇依《重负与神恩》"},
+    {zh: "生命的目标不是快乐，而是喜悦——喜悦是我们在实现人之本性时伴随而生的情感。", en: "Joy, rather than happiness, is the goal of life, for joy is the emotion which accompanies our fulfilling our natures as human beings.", hant: "生命的目標不是快樂，而是喜悅——喜悅是我們在實現人之本性時伴隨而生的情感。", source: "罗洛·梅《寻找自我的人》"}
 ];
 
 // ========== 出处（人物 / 作品）英译 ==========
@@ -498,7 +519,16 @@ const sourceTranslations = {
     "加布里埃尔·马塞尔《漫游者》": "Gabriel Marcel, Homo Viator",
     "薇依《重负与神恩》": "Simone Weil, Gravity and Grace",
     "克尔凯郭尔《非此即彼》": "Søren Kierkegaard, Either/Or",
-    "尼采《善恶的彼岸》": "Friedrich Nietzsche, Beyond Good and Evil"
+    "尼采《善恶的彼岸》": "Friedrich Nietzsche, Beyond Good and Evil",
+    "加缪《快乐的死亡》": "Albert Camus, A Happy Death",
+    "塞缪尔·贝克特《等待戈多》": "Samuel Beckett, Waiting for Godot",
+    "塞缪尔·贝克特《克拉普最后的录音带》": "Samuel Beckett, Krapp's Last Tape",
+    "克尔凯郭尔《焦虑的概念》": "Søren Kierkegaard, The Concept of Anxiety",
+    "克尔凯郭尔《不同精神中的造就讲道》": "Søren Kierkegaard, Upbuilding Discourses in Various Spirits",
+    "尼采《不合时宜的沉思》": "Friedrich Nietzsche, Untimely Meditations",
+    "陀思妥耶夫斯基《荒唐人的梦》": "Fyodor Dostoevsky, The Dream of a Ridiculous Man",
+    "黑塞《荒原狼》": "Hermann Hesse, Steppenwolf",
+    "加布里埃尔·马塞尔": "Gabriel Marcel",
 };
 
 // ========== 出处（人物 / 作品）繁体 ==========
@@ -561,7 +591,16 @@ const sourceHantTranslations = {
     "加布里埃尔·马塞尔《漫游者》": "加布里埃爾·馬塞爾《漫遊者》",
     "薇依《重负与神恩》": "薇依《重負與神恩》",
     "克尔凯郭尔《非此即彼》": "克爾凱郭爾《非此即彼》",
-    "尼采《善恶的彼岸》": "尼采《善惡的彼岸》"
+    "尼采《善恶的彼岸》": "尼采《善惡的彼岸》",
+    "加缪《快乐的死亡》": "加繆《快樂的死亡》",
+    "塞缪尔·贝克特《等待戈多》": "塞繆爾·貝克特《等待戈多》",
+    "塞缪尔·贝克特《克拉普最后的录音带》": "塞繆爾·貝克特《克拉普最後的錄音帶》",
+    "克尔凯郭尔《焦虑的概念》": "克爾凱郭爾《焦慮的概念》",
+    "克尔凯郭尔《不同精神中的造就讲道》": "克爾凱郭爾《不同精神中的造就講道》",
+    "尼采《不合时宜的沉思》": "尼采《不合時宜的沉思》",
+    "陀思妥耶夫斯基《荒唐人的梦》": "陀思妥耶夫斯基《荒唐人的夢》",
+    "黑塞《荒原狼》": "黑塞《荒原狼》",
+    "加布里埃尔·马塞尔": "加布里埃爾·馬塞爾",
 };
 
 // 按当前语言取出处文字：英文取译名，双语取“中文 · English”，中文取原文。
