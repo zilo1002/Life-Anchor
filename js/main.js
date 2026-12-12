@@ -455,7 +455,28 @@ const bilingualContent = [
     {zh: "总有一天，我会把这场游戏玩得更好。总有一天，我会学会笑。", en: "One day I would be a better hand at the game. One day I would learn how to laugh.", hant: "總有一天，我會把這場遊戲玩得更好。總有一天，我會學會笑。", source: "黑塞《荒原狼》"},
     {zh: "我们生活的这个世界纵容——甚至似乎在劝人——彻底绝望，然而也唯有这样的世界，才能生出不可征服的希望。", en: "The world we live in permits — and may even seem to counsel — absolute despair, yet it is only such a world that can give rise to an unconquerable hope.", hant: "我們生活的這個世界縱容——甚至似乎在勸人——徹底絕望，然而也唯有這樣的世界，才能生出不可征服的希望。", source: "加布里埃尔·马塞尔"},
     {zh: "爱不是慰藉，而是光。", en: "Love is not consolation, it is light.", hant: "愛不是慰藉，而是光。", source: "薇依《重负与神恩》"},
-    {zh: "生命的目标不是快乐，而是喜悦——喜悦是我们在实现人之本性时伴随而生的情感。", en: "Joy, rather than happiness, is the goal of life, for joy is the emotion which accompanies our fulfilling our natures as human beings.", hant: "生命的目標不是快樂，而是喜悅——喜悅是我們在實現人之本性時伴隨而生的情感。", source: "罗洛·梅《寻找自我的人》"}
+    {zh: "生命的目标不是快乐，而是喜悦——喜悦是我们在实现人之本性时伴随而生的情感。", en: "Joy, rather than happiness, is the goal of life, for joy is the emotion which accompanies our fulfilling our natures as human beings.", hant: "生命的目標不是快樂，而是喜悅——喜悅是我們在實現人之本性時伴隨而生的情感。", source: "罗洛·梅《寻找自我的人》"},
+    // ---- 2026-12-12 上新：存在主义 / 生存哲学（20 句，简 / 繁 / 英）----
+    {zh: "不要等待最后的审判，它每天都在进行。", en: "Do not wait for the Last Judgment. It takes place every day.", hant: "不要等待最後的審判，它每天都在進行。", source: "加缪《堕落》"},
+    {zh: "命运不是惩罚。", en: "A fate is not a punishment.", hant: "命運不是懲罰。", source: "加缪《西西弗斯神话》"},
+    {zh: "我们不是圣人，但我们守住了约定——有多少人能这样说呢？", en: "We are not saints, but we have kept our appointment. How many people can boast as much?", hant: "我們不是聖人，但我們守住了約定——有多少人能這樣說呢？", source: "塞缪尔·贝克特《等待戈多》"},
+    {zh: "我对伟大人物的定义是热爱命运：不愿任何事有所不同——不论将来、过去，还是永恒。不只是承受必然，更不是掩饰它，而是热爱它。", en: "My formula for the greatness of a human being is amor fati: that one wants nothing to be different—not forward, not backward, not in all eternity. Not merely to bear what is necessary, still less conceal it … but love it.", hant: "我對偉大人物的定義是熱愛命運：不願任何事有所不同——不論將來、過去，還是永恆。不只是承受必然，更不是掩飾它，而是熱愛它。", source: "尼采《瞧，这个人》"},
+    {zh: "世上有一条路，除了你无人能走：它通向哪里？别问，走下去。", en: "There exists in the world a single path along which no one can go except you: whither does it lead? Do not ask, go along it.", hant: "世上有一條路，除了你無人能走：它通向哪裡？別問，走下去。", source: "尼采《不合时宜的沉思》"},
+    {zh: "唯有在行走中抵达的思想，才有价值。", en: "Only thoughts reached by walking have value.", hant: "唯有在行走中抵達的思想，才有價值。", source: "尼采《偶像的黄昏》"},
+    {zh: "归根结底，人不该问生命的意义是什么，而该明白，是生命在向他发问；人只能用自己的人生来回答，用负责来回应生命。", en: "Ultimately, man should not ask what the meaning of his life is, but rather must recognize that it is he who is asked. In a word, each man is questioned by life; and he can only answer to life by answering for his own life; to life he can only respond by being responsible.", hant: "歸根結底，人不該問生命的意義是什麼，而該明白，是生命在向他發問；人只能用自己的人生來回答，用負責來回應生命。", source: "维克多·弗兰克尔《活出意义来》"},
+    {zh: "人生在我看来像一个漫长疲惫的夜，若没有偶尔闪现的光亮，简直无法忍受；而那些光亮出现的一刻，如此慰藉、如此奇妙，足以抵消并证明漫长黑暗岁月的意义。", en: "Man's life seems to me like a long, weary night that would be intolerable if there were not occasionally flashes of light, the sudden brightness of which is so comforting and wonderful, that the moments of their appearance cancel out and justify the years of darkness.", hant: "人生在我看來像一個漫長疲憊的夜，若沒有偶爾閃現的光亮，簡直無法忍受；而那些光亮出現的一刻，如此慰藉、如此奇妙，足以抵消並證明漫長黑暗歲月的意義。", source: "黑塞《格特鲁德》"},
+    {zh: "我们是太阳与月亮，亲爱的朋友；我们是大海与陆地。我们不是为了成为彼此，而是为了认出彼此，学会看见对方、尊重对方本来的样子：彼此是对方的对立面，也是对方的互补。", en: "We are sun and moon, dear friend; we are sea and land. It is not our purpose to become each other; it is to recognize each other, to learn to see the other and honor him for what he is: each the other's opposite and complement.", hant: "我們是太陽與月亮，親愛的朋友；我們是大海與陸地。我們不是為了成為彼此，而是為了認出彼此，學會看見對方、尊重對方本來的樣子：彼此是對方的對立面，也是對方的互補。", source: "黑塞《纳尔齐斯与歌尔德蒙》"},
+    {zh: "每个人的生命都是一条通向自己的路，一次对这条路的尝试，一种对路径的预感。从来没有人完完全全地成为过自己，但每个人都在努力成为自己。", en: "Each man's life represents the road toward himself, and attempt at such a road, the intimation of a path. No man has ever been entirely and completely himself. Yet each one strives to become that.", hant: "每個人的生命都是一條通向自己的路，一次對這條路的嘗試，一種對路徑的預感。從來沒有人完完全全地成為過自己，但每個人都在努力成為自己。", source: "黑塞《德米安》"},
+    {zh: "哲学的本质不在于拥有真理，而在于探求真理。", en: "The essence of philosophy is not the possession of the truth but the search for truth.", hant: "哲學的本質不在於擁有真理，而在於探求真理。", source: "雅斯贝尔斯"},
+    {zh: "每一次旅程，都有旅人不知道的秘密目的地。", en: "All journeys have secret destinations of which the traveler is unaware.", hant: "每一次旅程，都有旅人不知道的秘密目的地。", source: "马丁·布伯"},
+    {zh: "年老是美好的事，只要你还没有忘记怎样开始。", en: "To be old is a glorious thing when one has not unlearned what it means to begin.", hant: "年老是美好的事，只要你還沒有忘記怎樣開始。", source: "马丁·布伯"},
+    {zh: "人通过“你”而成为“我”。", en: "Through the Thou a person becomes I.", hant: "人通過「你」而成為「我」。", source: "马丁·布伯《我与你》"},
+    {zh: "严格说来，真正的希望只寄托于不依赖我们自身的东西——它源于谦卑，而非骄傲。", en: "Speaking metaphysically, the only genuine hope is hope in what does not depend on ourselves, hope springing from humility and not from pride.", hant: "嚴格說來，真正的希望只寄託於不依賴我們自身的東西——它源於謙卑，而非驕傲。", source: "加布里埃尔·马塞尔"},
+    {zh: "不被爱是可悲的，但更可悲的，是没有爱的能力。", en: "It is sad not to be loved, but it is much sadder not to be able to love.", hant: "不被愛是可悲的，但更可悲的，是沒有愛的能力。", source: "乌纳穆诺"},
+    {zh: "我们活在记忆里，精神生活的全部，不过是记忆努力延续下去、化作希望，是过去努力化作未来。", en: "We live in memory, and our spiritual life is at bottom simply the effort of our memory to persist, to transform itself into hope, the effort of our past to transform itself into our future.", hant: "我們活在記憶裡，精神生活的全部，不過是記憶努力延續下去、化作希望，是過去努力化作未來。", source: "乌纳穆诺《生命的悲剧意识》"},
+    {zh: "任何真心想成为哲学家的人，都必须在一生中的某个时刻退回自身，在自己内心推翻并重建迄今为止所接受的一切学问。", en: "First, anyone who seriously intends to become a philosopher must 'once in his life' withdraw into himself and attempt, within himself, to overthrow and build anew all the sciences that, up to then, he has been accepting.", hant: "任何真心想成為哲學家的人，都必須在一生中的某個時刻退回自身，在自己內心推翻並重建迄今為止所接受的一切學問。", source: "胡塞尔《笛卡尔式的沉思》"},
+    {zh: "自由，就是人参与自身成长的能力，是我们塑造自己的能力。", en: "Freedom is man's capacity to take a hand in his own development. It is our capacity to mold ourselves.", hant: "自由，就是人參與自身成長的能力，是我們塑造自己的能力。", source: "罗洛·梅《寻找自我的人》"},
+    {zh: "过去的意义在于照亮现在，未来的意义在于让现在更丰盈、更深邃。", en: "The past has meaning as it lights up the present, and the future as it makes the present richer and more profound.", hant: "過去的意義在於照亮現在，未來的意義在於讓現在更豐盈、更深邃。", source: "罗洛·梅《寻找自我的人》"}
 ];
 
 // ========== 出处（人物 / 作品）英译 ==========
@@ -529,6 +550,14 @@ const sourceTranslations = {
     "陀思妥耶夫斯基《荒唐人的梦》": "Fyodor Dostoevsky, The Dream of a Ridiculous Man",
     "黑塞《荒原狼》": "Hermann Hesse, Steppenwolf",
     "加布里埃尔·马塞尔": "Gabriel Marcel",
+    "加缪《堕落》": "Albert Camus, The Fall",
+    "尼采《瞧，这个人》": "Friedrich Nietzsche, Ecce Homo",
+    "黑塞《格特鲁德》": "Hermann Hesse, Gertrude",
+    "黑塞《纳尔齐斯与歌尔德蒙》": "Hermann Hesse, Narcissus and Goldmund",
+    "马丁·布伯": "Martin Buber",
+    "乌纳穆诺": "Miguel de Unamuno",
+    "乌纳穆诺《生命的悲剧意识》": "Miguel de Unamuno, The Tragic Sense of Life",
+    "胡塞尔《笛卡尔式的沉思》": "Edmund Husserl, Cartesian Meditations",
 };
 
 // ========== 出处（人物 / 作品）繁体 ==========
@@ -601,6 +630,14 @@ const sourceHantTranslations = {
     "陀思妥耶夫斯基《荒唐人的梦》": "陀思妥耶夫斯基《荒唐人的夢》",
     "黑塞《荒原狼》": "黑塞《荒原狼》",
     "加布里埃尔·马塞尔": "加布里埃爾·馬塞爾",
+    "加缪《堕落》": "加繆《墮落》",
+    "尼采《瞧，这个人》": "尼采《瞧，這個人》",
+    "黑塞《格特鲁德》": "黑塞《格特魯德》",
+    "黑塞《纳尔齐斯与歌尔德蒙》": "黑塞《納爾齊斯與歌爾德蒙》",
+    "马丁·布伯": "馬丁·布伯",
+    "乌纳穆诺": "烏納穆諾",
+    "乌纳穆诺《生命的悲剧意识》": "烏納穆諾《生命的悲劇意識》",
+    "胡塞尔《笛卡尔式的沉思》": "胡塞爾《笛卡爾式的沉思》",
 };
 
 // 按当前语言取出处文字：英文取译名，双语取“中文 · English”，中文取原文。
