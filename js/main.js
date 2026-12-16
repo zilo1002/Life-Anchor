@@ -581,6 +581,27 @@ const bilingualContent = [
     {zh: "人若要仍然是人，就必须沿着意识之路前进。", en: "Man, if he is to remain man, must advance by way of consciousness.", hant: "人若要仍然是人，就必須沿著意識之路前進。", source: "雅斯贝尔斯《时代的精神状况》"},
     {zh: "你还能指望什么呢，人就是他所是的样子，至少有一部分如此。", en: "What do you expect, one is what one is, partly at least.", hant: "你還能指望什麼呢，人就是他所是的樣子，至少有一部分如此。", source: "塞缪尔·贝克特《莫洛伊》"},
     {zh: "每当有人试图压制怀疑，暴政便会出现。", en: "Whenever one tries to suppress doubt, there is tyranny.", hant: "每當有人試圖壓制懷疑，暴政便會出現。", source: "薇依《哲学讲座》"},
+    // ---- 2026-12-16 上新：存在主义 / 生存哲学（20 句，简 / 繁 / 英）----
+    {zh: "存在——或者说，存在应当是——必然的。", en: "Being is - or should be - necessary.", hant: "存在——或者說，存在應當是——必然的。", source: "加布里埃尔·马塞尔《存在哲学》"},
+    {zh: "孤立是最糟糕的顾问。", en: "Isolation is the worst possible counselor.", hant: "孤立是最糟糕的顧問。", source: "乌纳穆诺《文明即公民精神》"},
+    {zh: "语言超越我们，然而，我们仍在说话。", en: "Language transcends us and yet, we speak.", hant: "語言超越我們，然而，我們仍在說話。", source: "梅洛-庞蒂《行为的结构》"},
+    {zh: "经验本身并不是科学。", en: "Experience by itself is not science.", hant: "經驗本身並不是科學。", source: "胡塞尔《纯粹现象学》"},
+    {zh: "人离不开美，而我们的时代却假装要将它抛在一边。", en: "Man cannot do without beauty, and this is what our era pretends to want to disregard.", hant: "人離不開美，而我們的時代卻假裝要將它拋在一邊。", source: "加缪《海伦的流放》"},
+    {zh: "接受我们周围一切的荒谬，是第一步，是必要的经历：它不应成为死胡同。它唤起一种反抗，而这种反抗可以结出果实。", en: "Accepting the absurdity of everything around us is one step, a necessary experience: it should not become a dead end. It arouses a revolt that can become fruitful.", hant: "接受我們周圍一切的荒謬，是第一步，是必要的經歷：它不應成為死胡同。它喚起一種反抗，而這種反抗可以結出果實。", source: "加缪《抒情与批判散文》"},
+    {zh: "生活需要时间。就像任何艺术作品一样，生活需要被思考。", en: "It takes time to live. Like any work of art, life needs to be thought about.", hant: "生活需要時間。就像任何藝術作品一樣，生活需要被思考。", source: "加缪《快乐的死亡》"},
+    {zh: "人类理智的职责，是理解有些事情是它无法理解的，并理解那些事情是什么。", en: "It is the duty of the human understanding to understand that there are things which it cannot understand, and what those things are.", hant: "人類理智的職責，是理解有些事情是它無法理解的，並理解那些事情是什麼。", source: "克尔凯郭尔《日记》"},
+    {zh: "一个人若意识到自己对一个深情等待他的人、或对一件未完成的工作负有责任，就永远不会抛弃自己的生命。他知道自己为何而存在，也就能承受几乎任何一种活法。", en: "A man who becomes conscious of the responsibility he bears toward a human being who affectionately waits for him, or to an unfinished work, will never be able to throw away his life. He knows the \"why\" for his existence, and will be able to bear almost any \"how.\"", hant: "一個人若意識到自己對一個深情等待他的人、或對一件未完成的工作負有責任，就永遠不會拋棄自己的生命。他知道自己為何而存在，也就能承受幾乎任何一種活法。", source: "维克多·弗兰克尔《活出意义来》"},
+    {zh: "苦难绝不是找到意义的必要条件。我只是坚持：即使在苦难之中，意义仍然是可能的。", en: "In no way is suffering necessary to find meaning. I only insist that meaning is possible even in spite of suffering.", hant: "苦難絕不是找到意義的必要條件。我只是堅持：即使在苦難之中，意義仍然是可能的。", source: "维克多·弗兰克尔《活出意义来》"},
+    {zh: "但每个人都不仅仅是他自己；他还代表着那个独一无二、非常特别、始终重要而非凡的点——世界的现象只以这一种方式在此交汇，永不再来。正因如此，每个人只要活着并顺应自然的意志，就是奇妙的，值得被认真看待。", en: "But every man is more than just himself; he also represents the unique, the very special and always significant and remarkable point at which the world's phenomena intersect, only once in this way and never again. That is why every man, as long as he lives and fulfills the will of nature, is wondrous, and worthy of consideration.", hant: "但每個人都不僅僅是他自己；他還代表著那個獨一無二、非常特別、始終重要而非凡的點——世界的現象只以這一種方式在此交匯，永不再來。正因如此，每個人只要活著並順應自然的意志，就是奇妙的，值得被認真看待。", source: "黑塞《德米安》"},
+    {zh: "智慧是无法传达的。智者试图传达的智慧，听起来总是愚蠢的……知识可以传达，智慧却不能。人可以找到它，活出它，借它行奇事，却不能传达和教授它。", en: "Wisdom is not communicable. The wisdom which a wise man tries to communicate always sounds foolish... Knowledge can be communicated, but not wisdom. One can find it, live it, do wonders through it, but one cannot communicate and teach it.", hant: "智慧是無法傳達的。智者試圖傳達的智慧，聽起來總是愚蠢的……知識可以傳達，智慧卻不能。人可以找到它，活出它，借它行奇事，卻不能傳達和教授它。", source: "黑塞《悉达多》"},
+    {zh: "真正的求道者不能接受任何教义，如果他真心想找到什么。但已经找到的人，可以赞许每一条道路、每一个目标；没有什么能把他与另外成千上万活在永恒中、呼吸着神圣气息的人分开。", en: "A true seeker could not accept any teachings, not if he sincerely wished to find something. But he who had found, could give his approval to every path, every goal; nothing separated him from all of the other thousands who lived in eternity, who breathed the Divine.", hant: "真正的求道者不能接受任何教義，如果他真心想找到什麼。但已經找到的人，可以贊許每一條道路、每一個目標；沒有什麼能把他與另外成千上萬活在永恆中、呼吸著神聖氣息的人分開。", source: "黑塞《悉达多》"},
+    {zh: "纯粹地爱，就是同意保持距离，就是敬重我们与所爱者之间的距离。", en: "To love purely is to consent to distance, it is to adore the distance between ourselves and that which we love.", hant: "純粹地愛，就是同意保持距離，就是敬重我們與所愛者之間的距離。", source: "薇依《重负与神恩》"},
+    {zh: "美，是我们不愿改变的东西。", en: "The beautiful is that which we cannot wish to change.", hant: "美，是我們不願改變的東西。", source: "薇依《重负与神恩》"},
+    {zh: "“你”以恩典与我相遇——它无法靠寻求找到。但我向它说出基本词语，是我整个存在的行动，是我本质的行动。", en: "The Thou encounters me by grace — it cannot be found by seeking. But that I speak the basic word to it is a deed of my whole being, is my essential deed.", hant: "「你」以恩典與我相遇——它無法靠尋求找到。但我向它說出基本詞語，是我整個存在的行動，是我本質的行動。", source: "马丁·布伯《我与你》"},
+    {zh: "动物的眼睛，有力量说出一种伟大的语言。", en: "An animal's eyes have the power to speak a great language.", hant: "動物的眼睛，有力量說出一種偉大的語言。", source: "马丁·布伯《我与你》"},
+    {zh: "在大多数情况下，人，即使是最恶毒的人，也比我们以为的要天真、单纯得多。我们自己也是如此。", en: "In most cases, people, even the most vicious, are much more naive and simple-minded than we assume them to be. And this is true of ourselves too.", hant: "在大多數情況下，人，即使是最惡毒的人，也比我們以為的要天真、單純得多。我們自己也是如此。", source: "陀思妥耶夫斯基《卡拉马佐夫兄弟》"},
+    {zh: "思想者把自己的行动看作实验和问题——看作试图发现某种东西的尝试。对他来说，成功与失败首先是答案。", en: "A thinker sees his own actions as experiments and questions — as attempts to find out something. Success and failure are for him answers above all.", hant: "思想者把自己的行動看作實驗和問題——看作試圖發現某種東西的嘗試。對他來說，成功與失敗首先是答案。", source: "尼采《快乐的科学》"},
+    {zh: "不成熟的爱说：“我爱你，因为我需要你。”成熟的爱说：“我需要你，因为我爱你。”", en: "Immature love says: \"I love you because I need you.\" Mature love says: \"I need you because I love you.\"", hant: "不成熟的愛說：「我愛你，因為我需要你。」成熟的愛說：「我需要你，因為我愛你。」", source: "弗洛姆《爱的艺术》"},
 ];
 
 // ========== 出处（人物 / 作品）英译 ==========
@@ -692,6 +713,12 @@ const sourceTranslations = {
     "弗洛姆《希望的革命》": "Erich Fromm, The Revolution of Hope",
     "保罗·利科《叙述的时间》": "Paul Ricoeur, Narrated Time",
     "薇依《哲学讲座》": "Simone Weil, Lectures on Philosophy",
+    "加布里埃尔·马塞尔《存在哲学》": "Gabriel Marcel, The Philosophy of Existence",
+    "乌纳穆诺《文明即公民精神》": "Miguel de Unamuno, Civilization is Civilism",
+    "梅洛-庞蒂《行为的结构》": "Maurice Merleau-Ponty, The Structure of Behavior",
+    "胡塞尔《纯粹现象学》": "Edmund Husserl, Pure Phenomenology",
+    "加缪《海伦的流放》": "Albert Camus, Helen's Exile",
+    "加缪《抒情与批判散文》": "Albert Camus, Lyrical and Critical Essays",
     "塞缪尔·贝克特《莫洛伊》": "Samuel Beckett, Molloy",
     "薇依《最初与最后的笔记本》": "Simone Weil, First and Last Notebooks",
     "陀思妥耶夫斯基《被侮辱与被损害的》": "Fyodor Dostoevsky, The Insulted and the Injured",
@@ -808,6 +835,12 @@ const sourceHantTranslations = {
     "薇依《最初与最后的笔记本》": "薇依《最初與最後的筆記本》",
     "塞缪尔·贝克特《莫洛伊》": "塞繆爾·貝克特《莫洛伊》",
     "薇依《哲学讲座》": "薇依《哲學講座》",
+    "加布里埃尔·马塞尔《存在哲学》": "加布里埃爾·馬塞爾《存在哲學》",
+    "乌纳穆诺《文明即公民精神》": "烏納穆諾《文明即公民精神》",
+    "梅洛-庞蒂《行为的结构》": "梅洛-龐蒂《行為的結構》",
+    "胡塞尔《纯粹现象学》": "胡塞爾《純粹現象學》",
+    "加缪《海伦的流放》": "加繆《海倫的流放》",
+    "加缪《抒情与批判散文》": "加繆《抒情與批判散文》",
 };
 
 // 按当前语言取出处文字：英文取译名，双语取“中文 · English”，中文取原文。
