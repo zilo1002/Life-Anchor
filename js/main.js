@@ -602,12 +602,39 @@ const bilingualContent = [
     {zh: "在大多数情况下，人，即使是最恶毒的人，也比我们以为的要天真、单纯得多。我们自己也是如此。", en: "In most cases, people, even the most vicious, are much more naive and simple-minded than we assume them to be. And this is true of ourselves too.", hant: "在大多數情況下，人，即使是最惡毒的人，也比我們以為的要天真、單純得多。我們自己也是如此。", source: "陀思妥耶夫斯基《卡拉马佐夫兄弟》"},
     {zh: "思想者把自己的行动看作实验和问题——看作试图发现某种东西的尝试。对他来说，成功与失败首先是答案。", en: "A thinker sees his own actions as experiments and questions — as attempts to find out something. Success and failure are for him answers above all.", hant: "思想者把自己的行動看作實驗和問題——看作試圖發現某種東西的嘗試。對他來說，成功與失敗首先是答案。", source: "尼采《快乐的科学》"},
     {zh: "不成熟的爱说：“我爱你，因为我需要你。”成熟的爱说：“我需要你，因为我爱你。”", en: "Immature love says: \"I love you because I need you.\" Mature love says: \"I need you because I love you.\"", hant: "不成熟的愛說：「我愛你，因為我需要你。」成熟的愛說：「我需要你，因為我愛你。」", source: "弗洛姆《爱的艺术》"},
+    // ---- 2026-12-17 上新：存在主义 / 生存哲学（20 句，简 / 繁 / 英）----
+    {zh: "没有不带阴影的阳光，认识黑夜也必不可少。", en: "There is no sun without shadow, and it is essential to know the night.", hant: "沒有不帶陰影的陽光，認識黑夜也必不可少。", source: "加缪《西西弗斯神话》"},
+    {zh: "祈祷不会改变上帝，却会改变献上祈祷的人。", en: "The prayer does not change God, but it changes the one who offers it.", hant: "祈禱不會改變上帝，卻會改變獻上祈禱的人。", source: "克尔凯郭尔《不同精神中的造就讲道》"},
+    {zh: "即便是爱自己的人，也要以这样的方式学会爱；没有别的路。爱，也必须学习。", en: "Even those who love themselves will have learned it in this way; for there is no other way. Love, too, has to be learned.", hant: "即便是愛自己的人，也要以這樣的方式學會愛；沒有別的路。愛，也必須學習。", source: "尼采《快乐的科学》"},
+    {zh: "人喜欢数算自己的烦恼，却不数算自己的喜乐。若他如其所应地数算，便会看见，每一种命运都为它备有足够的幸福。", en: "Man is fond of reckoning up his troubles, but does not count his joys. If he counted them up as he ought, he would see that every lot has enough happiness provided for it.", hant: "人喜歡數算自己的煩惱，卻不數算自己的喜樂。若他如其所應地數算，便會看見，每一種命運都為它備有足夠的幸福。", source: "陀思妥耶夫斯基《地下室手记》"},
+    {zh: "根据意义治疗法，我们可以用三种不同的方式发现生命的意义：（1）创造一件作品或完成一件事；（2）经历某件事或遇见某个人；（3）以我们面对不可避免的苦难时所采取的态度。", en: "According to logotherapy, we can discover this meaning in life in three different ways: (1) by creating a work or doing a deed; (2) by experiencing something or encountering someone; and (3) by the attitude we take toward unavoidable suffering.", hant: "根據意義治療法，我們可以用三種不同的方式發現生命的意義：（1）創造一件作品或完成一件事；（2）經歷某件事或遇見某個人；（3）以我們面對不可避免的苦難時所採取的態度。", source: "维克多·弗兰克尔《活出意义来》"},
+    {zh: "爱不祈求，也不索求。爱必须有力量，在自身之内变得确定。那时，它不再只是被吸引，而是开始吸引。", en: "Love does not entreat; or demand. Love must have the strength to become certain within itself. Then it ceases merely to be attracted and begins to attract.", hant: "愛不祈求，也不索求。愛必須有力量，在自身之內變得確定。那時，它不再只是被吸引，而是開始吸引。", source: "黑塞《德米安》"},
+    {zh: "灵魂，是被视为自身具有价值的人。", en: "The soul is the human being considered as having a value in itself.", hant: "靈魂，是被視為自身具有價值的人。", source: "薇依《重负与神恩》"},
+    {zh: "人的自由包含停下来的能力，也包含选择我们愿意倾注自身力量的那一种回应。", en: "Human freedom involves our capacity to pause, to choose the one response toward which we wish to throw our weight.", hant: "人的自由包含停下來的能力，也包含選擇我們願意傾注自身力量的那一種回應。", source: "罗洛·梅《创造的勇气》"},
+    {zh: "我不接受任何关于生活的绝对公式。没有哪套预设的准则，能预先看尽一个人一生中可能发生的一切。我们活着，便成长，我们的信念也随之改变。它们必须改变。所以我想，我们应当活在这种不断的发现之中。我们应当敞开自己，迎向这场在更清醒的生命意识中展开的冒险。我们应当把整个存在，押在我们愿意探索和体验的心上。", en: "I do not accept any absolute formulas for living. No preconceived code can see ahead to everything that can happen in a man's life. As we live, we grow and our beliefs change. They must change. So I think we should live with this constant discovery. We should be open to this adventure in heightened awareness of living. We should stake our whole existence on our willingness to explore and experience.", hant: "我不接受任何關於生活的絕對公式。沒有哪套預設的準則，能預先看盡一個人一生中可能發生的一切。我們活著，便成長，我們的信念也隨之改變。它們必須改變。所以我想，我們應當活在這種不斷的發現之中。我們應當敞開自己，迎向這場在更清醒的生命意識中展開的冒險。我們應當把整個存在，押在我們願意探索和體驗的心上。", source: "马丁·布伯"},
+    {zh: "人们常说：每一个遭受过不幸的人，都宁愿带着自己的不幸做自己，也不愿没有那些不幸而成为别人。", en: "It has often been said that every man who has suffered misfortunes prefers to be himself, even with his misfortunes, rather than to be someone else without them.", hant: "人們常說：每一個遭受過不幸的人，都寧願帶著自己的不幸做自己，也不願沒有那些不幸而成為別人。", source: "乌纳穆诺《生命的悲剧意识》"},
+    {zh: "个人无法靠自己成为人。自我存在唯有在与另一个自我存在的交流中才是真实的。", en: "The individual cannot become human by himself. Self-being is only real in communication with another self-being.", hant: "個人無法靠自己成為人。自我存在唯有在與另一個自我存在的交流中才是真實的。", source: "雅斯贝尔斯《论我的哲学》"},
+    {zh: "我全部哲学的能动因素，整体来看，可以看作一场顽强而不倦地反对抽象精神的斗争。", en: "The dynamic element in my philosophy, taken as a whole, can be seen as an obstinate and untiring battle against the spirit of abstraction.", hant: "我全部哲學的能動因素，整體來看，可以看作一場頑強而不倦地反對抽象精神的鬥爭。", source: "加布里埃尔·马塞尔《人对抗群众社会》"},
+    {zh: "活着，始终是活在对世界的确信之中。", en: "To live is always to live-in-certainty-of-the-world.", hant: "活著，始終是活在對世界的確信之中。", source: "胡塞尔《欧洲科学的危机与超越论现象学》"},
+    {zh: "身体是我们拥有一个世界的普遍媒介。", en: "The body is our general medium for having a world.", hant: "身體是我們擁有一個世界的普遍媒介。", source: "梅洛-庞蒂《知觉现象学》"},
+    {zh: "握住那只熟悉的相握之手。握住，也被握住。一步一步地走下去，永不后退。", en: "Hold the old holding hand. Hold and be held. Plod on and never recede.", hant: "握住那隻熟悉的相握之手。握住，也被握住。一步一步地走下去，永不後退。", source: "塞缪尔·贝克特《最坏的打算》"},
+    {zh: "爱，是主动关心我们所爱之物的生命与成长。", en: "Love is the active concern for the life and the growth of that which we love.", hant: "愛，是主動關心我們所愛之物的生命與成長。", source: "弗洛姆《爱的艺术》"},
+    {zh: "意义不是由处境决定的，而是我们以赋予处境的意义来决定自己。", en: "Meanings are not determined by situations, but we determine ourselves by the meanings we give to situations.", hant: "意義不是由處境決定的，而是我們以賦予處境的意義來決定自己。", source: "阿德勒《自卑与超越》"},
+    {zh: "人性远没有人们以为的那么糟……事实上可以说，人性的种种可能一向被低估了。", en: "Human nature is not nearly as bad as it has been thought to be... In fact it can be said that the possibilities of human nature have customarily been sold short.", hant: "人性遠沒有人們以為的那麼糟……事實上可以說，人性的種種可能一向被低估了。", source: "马斯洛《存在心理学探索》"},
+    {zh: "两种人格的相遇，如同两种化学物质的接触：只要发生反应，两者都会被改变。", en: "The meeting of two personalities is like the contact of two chemical substances: if there is any reaction, both are transformed.", hant: "兩種人格的相遇，如同兩種化學物質的接觸：只要發生反應，兩者都會被改變。", source: "荣格《寻求灵魂的现代人》"},
+    {zh: "记住，你的心在哪里，你就会在哪里找到你的宝藏。", en: "Remember that wherever your heart is, there you will find your treasure.", hant: "記住，你的心在哪裡，你就會在哪裡找到你的寶藏。", source: "保罗·柯艾略《牧羊少年奇幻之旅》"},
 ];
 
 // ========== 出处（人物 / 作品）英译 ==========
 // 英文模式下，语录下方的出处也显示英文；没有对应译名的沿用中文原文。
 // 双语模式显示“中文 · English”。
 const sourceTranslations = {
+    "陀思妥耶夫斯基《地下室手记》": "Fyodor Dostoevsky, Notes from Underground",
+    "雅斯贝尔斯《论我的哲学》": "Karl Jaspers, On My Philosophy",
+    "胡塞尔《欧洲科学的危机与超越论现象学》": "Edmund Husserl, The Crisis of European Sciences and Transcendental Phenomenology",
+    "阿德勒《自卑与超越》": "Alfred Adler, What Life Should Mean to You",
+    "马斯洛《存在心理学探索》": "Abraham Maslow, Toward a Psychology of Being",
+    "荣格《寻求灵魂的现代人》": "Carl Jung, Modern Man in Search of a Soul",
     "中国谚语": "Chinese Proverb",
     "亨利·大卫·梭罗《瓦尔登湖》": "Henry David Thoreau, Walden",
     "保罗·柯艾略《牧羊少年奇幻之旅》": "Paulo Coelho, The Alchemist",
@@ -727,6 +754,12 @@ const sourceTranslations = {
 // ========== 出处（人物 / 作品）繁体 ==========
 // 繁體模式下，语录下方的出处也显示繁體；没有对应译名的沿用原文。
 const sourceHantTranslations = {
+    "陀思妥耶夫斯基《地下室手记》": "陀思妥耶夫斯基《地下室手記》",
+    "雅斯贝尔斯《论我的哲学》": "雅斯貝爾斯《論我的哲學》",
+    "胡塞尔《欧洲科学的危机与超越论现象学》": "胡塞爾《歐洲科學的危機與超越論現象學》",
+    "阿德勒《自卑与超越》": "阿德勒《自卑與超越》",
+    "马斯洛《存在心理学探索》": "馬斯洛《存在心理學探索》",
+    "荣格《寻求灵魂的现代人》": "榮格《尋求靈魂的現代人》",
     "中国谚语": "中國諺語",
     "亨利·大卫·梭罗《瓦尔登湖》": "亨利·大衛·梭羅《瓦爾登湖》",
     "保罗·柯艾略《牧羊少年奇幻之旅》": "保羅·柯艾略《牧羊少年奇幻之旅》",
