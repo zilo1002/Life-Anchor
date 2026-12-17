@@ -623,12 +623,43 @@ const bilingualContent = [
     {zh: "人性远没有人们以为的那么糟……事实上可以说，人性的种种可能一向被低估了。", en: "Human nature is not nearly as bad as it has been thought to be... In fact it can be said that the possibilities of human nature have customarily been sold short.", hant: "人性遠沒有人們以為的那麼糟……事實上可以說，人性的種種可能一向被低估了。", source: "马斯洛《存在心理学探索》"},
     {zh: "两种人格的相遇，如同两种化学物质的接触：只要发生反应，两者都会被改变。", en: "The meeting of two personalities is like the contact of two chemical substances: if there is any reaction, both are transformed.", hant: "兩種人格的相遇，如同兩種化學物質的接觸：只要發生反應，兩者都會被改變。", source: "荣格《寻求灵魂的现代人》"},
     {zh: "记住，你的心在哪里，你就会在哪里找到你的宝藏。", en: "Remember that wherever your heart is, there you will find your treasure.", hant: "記住，你的心在哪裡，你就會在哪裡找到你的寶藏。", source: "保罗·柯艾略《牧羊少年奇幻之旅》"},
+    // ---- 2026-12-18 上新：存在主义 / 生存哲学（20 句，简 / 繁 / 英）----
+    {zh: "如果我冒险走错了路，好吧，生活自会以它的惩罚来帮助我。但如果我根本没有冒险，谁又能帮助我呢？", en: "If I have ventured wrongly, very well, life then helps me with its penalty. But if I haven't ventured at all, who helps me then?", hant: "如果我冒險走錯了路，好吧，生活自會以它的懲罰來幫助我。但如果我根本沒有冒險，誰又能幫助我呢？", source: "克尔凯郭尔《致死的疾病》"},
+    {zh: "你受多少苦并不重要，只要你还能感到自己活着，感到与一切生灵紧紧相连，只要爱还没有死去！", en: "It matters little that you suffer, so long as you feel alive with a sense of the close bond that connects all living things, so long as love does not die!", hant: "你受多少苦並不重要，只要你還能感到自己活著，感到與一切生靈緊緊相連，只要愛還沒有死去！", source: "黑塞《彼得·卡门青德》"},
+    {zh: "在每一个人的心底，从最初的婴儿时期直到坟墓，都有某种东西不屈不挠地期待着：尽管经历过种种罪行——有人犯下，有人承受，有人目睹——它仍期待降临到自己身上的会是善，而不是恶。这正是每一个人身上最神圣的东西。", en: "At the bottom of the heart of every human being, from earliest infancy until the tomb, there is something that goes on indomitably expecting, in the teeth of all experience of crimes committed, suffered, and witnessed, that good and not evil will be done to him. It is this above all that is sacred in every human being.", hant: "在每一個人的心底，從最初的嬰兒時期直到墳墓，都有某種東西不屈不撓地期待著：儘管經歷過種種罪行——有人犯下，有人承受，有人目睹——它仍期待降臨到自己身上的會是善，而不是惡。這正是每一個人身上最神聖的東西。", source: "薇依《人的位格》"},
+    {zh: "不，要温暖，温暖，更多的温暖！因为我们死于寒冷，而不是黑暗。杀死我们的不是夜，而是严霜。", en: "No, warmth, warmth, more warmth! for we die of cold and not of darkness. It is not the night kills, but the frost.", hant: "不，要溫暖，溫暖，更多的溫暖！因為我們死於寒冷，而不是黑暗。殺死我們的不是夜，而是嚴霜。", source: "乌纳穆诺《生命的悲剧意识》"},
+    {zh: "无论我们以何种方式意识到世界是普遍的视域、是现存对象的连贯宇宙，我们——每一个“我这个人”以及我们所有人一起——都作为在世界中彼此共同生活的人而属于这个世界；世界是我们的世界，它对我们的意识而言，正是通过这种“共同生活”而作为存在者有效的。", en: "In whatever way we may be conscious of the world as universal horizon, as coherent universe of existing objects, we, each ‘I-the-man’ and all of us together, belong to the world as living with one another in the world; and the world is our world, valid for our consciousness as existing precisely through this ‘living together’.", hant: "無論我們以何種方式意識到世界是普遍的視域、是現存對象的連貫宇宙，我們——每一個「我這個人」以及我們所有人一起——都作為在世界中彼此共同生活的人而屬於這個世界；世界是我們的世界，它對我們的意識而言，正是通過這種「共同生活」而作為存在者有效的。", source: "胡塞尔《欧洲科学的危机与超越论现象学》"},
+    {zh: "不确定性正是促使人展开自身力量的条件。", en: "Uncertainty is the very condition to impel man to unfold his powers.", hant: "不確定性正是促使人展開自身力量的條件。", source: "弗洛姆《自为的人》"},
+    {zh: "我们不会找到一个绝对完美、一劳永逸的答案，但我们仍须竭尽所能，去寻找一个近似的答案。", en: "We shall not find an absolutely perfect answer, an answer established once for all, but, nevertheless, we must use all our ability to find an approximate answer.", hant: "我們不會找到一個絕對完美、一勞永逸的答案，但我們仍須竭盡所能，去尋找一個近似的答案。", source: "阿德勒《自卑与超越》"},
+    {zh: "然而，通往完整的正道，不幸是由命运般的绕行与错误的转弯组成的。", en: "But the right way to wholeness is made up, unfortunately, of fateful detours and wrong turnings.", hant: "然而，通往完整的正道，不幸是由命運般的繞行與錯誤的轉彎組成的。", source: "荣格《心理学与炼金术》"},
+    {zh: "告诉你的心，对痛苦的恐惧比痛苦本身更糟。", en: "Tell your heart that the fear of suffering is worse than the suffering itself.", hant: "告訴你的心，對痛苦的恐懼比痛苦本身更糟。", source: "保罗·柯艾略《牧羊少年奇幻之旅》"},
+    {zh: "的确，我们爱生活，不是因为我们习惯了活着，而是因为我们习惯了爱。", en: "It is true: we love life not because we are used to living, but because we are used to loving.", hant: "的確，我們愛生活，不是因為我們習慣了活著，而是因為我們習慣了愛。", source: "尼采《查拉图斯特拉如是说》"},
+    {zh: "人之所以不幸福，是因为他不知道自己幸福。仅此而已。", en: "Man is unhappy because he doesn't know he's happy. It's only that.", hant: "人之所以不幸福，是因為他不知道自己幸福。僅此而已。", source: "陀思妥耶夫斯基《群魔》"},
+    {zh: "对异常处境的异常反应，是正常行为。", en: "An abnormal reaction to an abnormal situation is normal behavior.", hant: "對異常處境的異常反應，是正常行為。", source: "维克多·弗兰克尔《活出意义来》"},
+    {zh: "艺术的永恒源头在于：一个人面对一个形式，而这个形式想要通过他成为作品。", en: "This is the eternal origin of art that a human being confronts a form that wants to become a work through him.", hant: "藝術的永恆源頭在於：一個人面對一個形式，而這個形式想要透過他成為作品。", source: "马丁·布伯《我与你》"},
+    {zh: "即使最高层次的心理学理解，也不是一种爱的理解。", en: "Even the most elevated psychological understanding is not a loving understanding.", hant: "即使最高層次的心理學理解，也不是一種愛的理解。", source: "雅斯贝尔斯《世界观心理学》"},
+    {zh: "正如司汤达所说，一个人能“以自己的热忱为职业”，是极大的幸运。", en: "It is a great good fortune, as Stendhal said, for one “to have his passion as a profession.”", hant: "正如司湯達所說，一個人能「以自己的熱忱為職業」，是極大的幸運。", source: "梅洛-庞蒂《赞美哲学》"},
+    {zh: "爱、安全、归属感，以及来自他人的尊重，几乎是情境性困扰、甚至某些轻微性格困扰的万灵药。", en: "Love, safety, belongingness and respect from other people are almost panaceas for the situational disturbances and even for some of the mild character disturbances.", hant: "愛、安全、歸屬感，以及來自他人的尊重，幾乎是情境性困擾、甚至某些輕微性格困擾的萬靈藥。", source: "马斯洛《动机与人格》"},
+    {zh: "你们也应当对死亡怀抱美好的希望，陪审团的先生们，并牢记这一真理：一个好人无论生前还是死后都不会受到伤害，他的事务也不会被诸神忽视。", en: "You too must be of good hope as regards death, gentlemen of the jury, and keep this one truth in mind, that a good man cannot be harmed either in life or in death, and that his affairs are not neglected by the gods.", hant: "你們也應當對死亡懷抱美好的希望，陪審團的先生們，並牢記這一真理：一個好人無論生前還是死後都不會受到傷害，他的事務也不會被諸神忽視。", source: "柏拉图《申辩篇》"},
+    {zh: "要这样行动：无论是你自己身上的，还是任何其他人身上的人性，你都要始终同时把它当作目的，绝不能仅仅把它当作手段。", en: "So act that you treat humanity, whether in your own person or in the person of any other, always at the same time as an end, never merely as a means.", hant: "要這樣行動：無論是你自己身上的，還是任何其他人身上的人性，你都要始終同時把它當作目的，絕不能僅僅把它當作手段。", source: "康德《道德形而上学奠基》"},
+    {zh: "永远去梦想，去瞄准比你自知能做到的更高的目标。不要只想着比你的同时代人或前辈更好。试着比你自己更好。", en: "Always dream and shoot higher than you know you can do. Don't bother just to be better than your contemporaries or predecessors. Try to be better than yourself.", hant: "永遠去夢想，去瞄準比你自知能做到的更高的目標。不要只想著比你的同時代人或前輩更好。試著比你自己更好。", source: "福克纳《巴黎评论》访谈"},
+    {zh: "在这动荡的世界里，钱财、地产、天长地久的一切，全不可靠了。靠得住的只有她腔子里的这口气，还有睡在她身边的这个人。", en: "In this turbulent world, money, property, and everything everlasting were all unreliable now. All she could rely on was the breath in her own body, and this man sleeping beside her.", hant: "在這動盪的世界裡，錢財、地產、天長地久的一切，全不可靠了。靠得住的只有她腔子裡的這口氣，還有睡在她身邊的這個人。", source: "张爱玲《倾城之恋》"},
 ];
 
 // ========== 出处（人物 / 作品）英译 ==========
 // 英文模式下，语录下方的出处也显示英文；没有对应译名的沿用中文原文。
 // 双语模式显示“中文 · English”。
 const sourceTranslations = {
+    "黑塞《彼得·卡门青德》": "Hermann Hesse, Peter Camenzind",
+    "薇依《人的位格》": "Simone Weil, Human Personality",
+    "雅斯贝尔斯《世界观心理学》": "Karl Jaspers, Psychology of World Views",
+    "梅洛-庞蒂《赞美哲学》": "Maurice Merleau-Ponty, In Praise of Philosophy",
+    "荣格《心理学与炼金术》": "Carl Jung, Psychology and Alchemy",
+    "陀思妥耶夫斯基《群魔》": "Fyodor Dostoevsky, Demons",
+    "柏拉图《申辩篇》": "Plato, Apology",
+    "康德《道德形而上学奠基》": "Immanuel Kant, Groundwork of the Metaphysics of Morals",
+    "福克纳《巴黎评论》访谈": "William Faulkner, The Paris Review Interview",
+    "张爱玲《倾城之恋》": "Eileen Chang, Love in a Fallen City",
     "陀思妥耶夫斯基《地下室手记》": "Fyodor Dostoevsky, Notes from Underground",
     "雅斯贝尔斯《论我的哲学》": "Karl Jaspers, On My Philosophy",
     "胡塞尔《欧洲科学的危机与超越论现象学》": "Edmund Husserl, The Crisis of European Sciences and Transcendental Phenomenology",
@@ -754,6 +785,16 @@ const sourceTranslations = {
 // ========== 出处（人物 / 作品）繁体 ==========
 // 繁體模式下，语录下方的出处也显示繁體；没有对应译名的沿用原文。
 const sourceHantTranslations = {
+    "黑塞《彼得·卡门青德》": "黑塞《彼得·卡門青德》",
+    "薇依《人的位格》": "薇依《人的位格》",
+    "雅斯贝尔斯《世界观心理学》": "雅斯貝爾斯《世界觀心理學》",
+    "梅洛-庞蒂《赞美哲学》": "梅洛-龐蒂《讚美哲學》",
+    "荣格《心理学与炼金术》": "榮格《心理學與煉金術》",
+    "陀思妥耶夫斯基《群魔》": "陀思妥耶夫斯基《群魔》",
+    "柏拉图《申辩篇》": "柏拉圖《申辯篇》",
+    "康德《道德形而上学奠基》": "康德《道德形而上學奠基》",
+    "福克纳《巴黎评论》访谈": "福克納《巴黎評論》訪談",
+    "张爱玲《倾城之恋》": "張愛玲《傾城之戀》",
     "陀思妥耶夫斯基《地下室手记》": "陀思妥耶夫斯基《地下室手記》",
     "雅斯贝尔斯《论我的哲学》": "雅斯貝爾斯《論我的哲學》",
     "胡塞尔《欧洲科学的危机与超越论现象学》": "胡塞爾《歐洲科學的危機與超越論現象學》",
