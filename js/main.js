@@ -665,12 +665,35 @@ const bilingualContent = [
     {zh: "只有一件事会使梦想无法实现：对失败的恐惧。", en: "There is only one thing that makes a dream impossible to achieve: the fear of failure.", hant: "只有一件事會使夢想無法實現：對失敗的恐懼。", source: "保罗·柯艾略《牧羊少年奇幻之旅》"},
     {zh: "如果你不表达自己独创的想法，如果你不倾听自己的存在，你便背叛了自己。同时，你也因未能作出自己的贡献，而背叛了你的共同体。", en: "If you do not express your own original ideas, if you do not listen to your own being, you will have betrayed yourself. Also, you will have betrayed your community in failing to make your contribution.", hant: "如果你不表達自己獨創的想法，如果你不傾聽自己的存在，你便背叛了自己。同時，你也因未能作出自己的貢獻，而背叛了你的共同體。", source: "罗洛·梅《创造的勇气》"},
     {zh: "人通过日复一日所作的无数决定，获得价值与尊严。这些决定需要勇气。", en: "People attain worth and dignity by the multitude of decisions they make from day by day. These decisions require courage.", hant: "人通過日復一日所作的無數決定，獲得價值與尊嚴。這些決定需要勇氣。", source: "罗洛·梅《创造的勇气》"},
+    // ---- 2026-12-20 上新：存在主义 / 生存哲学（20 句，简 / 繁 / 英）----
+    {zh: "当一个人把自己与一种永恒的力量联系起来，联系到永远；当他接受自己是那个时间永远无法抹去的人；当他在永恒而不误的意义上意识到自己正是他所是的那个人——这是一个严肃而重大的时刻。", en: "It is an earnest and significant moment when a person links himself to an eternal power for an eternity, when he accepts himself as the one whose remembrance time will never erase, when in an eternal and unerring sense he becomes conscious of himself as the person he is.", hant: "當一個人把自己與一種永恆的力量聯繫起來，聯繫到永遠；當他接受自己是那個時間永遠無法抹去的人；當他在永恆而不誤的意義上意識到自己正是他所是的那個人——這是一個嚴肅而重大的時刻。", source: "克尔凯郭尔《非此即彼》"},
+    {zh: "否认偶然的人。——“没有胜利者相信偶然。”", en: "Those who deny chance. — 'No victor believes in chance.'", hant: "否認偶然的人。——「沒有勝利者相信偶然。」", source: "尼采《快乐的科学》"},
+    {zh: "神父们、教师们，我思索：“地狱是什么？”我认为，地狱就是不能爱的痛苦。", en: "Fathers and teachers, I ponder, 'What is hell?' I maintain that it is the suffering of being unable to love.", hant: "神父們、教師們，我思索：「地獄是什麼？」我認為，地獄就是不能愛的痛苦。", source: "陀思妥耶夫斯基《卡拉马佐夫兄弟》"},
+    {zh: "有血有肉的人；出生、受苦、死亡的人——尤其，是会死的人；吃、喝、玩耍、睡觉、思考、意欲的人；能被看见、被听见的人；兄弟，真正的兄弟。", en: "The man of flesh and bone; the man who is born, suffers, and dies—above all, who dies; the man who eats and drinks and plays and sleeps and thinks and wills; the man who is seen and heard; the brother, the real brother.", hant: "有血有肉的人；出生、受苦、死亡的人——尤其，是會死的人；吃、喝、玩耍、睡覺、思考、意欲的人；能被看見、被聽見的人；兄弟，真正的兄弟。", source: "乌纳穆诺《生命的悲剧意识》"},
+    {zh: "言语并不能很好地表达思想。思想一经表达，立刻总会变得有点不同，有点扭曲，有点愚蠢。", en: "Words do not express thoughts very well. They always become a little different immediately they are expressed, a little distorted, a little foolish.", hant: "言語並不能很好地表達思想。思想一經表達，立刻總會變得有點不同，有點扭曲，有點愚蠢。", source: "黑塞《悉达多》"},
+    {zh: "基本词“我—你”建立了关系的世界。", en: "The primary word I-Thou establishes the world of relation.", hant: "基本詞「我—你」建立了關係的世界。", source: "马丁·布伯《我与你》"},
+    {zh: "一个人以怎样的方式面对失败，决定了他将成为怎样的人。", en: "The way in which man approaches his failure determines what he will become.", hant: "一個人以怎樣的方式面對失敗，決定了他將成為怎樣的人。", source: "雅斯贝尔斯《智慧之路》"},
+    {zh: "希望在于确信：在存在的核心深处，超越一切事实、一切清单与一切计算，有一个神秘的原则与我默契相通；它必然会意愿我所意愿的——只要我所意愿的配得上被意愿，并且确实是我整个存在所意愿的。", en: "Hope consists in asserting that there is at the heart of being, beyond all data, beyond all inventories and all calculations, a mysterious principle which is in connivance with me, which cannot but will that which I will, if what I will deserves to be willed and is, in fact, willed by the whole of my being.", hant: "希望在於確信：在存在的核心深處，超越一切事實、一切清單與一切計算，有一個神秘的原則與我默契相通；它必然會意願我所意願的——只要我所意願的配得上被意願，並且確實是我整個存在所意願的。", source: "加布里埃尔·马塞尔《论本体论的奥秘》"},
+    {zh: "我觉得如此美妙的，正是这一点：没有一天——用旧式的话说，几乎没有一天——不在我们的知识上添一点新知，无论多么微小；我是说那一点增添，只要人肯下功夫。", en: "That is what I find so wonderful, that not a day goes by - to speak in the old style - hardly a day, without some addition to one's knowledge however trifling, the addition I mean, provided one takes the pains.", hant: "我覺得如此美妙的，正是這一點：沒有一天——用舊式的話說，幾乎沒有一天——不在我們的知識上添一點新知，無論多麼微小；我是說那一點增添，只要人肯下功夫。", source: "塞缪尔·贝克特《美好的日子》"},
+    {zh: "在这一关联中处处都有这样一个因素在起作用：“我能够、也正在这样做，但我也可以换一种做法。”这并不损害一个事实：这种“自由”，像一切自由一样，始终可能遭遇阻碍。", en: "Everywhere in this connexion an \"I can and do, but I can also do otherwise than I am doing\" plays its part — without detriment to the fact that this \"freedom\", like every other, is always open to possible hindrances.", hant: "在這一關聯中處處都有這樣一個因素在起作用：「我能夠、也正在這樣做，但我也可以換一種做法。」這並不損害一個事實：這種「自由」，像一切自由一樣，始終可能遭遇阻礙。", source: "胡塞尔《笛卡尔式的沉思》"},
+    {zh: "落到实际生活中，这意味着：我们的目标，是以自由、诚实和责任感活过每一个时刻。", en: "The practical implication is that one's goal is to live each moment with freedom, honesty and responsibility.", hant: "落到實際生活中，這意味著：我們的目標，是以自由、誠實和責任感活過每一個時刻。", source: "罗洛·梅《寻找自我的人》"},
+    {zh: "真正重要的，并不是我们对生活抱有什么期待，而是生活对我们抱有什么期待。", en: "It did not really matter what we expected from life, but rather what life expected from us.", hant: "真正重要的，並不是我們對生活抱有什麼期待，而是生活對我們抱有什麼期待。", source: "维克多·弗兰克尔《活出意义来》"},
+    {zh: "愿永恒之光赐予我们的，不是活下去和工作的理由，而是一种圆满感——圆满到使寻找任何这样的理由都不再必要。", en: "May the eternal light give, not a reason for living and working, but a sense of completeness which makes the search for any such reason unnecessary.", hant: "願永恆之光賜予我們的，不是活下去和工作的理由，而是一種圓滿感——圓滿到使尋找任何這樣的理由都不再必要。", source: "薇依《重负与神恩》"},
+    {zh: "真理并不只“栖居”于“内在的人”之中；更准确地说，并不存在什么内在的人——人就在世界之中，也只有在世界之中，人才能认识自己。", en: "Truth does not ‘inhabit’ only ‘the inner man’, or more accurately, there is no inner man, man is in the world, and only in the world does he know himself.", hant: "真理並不只「棲居」於「內在的人」之中；更準確地說，並不存在什麼內在的人——人就在世界之中，也只有在世界之中，人才能認識自己。", source: "梅洛-庞蒂《知觉现象学》"},
+    {zh: "只有懂得人生意味着有所贡献的人，才能勇敢面对自己的困难，并很有可能成功。", en: "Only the individual who understands that life means contribution will be able to meet his difficulties with courage and with a good chance of success.", hant: "只有懂得人生意味著有所貢獻的人，才能勇敢面對自己的困難，並很有可能成功。", source: "阿德勒《自卑与超越》"},
+    {zh: "他意识到自己是一个积极而富有创造力的人，并认识到：人生的意义只有一个，那就是生活本身。", en: "He is aware of himself as an active and creative individual and recognizes that there is only one meaning of life: the act of living itself.", hant: "他意識到自己是一個積極而富有創造力的人，並認識到：人生的意義只有一個，那就是生活本身。", source: "弗洛姆《逃避自由》"},
+    {zh: "未经省察的人生，不值得人去过。", en: "The unexamined life is not worth living for a human being.", hant: "未經省察的人生，不值得人去過。", source: "柏拉图《申辩篇》"},
+    {zh: "Sapere aude！要有勇气运用你自己的理智！", en: "Sapere aude! Have courage to use your own understanding!", hant: "Sapere aude！要有勇氣運用你自己的理智！", source: "康德《回答这个问题：什么是启蒙？》"},
+    {zh: "正是梦想有可能成真，才让人生变得有趣。", en: "It’s the possibility of having a dream come true that makes life interesting.", hant: "正是夢想有可能成真，才讓人生變得有趣。", source: "保罗·柯艾略《牧羊少年奇幻之旅》"},
+    {zh: "我拒绝接受人类的终结。", en: "I decline to accept the end of man.", hant: "我拒絕接受人類的終結。", source: "福克纳《诺贝尔奖宴会演说》"},
 ];
 
 // ========== 出处（人物 / 作品）英译 ==========
 // 英文模式下，语录下方的出处也显示英文；没有对应译名的沿用中文原文。
 // 双语模式显示“中文 · English”。
 const sourceTranslations = {
+    "康德《回答这个问题：什么是启蒙？》": "Immanuel Kant, An Answer to the Question: What is Enlightenment?",
+    "加布里埃尔·马塞尔《论本体论的奥秘》": "Gabriel Marcel, On the Ontological Mystery",
     "黑塞《彼得·卡门青德》": "Hermann Hesse, Peter Camenzind",
     "薇依《人的位格》": "Simone Weil, Human Personality",
     "雅斯贝尔斯《世界观心理学》": "Karl Jaspers, Psychology of World Views",
@@ -806,6 +829,8 @@ const sourceTranslations = {
 // ========== 出处（人物 / 作品）繁体 ==========
 // 繁體模式下，语录下方的出处也显示繁體；没有对应译名的沿用原文。
 const sourceHantTranslations = {
+    "康德《回答这个问题：什么是启蒙？》": "康德《回答這個問題：什麼是啟蒙？》",
+    "加布里埃尔·马塞尔《论本体论的奥秘》": "加布里埃爾·馬塞爾《論本體論的奧秘》",
     "黑塞《彼得·卡门青德》": "黑塞《彼得·卡門青德》",
     "薇依《人的位格》": "薇依《人的位格》",
     "雅斯贝尔斯《世界观心理学》": "雅斯貝爾斯《世界觀心理學》",
