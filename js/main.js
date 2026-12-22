@@ -728,6 +728,27 @@ const bilingualContent = [
     {zh: "使用会损害甚至摧毁一切美。事物最崇高的功能，是被凝视。", en: "Use harms and even destroys beauty. The noblest function of an object is to be contemplated.", hant: "使用會損害甚至摧毀一切美。事物最崇高的功能，是被凝視。", source: "乌纳穆诺《雾》"},
     {zh: "如果真像自负的精明所想的那样，我们不该相信任何肉眼看不见的东西，那么我们首先就该放弃相信爱。", en: "If it were so, as conceited sagacity, proud of not being deceived, thinks, that we should believe nothing that we cannot see with our physical eyes, then we first and foremost ought to give up believing in love.", hant: "如果真像自負的精明所想的那樣，我們不該相信任何肉眼看不見的東西，那麼我們首先就該放棄相信愛。", source: "克尔凯郭尔《爱的作为》"},
     {zh: "与世界相连的方式可以是高尚的，也可以是平庸的，但即便是与最卑微的模式相连，也远比孤身一人要好得多。", en: "The kind of relatedness to the world may be noble or trivial, but even being related to the basest kind of pattern is immensely preferable to being alone.", hant: "與世界相連的方式可以是高尚的，也可以是平庸的，但即便是與最卑微的模式相連，也遠比孤身一人要好得多。", source: "弗洛姆《逃避自由》"},
+    // ---- 2026-12-23 上新：存在主义 / 生存哲学（20 句，简 / 繁 / 英）----
+    {zh: "对确定性的追求，会阻碍对意义的寻找。", en: "The quest for certainty blocks the search for meaning.", hant: "對確定性的追求，會阻礙對意義的尋找。", source: "弗洛姆《自为的人》"},
+    {zh: "人的生物学弱点，是人类文化的条件。", en: "Man’s biological weakness is the condition of human culture.", hant: "人的生物學弱點，是人類文化的條件。", source: "弗洛姆《逃避自由》"},
+    {zh: "一个人若不能深深回应这个世界，就不会常常感到悲伤。", en: "One cannot be deeply responsive to the world without being saddened very often.", hant: "一個人若不能深深回應這個世界，就不會常常感到悲傷。", source: "弗洛姆"},
+    {zh: "幸福是什么呢？不过是人与他所过的生活之间那份简单的和谐。", en: "But what is happiness except the simple harmony between a man and the life he leads?", hant: "幸福是什麼呢？不過是人與他所過的生活之間那份簡單的和諧。", source: "加缪《婚礼集》"},
+    {zh: "把赌注押在今生，比押在来生更好。", en: "It's better to bet on this life than on the next.", hant: "把賭注押在今生，比押在來生更好。", source: "加缪《快乐的死亡》"},
+    {zh: "什么比一切都更古老？是爱。什么比一切都活得更久？是爱。", en: "What is it that is older than everything? It is love. What is it that outlives everything? It is love.", hant: "什麼比一切都更古老？是愛。什麼比一切都活得更久？是愛。", source: "克尔凯郭尔《十八篇造就讲道》"},
+    {zh: "什么造就英雄？——同时直面自己最大的苦难与最高的希望。", en: "What makes Heroic?—To face simultaneously one's greatest suffering and one's highest hope.", hant: "什麼造就英雄？——同時直面自己最大的苦難與最高的希望。", source: "尼采《快乐的科学》"},
+    {zh: "当人睁开眼睛看向内心——当然，先让它看过外部，好从对照中受益——一切便变得多么清晰而简单。", en: "How all becomes clear and simple when one opens an eye on the within, having of course previously exposed it to the without, in order to benefit by the contrast.", hant: "當人睜開眼睛看向內心——當然，先讓它看過外部，好從對照中受益——一切便變得多麼清晰而簡單。", source: "塞缪尔·贝克特《无名者》"},
+    {zh: "我看见太阳；即使看不见太阳，我也知道它在那里。知道太阳在那里——这其中，就有整整一个人生。", en: "I see the sun, and if I don't see the sun, I know it's there. And there's a whole life in that, in knowing that the sun is there.", hant: "我看見太陽；即使看不見太陽，我也知道它在那裡。知道太陽在那裡——這其中，就有整整一個人生。", source: "陀思妥耶夫斯基《卡拉马佐夫兄弟》"},
+    {zh: "但在我们身上、在被命运捉弄的人类身上，有善与理性；我们能比自然与命运更强大，哪怕只有几个小时。我们能在需要时彼此靠近，彼此理解、彼此相爱，活着去安慰彼此。", en: "But there is good and reason in us, in human beings, with whom fortune plays, and we can be stronger than nature and fate, if only for a few hours. And we can draw close to one another in times of need, understand and love one another, and live to comfort each other.", hant: "但在我們身上、在被命運捉弄的人類身上，有善與理性；我們能比自然與命運更強大，哪怕只有幾個小時。我們能在需要時彼此靠近，彼此理解、彼此相愛，活著去安慰彼此。", source: "黑塞《格特鲁德》"},
+    {zh: "我得到了自由，去发现自己的倾向与天赋，去塑造自己内心最深的喜悦与悲伤，并把未来看作自己力量的希望与产物，而不是一个陌生的、更高的力量。", en: "I was given the freedom to discover my own inclination and talents, to fashion my inmost pleasures and sorrows myself and to regard the future not as an alien higher power but as the hope and product of my own strength.", hant: "我得到了自由，去發現自己的傾向與天賦，去塑造自己內心最深的喜悅與悲傷，並把未來看作自己力量的希望與產物，而不是一個陌生的、更高的力量。", source: "黑塞《格特鲁德》"},
+    {zh: "只提那些正派的人，难道还不够吗？诚然，他们只是少数。而且，他们永远都会是少数。然而，我恰恰在其中看到一种挑战：去加入这少数。因为世界正处于糟糕的境地，但除非我们每个人都尽力而为，一切还会变得更糟。", en: "Wouldn't it suffice just to refer to decent people? It is true that they form a minority. More than that, they always will remain a minority. And yet I see therein the very challenge to join the minority. For the world is in a bad state, but everything will become still worse unless each of us does his best.", hant: "只提那些正派的人，難道還不夠嗎？誠然，他們只是少數。而且，他們永遠都會是少數。然而，我恰恰在其中看到一種挑戰：去加入這少數。因為世界正處於糟糕的境地，但除非我們每個人都盡力而為，一切還會變得更糟。", source: "维克多·弗兰克尔《活出意义来》"},
+    {zh: "焦虑是比现实更好的老师，因为人可以靠避开令人不快的处境，暂时逃避现实；但焦虑是一种始终在场的教育来源，因为人把它带在自己身上。", en: "Anxiety is an even better teacher than reality, for one can temporarily evade reality by avoiding the distasteful situation; but anxiety is a source of education always present because one carries it within.", hant: "焦慮是比現實更好的老師，因為人可以靠避開令人不快的處境，暫時逃避現實；但焦慮是一種始終在場的教育來源，因為人把它帶在自己身上。", source: "罗洛·梅《焦虑的意义》"},
+    {zh: "在生活的岔路口，当问题是新生还是衰败时，那个能主动握住船舵、驶向自己所选航向的人，将决定新生的到来——哪怕这条航向与众人意愿相逆。", en: "At the parting of ways in the life-order, where the question is between the new creation or decay, that man will be decisive for new creation who is able on his own initiative to seize the helm and steer a course of his own choosing — even if that course be opposed to the will of the masses.", hant: "在生活的岔路口，當問題是新生還是衰敗時，那個能主動握住船舵、駛向自己所選航向的人，將決定新生的到來——哪怕這條航向與眾人意願相逆。", source: "雅斯贝尔斯《时代的精神状况》"},
+    {zh: "但希望的本质，正是不去计较个案；而且可以表明，希望有一种上升的辩证法，借此它升到一个超越一切经验性反驳的层面——那是救赎的层面，与任何形式的成功相对。", en: "But it is of the essence of hope to exclude the consideration of cases; moreover, it can be shown that there exists an ascending dialectic of hope, whereby hope rises to a plane which transcends the level of all possible empirical disproof—the plane of salvation as opposed to that of success in whatever form.", hant: "但希望的本質，正是不去計較個案；而且可以表明，希望有一種上升的辯證法，藉此它升到一個超越一切經驗性反駁的層面——那是救贖的層面，與任何形式的成功相對。", source: "加布里埃尔·马塞尔《论本体论的奥秘》"},
+    {zh: "你无法靠站在岸边看浪花翻涌来获得认识；你必须冒险投身其中，必须游泳，警醒并使出全力，哪怕有一刻你觉得自己快要失去意识；唯有如此，别无他途，你才能抵达人类学的洞见。", en: "You do not attain to knowledge by remaining on the shore and watching the foaming waves, you must make the venture and cast yourself in, you must swim, alert and with all your force, even if a moment comes when you think you are losing consciousness; in this way, and in no other, do you reach anthropological insight.", hant: "你無法靠站在岸邊看浪花翻湧來獲得認識；你必須冒險投身其中，必須游泳，警醒並使出全力，哪怕有一刻你覺得自己快要失去意識；唯有如此，別無他途，你才能抵達人類學的洞見。", source: "马丁·布伯《人与人之间》"},
+    {zh: "……因为幸福是要活出来、感受出来的东西，而不是靠推理或下定义得来的东西。", en: "...for happiness is a thing that is lived and felt, not a thing that is reasoned or defined.", hant: "……因為幸福是要活出來、感受出來的東西，而不是靠推理或下定義得來的東西。", source: "乌纳穆诺《生命的悲剧意识》"},
+    {zh: "人是不朽的，不是因为在一切生灵中唯有他拥有永不枯竭的声音，而是因为他有灵魂，有一种能够同情、牺牲与忍耐的精神。", en: "He is immortal, not because he alone among creatures has an inexhaustible voice, but because he has a soul, a spirit capable of compassion and sacrifice and endurance.", hant: "人是不朽的，不是因為在一切生靈中唯有他擁有永不枯竭的聲音，而是因為他有靈魂，有一種能夠同情、犧牲與忍耐的精神。", source: "福克纳《诺贝尔奖宴会演说》"},
+    {zh: "因为当我们爱的时候，我们总是努力成为比现在更好的自己。", en: "Because when we love, we always strive to become better than we are.", hant: "因為當我們愛的時候，我們總是努力成為比現在更好的自己。", source: "保罗·柯艾略《牧羊少年奇幻之旅》"},
+    {zh: "一年之中，夜晚和白天一样多，两者也一样长。即使是幸福的人生，也不能没有一定程度的黑暗；如果没有悲伤来平衡，“幸福”这个词就会失去意义。", en: "There are as many nights as days, and the one is just as long as the other in the year's course. Even a happy life cannot be without a measure of darkness, and the word \"happy\" would lose its meaning if it were not balanced by sadness.", hant: "一年之中，夜晚和白天一樣多，兩者也一樣長。即使是幸福的人生，也不能沒有一定程度的黑暗；如果沒有悲傷來平衡，「幸福」這個詞就會失去意義。", source: "荣格"},
 ];
 
 // ========== 出处（人物 / 作品）英译 ==========
@@ -868,6 +889,11 @@ const sourceTranslations = {
     "塞缪尔·贝克特《莫洛伊》": "Samuel Beckett, Molloy",
     "薇依《最初与最后的笔记本》": "Simone Weil, First and Last Notebooks",
     "陀思妥耶夫斯基《被侮辱与被损害的》": "Fyodor Dostoevsky, The Insulted and the Injured",
+    "加缪《婚礼集》": "Albert Camus, Nuptials",
+    "克尔凯郭尔《十八篇造就讲道》": "Søren Kierkegaard, Eighteen Upbuilding Discourses",
+    "罗洛·梅《焦虑的意义》": "Rollo May, The Meaning of Anxiety",
+    "马丁·布伯《人与人之间》": "Martin Buber, Between Man and Man",
+    "荣格": "Carl Jung",
 };
 
 // ========== 出处（人物 / 作品）繁体 ==========
@@ -1007,6 +1033,11 @@ const sourceHantTranslations = {
     "胡塞尔《纯粹现象学》": "胡塞爾《純粹現象學》",
     "加缪《海伦的流放》": "加繆《海倫的流放》",
     "加缪《抒情与批判散文》": "加繆《抒情與批判散文》",
+    "加缪《婚礼集》": "加繆《婚禮集》",
+    "克尔凯郭尔《十八篇造就讲道》": "克爾凱郭爾《十八篇造就講道》",
+    "罗洛·梅《焦虑的意义》": "羅洛·梅《焦慮的意義》",
+    "马丁·布伯《人与人之间》": "馬丁·布伯《人與人之間》",
+    "荣格": "榮格",
 };
 
 // 按当前语言取出处文字：英文取译名，双语取“中文 · English”，中文取原文。
