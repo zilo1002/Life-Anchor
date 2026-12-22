@@ -707,12 +707,35 @@ const bilingualContent = [
     {zh: "在某种意义上，痛苦在它找到意义的那一刻便不再是痛苦，比如牺牲的意义。", en: "In some ways suffering ceases to be suffering at the moment it finds a meaning, such as the meaning of a sacrifice.", hant: "在某種意義上，痛苦在它找到意義的那一刻便不再是痛苦，比如犧牲的意義。", source: "维克多·弗兰克尔《活出意义来》"},
     {zh: "潜在的佛陀已经存在于罪人之中；他的未来已经在那里。那潜在的、隐藏的佛陀，必须在他身上、在你身上、在每一个人身上被认出来。", en: "The potential Buddha already exists in the sinner; his future is already there. The potential hidden Buddha must be recognized in him, in you, in everybody.", hant: "潛在的佛陀已經存在於罪人之中；他的未來已經在那裡。那潛在的、隱藏的佛陀，必須在他身上、在你身上、在每一個人身上被認出來。", source: "黑塞《悉达多》"},
     {zh: "勇气不是与其他个人价值（如爱或忠诚）并列的一种美德。它是支撑一切其他美德与个人价值、并赋予它们现实性的根基。", en: "Courage is not a virtue of value among other personal values like love or fidelity. It is the foundation that underlies and gives reality to all other virtues and personal values.", hant: "勇氣不是與其他個人價值（如愛或忠誠）並列的一種美德。它是支撐一切其他美德與個人價值、並賦予它們現實性的根基。", source: "罗洛·梅《创造的勇气》"},
+    // ---- 2026-12-22 上新：存在主义 / 生存哲学（20 句，简 / 繁 / 英）----
+    {zh: "我不知道，哲学家的精神还会更希望成为什么，除了一个出色的舞者。", en: "I would not know what the spirit of a philosopher might wish more to be than a good dancer.", hant: "我不知道，哲學家的精神還會更希望成為什麼，除了一個出色的舞者。", source: "尼采《快乐的科学》"},
+    {zh: "他们所做的一切美好、精妙或伟大的事，首先都是对他们内心怀疑者的一种反驳。", en: "Everything good, fine or great they do is first of all an argument against the skeptic inside them.", hant: "他們所做的一切美好、精妙或偉大的事，首先都是對他們內心懷疑者的一種反駁。", source: "尼采《快乐的科学》"},
+    {zh: "对两个活了同样年数的人，世界总是给予同样总量的经验。是否意识到它们，取决于我们自己。", en: "To two men living the same number of years, the world always provides the same sum of experiences. It is up to us to be conscious of them.", hant: "對兩個活了同樣年數的人，世界總是給予同樣總量的經驗。是否意識到它們，取決於我們自己。", source: "加缪《西西弗斯神话》"},
+    {zh: "对于我们所爱的人，我们总是两次欺骗自己——第一次对他们有利，第二次对他们不利。", en: "We always deceive ourselves twice about the people we love — first to their advantage, then to their disadvantage.", hant: "對於我們所愛的人，我們總是兩次欺騙自己——第一次對他們有利，第二次對他們不利。", source: "加缪《快乐的死亡》"},
+    {zh: "在我看来，最智慧的人，是那个哪怕一个月一次，也能称自己为傻瓜的人。", en: "The wisest of all, in my opinion, is he who can, if only once a month, call himself a fool.", hant: "在我看來，最智慧的人，是那個哪怕一個月一次，也能稱自己為傻瓜的人。", source: "陀思妥耶夫斯基《波博克》"},
+    {zh: "梦与神话，都是我们对自己发出的重要讯息。", en: "Both dreams and myths are important communications from ourselves to ourselves.", hant: "夢與神話，都是我們對自己發出的重要訊息。", source: "弗洛姆"},
+    {zh: "勇气，是在获得自由时，去面对随之而来的焦虑的能力。", en: "Courage is the capacity to meet the anxiety which arises as one achieves freedom.", hant: "勇氣，是在獲得自由時，去面對隨之而來的焦慮的能力。", source: "罗洛·梅《寻找自我的人》"},
+    {zh: "理性就像一个公开的秘密，任何人、任何时候都能知晓；它是一片安静的空间，每个人都能通过自己的思考走进去。", en: "Reason is like an open secret that can become known to anyone at any time; it is the quiet space into which everyone can enter through his own thought.", hant: "理性就像一個公開的秘密，任何人、任何時候都能知曉；它是一片安靜的空間，每個人都能通過自己的思考走進去。", source: "雅斯贝尔斯"},
+    {zh: "我们无法避免冲突——与社会的冲突、与他人的冲突、与自己的冲突。冲突可能带来失败、生命的丧失和潜能的受限，但也可能带来更深的生活，以及更深远的统一的诞生，它们在孕育它们的张力中繁荣。", en: "We cannot avoid conflict, conflict with society, other individuals and with oneself. Conflicts may be the sources of defeat, lost life and a limitation of our potentiality but they may also lead to greater depth of living and the birth of more far-reaching unities, which flourish in the tensions that engender them.", hant: "我們無法避免衝突——與社會的衝突、與他人的衝突、與自己的衝突。衝突可能帶來失敗、生命的喪失和潛能的受限，但也可能帶來更深的生活，以及更深遠的統一的誕生，它們在孕育它們的張力中繁榮。", source: "雅斯贝尔斯"},
+    {zh: "批判精神最大的功绩，是它倾向于治愈狂热；而在我们这个狂热的时代，批判精神趋于消失，也是合乎逻辑的。", en: "The greatest merit of the critical spirit is that it tends to cure fanaticism, and it is logical enough that in our own fanatical times the critical spirit should tend to disappear.", hant: "批判精神最大的功績，是它傾向於治癒狂熱；而在我們這個狂熱的時代，批判精神趨於消失，也是合乎邏輯的。", source: "加布里埃尔·马塞尔《人对抗群众社会》"},
+    {zh: "然而，这正是我们命运崇高的忧郁：每一个“你”，在我们的世界里都必须变成一个“它”。", en: "This, however, is the sublime melancholy of our lot that every You must become an It in our world.", hant: "然而，這正是我們命運崇高的憂鬱：每一個「你」，在我們的世界裡都必須變成一個「它」。", source: "马丁·布伯《我与你》"},
+    {zh: "记忆是个体人格的基础，正如传统是一个民族集体人格的基础。我们活在记忆之中，我们的精神生活归根结底不过是记忆努力存续、努力把自己变成希望，是我们的过去努力把自己变成未来。", en: "Memory is the basis of individual personality, just as tradition is the basis of the collective personality of a people. We live in memory, and our spiritual life is at bottom simply the effort of our memory to persist, to transform itself into hope, the effort of our past to transform itself into our future.", hant: "記憶是個體人格的基礎，正如傳統是一個民族集體人格的基礎。我們活在記憶之中，我們的精神生活歸根結底不過是記憶努力存續、努力把自己變成希望，是我們的過去努力把自己變成未來。", source: "乌纳穆诺《生命的悲剧意识》"},
+    {zh: "尘世的虚空与爱，是真正诗歌的两个根本而触动人心的音符。没有哪一个被奏响时，不会让另一个随之震动。对流逝世界的虚空之感，在我们心中点燃爱——唯一能战胜虚空与短暂、唯一能让生命重新充盈并使之永恒的东西。", en: "The vanity of the passing world and love are the two fundamental and heart-penetrating notes of true poetry. And they are two notes of which neither can be sounded without causing the other to vibrate. The feeling of the vanity of the passing world kindles love in us, the only thing that triumphs over the vain and transitory, the only thing that fills life again and eternalizes it.", hant: "塵世的虛空與愛，是真正詩歌的兩個根本而觸動人心的音符。沒有哪一個被奏響時，不會讓另一個隨之震動。對流逝世界的虛空之感，在我們心中點燃愛——唯一能戰勝虛空與短暫、唯一能讓生命重新充盈並使之永恆的東西。", source: "乌纳穆诺《生命的悲剧意识》"},
+    {zh: "陷入习惯，就是开始不再存在。", en: "To fall into a habit is to begin to cease to be.", hant: "陷入習慣，就是開始不再存在。", source: "乌纳穆诺《生命的悲剧意识》"},
+    {zh: "没有什么会失去，没有什么会完全消逝，因为以某种方式，一切都被延续下来；一切在穿越时间之后，都会回到永恒。", en: "Nothing is lost, nothing wholly passes away, for in some way or another everything is perpetuated; and everything, after passing through time, returns to eternity.", hant: "沒有什麼會失去，沒有什麼會完全消逝，因為以某種方式，一切都被延續下來；一切在穿越時間之後，都會回到永恆。", source: "乌纳穆诺《生命的悲剧意识》"},
+    {zh: "我们的生命是一种希望，它不断把自己转化为记忆，而记忆又孕育出希望。让我们活下去吧！", en: "Our life is a hope which is continually converting itself into memory and memory in its turn begets hope. Give us leave to live!", hant: "我們的生命是一種希望，它不斷把自己轉化為記憶，而記憶又孕育出希望。讓我們活下去吧！", source: "乌纳穆诺《生命的悲剧意识》"},
+    {zh: "信仰是意志的行动——是灵魂朝着一种实践的真理、朝着一个人、朝着某种东西的运动，它使我们不只是理解生命，而是使我们活着。", en: "Faith is an act of the will — it is a movement of the soul towards a practical truth, towards a person, towards something that makes us not merely comprehend life, but that makes us live.", hant: "信仰是意志的行動——是靈魂朝著一種實踐的真理、朝著一個人、朝著某種東西的運動，它使我們不只是理解生命，而是使我們活著。", source: "乌纳穆诺《生命的悲剧意识》"},
+    {zh: "使用会损害甚至摧毁一切美。事物最崇高的功能，是被凝视。", en: "Use harms and even destroys beauty. The noblest function of an object is to be contemplated.", hant: "使用會損害甚至摧毀一切美。事物最崇高的功能，是被凝視。", source: "乌纳穆诺《雾》"},
+    {zh: "如果真像自负的精明所想的那样，我们不该相信任何肉眼看不见的东西，那么我们首先就该放弃相信爱。", en: "If it were so, as conceited sagacity, proud of not being deceived, thinks, that we should believe nothing that we cannot see with our physical eyes, then we first and foremost ought to give up believing in love.", hant: "如果真像自負的精明所想的那樣，我們不該相信任何肉眼看不見的東西，那麼我們首先就該放棄相信愛。", source: "克尔凯郭尔《爱的作为》"},
+    {zh: "与世界相连的方式可以是高尚的，也可以是平庸的，但即便是与最卑微的模式相连，也远比孤身一人要好得多。", en: "The kind of relatedness to the world may be noble or trivial, but even being related to the basest kind of pattern is immensely preferable to being alone.", hant: "與世界相連的方式可以是高尚的，也可以是平庸的，但即便是與最卑微的模式相連，也遠比孤身一人要好得多。", source: "弗洛姆《逃避自由》"},
 ];
 
 // ========== 出处（人物 / 作品）英译 ==========
 // 英文模式下，语录下方的出处也显示英文；没有对应译名的沿用中文原文。
 // 双语模式显示“中文 · English”。
 const sourceTranslations = {
+    "乌纳穆诺《雾》": "Miguel de Unamuno, Mist",
+    "陀思妥耶夫斯基《波博克》": "Fyodor Dostoevsky, Bobok",
     "康德《回答这个问题：什么是启蒙？》": "Immanuel Kant, An Answer to the Question: What is Enlightenment?",
     "加布里埃尔·马塞尔《论本体论的奥秘》": "Gabriel Marcel, On the Ontological Mystery",
     "黑塞《彼得·卡门青德》": "Hermann Hesse, Peter Camenzind",
@@ -850,6 +873,8 @@ const sourceTranslations = {
 // ========== 出处（人物 / 作品）繁体 ==========
 // 繁體模式下，语录下方的出处也显示繁體；没有对应译名的沿用原文。
 const sourceHantTranslations = {
+    "乌纳穆诺《雾》": "烏納穆諾《霧》",
+    "陀思妥耶夫斯基《波博克》": "陀思妥耶夫斯基《波博克》",
     "康德《回答这个问题：什么是启蒙？》": "康德《回答這個問題：什麼是啟蒙？》",
     "加布里埃尔·马塞尔《论本体论的奥秘》": "加布里埃爾·馬塞爾《論本體論的奧秘》",
     "黑塞《彼得·卡门青德》": "黑塞《彼得·卡門青德》",
