@@ -749,12 +749,38 @@ const bilingualContent = [
     {zh: "人是不朽的，不是因为在一切生灵中唯有他拥有永不枯竭的声音，而是因为他有灵魂，有一种能够同情、牺牲与忍耐的精神。", en: "He is immortal, not because he alone among creatures has an inexhaustible voice, but because he has a soul, a spirit capable of compassion and sacrifice and endurance.", hant: "人是不朽的，不是因為在一切生靈中唯有他擁有永不枯竭的聲音，而是因為他有靈魂，有一種能夠同情、犧牲與忍耐的精神。", source: "福克纳《诺贝尔奖宴会演说》"},
     {zh: "因为当我们爱的时候，我们总是努力成为比现在更好的自己。", en: "Because when we love, we always strive to become better than we are.", hant: "因為當我們愛的時候，我們總是努力成為比現在更好的自己。", source: "保罗·柯艾略《牧羊少年奇幻之旅》"},
     {zh: "一年之中，夜晚和白天一样多，两者也一样长。即使是幸福的人生，也不能没有一定程度的黑暗；如果没有悲伤来平衡，“幸福”这个词就会失去意义。", en: "There are as many nights as days, and the one is just as long as the other in the year's course. Even a happy life cannot be without a measure of darkness, and the word \"happy\" would lose its meaning if it were not balanced by sadness.", hant: "一年之中，夜晚和白天一樣多，兩者也一樣長。即使是幸福的人生，也不能沒有一定程度的黑暗；如果沒有悲傷來平衡，「幸福」這個詞就會失去意義。", source: "荣格"},
+    // ---- 2026-12-24 上新：存在主义 / 生存哲学（20 句，简 / 繁 / 英）----
+    {zh: "我仍然相信，这个世界没有终极意义。但我知道，其中有一样东西有意义，那就是人——因为人是唯一坚持要有意义的生灵。", en: "I continue to believe that this world has no ultimate meaning. But I know that something in it has a meaning and that is man, because he is the only creature to insist on having one.", hant: "我仍然相信，這個世界沒有終極意義。但我知道，其中有一樣東西有意義，那就是人——因為人是唯一堅持要有意義的生靈。", source: "加缪《致一位德国友人的信》"},
+    {zh: "没有一个在世上伟大过的人会被遗忘；每个人都以自己的方式伟大，而他的伟大，正与他所爱之物的伟大相称。", en: "No one who was great in the world will be forgotten, but everyone was great in his own way, and everyone in proportion to the greatness of that which he loved.", hant: "沒有一個在世上偉大過的人會被遺忘；每個人都以自己的方式偉大，而他的偉大，正與他所愛之物的偉大相稱。", source: "克尔凯郭尔《恐惧与战栗》"},
+    {zh: "不能蜕皮的蛇会死去；那些被阻碍着、无法改变看法的头脑也是如此，它们便不再是头脑。", en: "The snake that cannot cast its skin perishes. So too with those minds which are prevented from changing their views: they cease to be minds.", hant: "不能蛻皮的蛇會死去；那些被阻礙著、無法改變看法的頭腦也是如此，它們便不再是頭腦。", source: "尼采《曙光》"},
+    {zh: "寻找意味着心中有目标；找到则意味着自由、敞开，没有目标。", en: "Seeking means: to have a goal; but finding means: to be free, to be receptive, to have no goal.", hant: "尋找意味著心中有目標；找到則意味著自由、敞開，沒有目標。", source: "黑塞《悉达多》"},
+    {zh: "你必须找到自己的梦，路就会变得容易。但没有哪个梦会永远持续，一个梦之后总会有另一个梦，不要执着于任何一个。", en: "You must find your dream, then the way becomes easy. But there is no dream that lasts forever, each dream is followed by another, and one should not cling to any particular one.", hant: "你必須找到自己的夢，路就會變得容易。但沒有哪個夢會永遠持續，一個夢之後總會有另一個夢，不要執著於任何一個。", source: "黑塞《德米安》"},
+    {zh: "重要的是生命，唯有生命——那不断发现的过程，永恒而持续的过程，而不是发现本身。", en: "It's life that matters, nothing but life—the process of discovering, the everlasting and perpetual process, not the discovery itself, at all.", hant: "重要的是生命，唯有生命——那不斷發現的過程，永恆而持續的過程，而不是發現本身。", source: "陀思妥耶夫斯基《白痴》"},
+    {zh: "人有什么不能熬过去的呢！人是一种能适应任何境遇的生灵，我想，这正是关于人最好的定义。", en: "What cannot man live through! Man is a creature that can get accustomed to anything, and I think that is the best definition of him.", hant: "人有什麼不能熬過去的呢！人是一種能適應任何境遇的生靈，我想，這正是關於人最好的定義。", source: "陀思妥耶夫斯基《死屋手记》"},
+    {zh: "人不该去寻找抽象的生命意义。每个人都有自己特定的天职或使命，要去完成一项具体的、等待实现的任务。在这件事上，他无可替代，他的生命也无法重来。因此，每个人的任务，都和他实现它的独特机会一样，是独一无二的。", en: "One should not search for an abstract meaning of life. Everyone has his own specific vocation or mission in life to carry out a concrete assignment which demands fulfillment. Therein he cannot be replaced, nor can his life be repeated. Thus, everyone's task is as unique as is his specific opportunity to implement it.", hant: "人不該去尋找抽象的生命意義。每個人都有自己特定的天職或使命，要去完成一項具體的、等待實現的任務。在這件事上，他無可替代，他的生命也無法重來。因此，每個人的任務，都和他實現它的獨特機會一樣，是獨一無二的。", source: "维克多·弗兰克尔《活出意义来》"},
+    {zh: "爱意味着既向消极敞开自己，也向积极敞开——既迎接悲伤、哀痛与失望，也迎接喜悦、圆满，和一种我们此前不知道自己能够拥有的强烈意识。", en: "To love means to open ourselves to the negative as well as the positive — to grief, sorrow, and disappointment as well as to joy, fulfillment, and an intensity of consciousness we did not know was possible before.", hant: "愛意味著既向消極敞開自己，也向積極敞開——既迎接悲傷、哀痛與失望，也迎接喜悅、圓滿，和一種我們此前不知道自己能夠擁有的強烈意識。", source: "罗洛·梅《爱与意志》"},
+    {zh: "情感栖居在人心里，但人栖居在他的爱里。这不是比喻，而是真切的事实。爱不会紧抓着“我”，把“你”只当作自己的“内容”、自己的对象；爱存在于“我”与“你”之间。", en: "Feelings dwell in man; but man dwells in his love. That is no metaphor, but the actual truth. Love does not cling to the I in such a way as to have the Thou only for its \"content,\" its object; but love is between I and Thou.", hant: "情感棲居在人心裡，但人棲居在他的愛裡。這不是比喻，而是真切的事實。愛不會緊抓著「我」，把「你」只當作自己的「內容」、自己的對象；愛存在於「我」與「你」之間。", source: "马丁·布伯《我与你》"},
+    {zh: "这样行动吧：使你在自己和他人的判断中配得上永恒，使你成为不可替代的人，使你不配死去。", en: "Act so that in your own judgment and in the judgment of others you may merit eternity, act so that you may become irreplaceable, act so that you may not merit death.", hant: "這樣行動吧：使你在自己和他人的判斷中配得上永恆，使你成為不可替代的人，使你不配死去。", source: "乌纳穆诺《生命的悲剧意识》"},
+    {zh: "最平常的真理，当它涌遍整个灵魂时，就像一次启示。", en: "The most commonplace truth when it floods the whole soul is like a revelation.", hant: "最平常的真理，當它湧遍整個靈魂時，就像一次啟示。", source: "薇依《重负与神恩》"},
+    {zh: "使人成为哲学家的，是那种不停往返的运动：从知识回到无知，再从无知回到知识，并在这种运动中得到一种安息。", en: "What makes a philosopher is the movement which leads back without ceasing from knowledge to ignorance, from ignorance to knowledge, and a kind of rest in this movement.", hant: "使人成為哲學家的，是那種不停往返的運動：從知識回到無知，再從無知回到知識，並在這種運動中得到一種安息。", source: "梅洛-庞蒂《赞美哲学》"},
+    {zh: "我们唯有对所爱、所怜悯之物，才能有真正的认识。", en: "We can know nothing well save what we love, save what we pity.", hant: "我們唯有對所愛、所憐憫之物，才能有真正的認識。", source: "乌纳穆诺《生命的悲剧意识》"},
+    {zh: "每个人都有对他人感兴趣的能力；但这份能力需要训练和练习，否则它的发展就会受阻。", en: "Everybody has the capacity to be interested in others; but this capacity must be trained and exercised or its development will be frustrated.", hant: "每個人都有對他人感興趣的能力；但這份能力需要訓練和練習，否則它的發展就會受阻。", source: "阿德勒《自卑与超越》"},
+    {zh: "人似乎远比现代心理学理论所允许的更自主、更能自我主宰。", en: "Human beings seem to be far more autonomous and self-governed than modern psychological theory allows for.", hant: "人似乎遠比現代心理學理論所允許的更自主、更能自我主宰。", source: "马斯洛《动机与人格》"},
+    {zh: "一个人被爱，只因被爱。爱不需要理由。", en: "One is loved because one is loved. No reason is needed for loving.", hant: "一個人被愛，只因被愛。愛不需要理由。", source: "保罗·柯艾略《牧羊少年奇幻之旅》"},
+    {zh: "一切混沌之中都有一个宇宙，一切无序之中都有一种秘密的秩序。", en: "In all chaos there is a cosmos, in all disorder a secret order.", hant: "一切混沌之中都有一個宇宙，一切無序之中都有一種秘密的秩序。", source: "荣格《原型与集体无意识》"},
+    {zh: "在目的王国中，一切事物要么有价格，要么有尊严。有价格的东西可以被等价的他物替代；而高于一切价格、因而不容许任何等价物的东西，则有尊严。", en: "In the kingdom of ends everything has either a price or a dignity. What has a price can be replaced by something else as its equivalent; what on the other hand is raised above all price and therefore admits of no equivalent has a dignity.", hant: "在目的王國中，一切事物要麼有價格，要麼有尊嚴。有價格的東西可以被等價的他物替代；而高於一切價格、因而不容許任何等價物的東西，則有尊嚴。", source: "康德《道德形而上学奠基》"},
+    {zh: "在悲伤与虚无之间，我选择悲伤。", en: "Between grief and nothing I will take grief.", hant: "在悲傷與虛無之間，我選擇悲傷。", source: "福克纳《野棕榈》"},
 ];
 
 // ========== 出处（人物 / 作品）英译 ==========
 // 英文模式下，语录下方的出处也显示英文；没有对应译名的沿用中文原文。
 // 双语模式显示“中文 · English”。
 const sourceTranslations = {
+    "加缪《致一位德国友人的信》": "Albert Camus, Letters to a German Friend",
+    "尼采《曙光》": "Friedrich Nietzsche, Daybreak",
+    "陀思妥耶夫斯基《死屋手记》": "Fyodor Dostoevsky, The House of the Dead",
+    "荣格《原型与集体无意识》": "Carl Jung, The Archetypes and the Collective Unconscious",
+    "福克纳《野棕榈》": "William Faulkner, The Wild Palms",
     "乌纳穆诺《雾》": "Miguel de Unamuno, Mist",
     "陀思妥耶夫斯基《波博克》": "Fyodor Dostoevsky, Bobok",
     "康德《回答这个问题：什么是启蒙？》": "Immanuel Kant, An Answer to the Question: What is Enlightenment?",
@@ -899,6 +925,11 @@ const sourceTranslations = {
 // ========== 出处（人物 / 作品）繁体 ==========
 // 繁體模式下，语录下方的出处也显示繁體；没有对应译名的沿用原文。
 const sourceHantTranslations = {
+    "加缪《致一位德国友人的信》": "加繆《致一位德國友人的信》",
+    "尼采《曙光》": "尼采《曙光》",
+    "陀思妥耶夫斯基《死屋手记》": "陀思妥耶夫斯基《死屋手記》",
+    "荣格《原型与集体无意识》": "榮格《原型與集體無意識》",
+    "福克纳《野棕榈》": "福克納《野棕櫚》",
     "乌纳穆诺《雾》": "烏納穆諾《霧》",
     "陀思妥耶夫斯基《波博克》": "陀思妥耶夫斯基《波博克》",
     "康德《回答这个问题：什么是启蒙？》": "康德《回答這個問題：什麼是啟蒙？》",
