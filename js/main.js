@@ -770,12 +770,34 @@ const bilingualContent = [
     {zh: "一切混沌之中都有一个宇宙，一切无序之中都有一种秘密的秩序。", en: "In all chaos there is a cosmos, in all disorder a secret order.", hant: "一切混沌之中都有一個宇宙，一切無序之中都有一種秘密的秩序。", source: "荣格《原型与集体无意识》"},
     {zh: "在目的王国中，一切事物要么有价格，要么有尊严。有价格的东西可以被等价的他物替代；而高于一切价格、因而不容许任何等价物的东西，则有尊严。", en: "In the kingdom of ends everything has either a price or a dignity. What has a price can be replaced by something else as its equivalent; what on the other hand is raised above all price and therefore admits of no equivalent has a dignity.", hant: "在目的王國中，一切事物要麼有價格，要麼有尊嚴。有價格的東西可以被等價的他物替代；而高於一切價格、因而不容許任何等價物的東西，則有尊嚴。", source: "康德《道德形而上学奠基》"},
     {zh: "在悲伤与虚无之间，我选择悲伤。", en: "Between grief and nothing I will take grief.", hant: "在悲傷與虛無之間，我選擇悲傷。", source: "福克纳《野棕榈》"},
+    // ---- 2026-12-25 上新：存在主义 / 生存哲学（20 句，简 / 繁 / 英）----
+    {zh: "能弯曲的心是有福的；它们永远不会破碎。", en: "Blessed are the hearts that can bend; they shall never be broken.", hant: "能彎曲的心是有福的；它們永遠不會破碎。", source: "加缪《快乐的死亡》"},
+    {zh: "但归根结底，人活下去所需的勇气，比自杀所需的更多。", en: "But in the end one needs more courage to live than to kill himself.", hant: "但歸根結底，人活下去所需的勇氣，比自殺所需的更多。", source: "加缪《快乐的死亡》"},
+    {zh: "如果世界是清晰的，艺术就不会存在。", en: "If the world were clear, art would not exist.", hant: "如果世界是清晰的，藝術就不會存在。", source: "加缪《西西弗斯神话》"},
+    {zh: "人通过发现那些偏离正道的路，才认清自己的道路。", en: "One recognizes one's course by discovering the paths that stray from it.", hant: "人通過發現那些偏離正道的路，才認清自己的道路。", source: "加缪《西西弗斯神话》"},
+    {zh: "在所有教人耐心与清醒的学校里，创造是最有效的一所。", en: "Of all the schools of patience and lucidity, creation is the most effective.", hant: "在所有教人耐心與清醒的學校裡，創造是最有效的一所。", source: "加缪《西西弗斯神话》"},
+    {zh: "他的命运属于他自己。他的岩石，是他自己的事。", en: "His fate belongs to him. His rock is his thing.", hant: "他的命運屬於他自己。他的岩石，是他自己的事。", source: "加缪《西西弗斯神话》"},
+    {zh: "在思想上最大的节省，是接受世界不可理解——并把注意力放到人身上。", en: "The greatest saving one can make in the order of thought is to accept the unintelligibility of the world — and to pay attention to man.", hant: "在思想上最大的節省，是接受世界不可理解——並把注意力放到人身上。", source: "加缪《笔记》"},
+    {zh: "我们始终与自己相伴。", en: "We are always in our own company.", hant: "我們始終與自己相伴。", source: "尼采《快乐的科学》"},
+    {zh: "思想是我们情感的影子——总是更暗、更空、更简单。", en: "Thoughts are the shadows of our feelings — always darker, emptier, simpler.", hant: "思想是我們情感的影子——總是更暗、更空、更簡單。", source: "尼采《快乐的科学》"},
+    {zh: "人被说成是理性的动物。我不知道为什么不把他定义为情感的动物。也许，使他区别于其他动物的，是感受，而不是理性。", en: "Man is said to be a reasoning animal. I do not know why he has not been defined as an affective or feeling animal. Perhaps that which differentiates him from other animals is feeling rather than reason.", hant: "人被說成是理性的動物。我不知道為什麼不把他定義為情感的動物。也許，使他區別於其他動物的，是感受，而不是理性。", source: "乌纳穆诺《生命的悲剧意识》"},
+    {zh: "真理是 sum, ergo cogito——我存在，所以我思考，尽管并非一切存在之物都会思考。", en: "The truth is sum, ergo cogito — I am, therefore I think, although not everything that is thinks.", hant: "真理是 sum, ergo cogito——我存在，所以我思考，儘管並非一切存在之物都會思考。", source: "乌纳穆诺《生命的悲剧意识》"},
+    {zh: "命运不在人身上，而在人的周围。", en: "Fate is not in man but around him.", hant: "命運不在人身上，而在人的周圍。", source: "加缪《快乐的死亡》"},
+    {zh: "荒谬的人说“是”，从此他的努力将永不停息。", en: "The absurd man says yes and his effort will henceforth be unceasing.", hant: "荒謬的人說「是」，從此他的努力將永不停息。", source: "加缪《西西弗斯神话》"},
+    {zh: "这是艺术永恒的起源：一个人面对一个形象，它想借他成为作品。它不是他灵魂的虚构，而是向灵魂显现、并要求灵魂发挥创造力的东西。", en: "This is the eternal origin of art that a human being confronts a form that wants to become a work through him. Not a figment of his soul but something that appears to the soul and demands the soul's creative power.", hant: "這是藝術永恆的起源：一個人面對一個形象，它想借他成為作品。它不是他靈魂的虛構，而是向靈魂顯現、並要求靈魂發揮創造力的東西。", source: "马丁·布伯《我与你》"},
+    {zh: "说到底，我们都理解那最高的东西。一个孩子、最简单的人和最有智慧的人，都理解那最高的东西。", en: "Basically we all understand the highest. A child, the simplest person, and the wisest all understand the highest.", hant: "說到底，我們都理解那最高的東西。一個孩子、最簡單的人和最有智慧的人，都理解那最高的東西。", source: "克尔凯郭尔《爱的作为》"},
+    {zh: "每个人都能施展魔法，每个人都能抵达目标——只要他能够思考，能够等待，能够斋戒。", en: "Everyone can perform magic, everyone can reach his goals, if he is able to think, if he is able to wait, if he is able to fast.", hant: "每個人都能施展魔法，每個人都能抵達目標——只要他能夠思考，能夠等待，能夠齋戒。", source: "黑塞《悉达多》"},
+    {zh: "意义与真实并不藏在事物背后的某处，它们就在事物之中，在一切事物之中。", en: "Meaning and reality were not hidden somewhere behind things, they were in them, in all of them.", hant: "意義與真實並不藏在事物背後的某處，它們就在事物之中，在一切事物之中。", source: "黑塞《悉达多》"},
+    {zh: "唯有不带欲望、不执着于对象的努力，才必然蕴含回报。", en: "It is only effort without desire (not attached to an object) which infallibly contains a reward.", hant: "唯有不帶欲望、不執著於對象的努力，才必然蘊含回報。", source: "薇依《重负与神恩》"},
+    {zh: "爱是神与人的老师，因为没有人能在不渴望学习的情况下学会。", en: "Love is the teacher of gods and men, for no one learns without desiring to learn.", hant: "愛是神與人的老師，因為沒有人能在不渴望學習的情況下學會。", source: "薇依《重负与神恩》"},
+    {zh: "我们与每一个人的关系，应当是一个宇宙观与另一个宇宙观的关系，而不是与宇宙某一部分的关系。", en: "We should have with each person the relationship of one conception of the universe to another conception of the universe, and not to a part of the universe.", hant: "我們與每一個人的關係，應當是一個宇宙觀與另一個宇宙觀的關係，而不是與宇宙某一部分的關係。", source: "薇依《重负与神恩》"},
 ];
 
 // ========== 出处（人物 / 作品）英译 ==========
 // 英文模式下，语录下方的出处也显示英文；没有对应译名的沿用中文原文。
 // 双语模式显示“中文 · English”。
 const sourceTranslations = {
+    "加缪《笔记》": "Albert Camus, Notebooks",
     "加缪《致一位德国友人的信》": "Albert Camus, Letters to a German Friend",
     "尼采《曙光》": "Friedrich Nietzsche, Daybreak",
     "陀思妥耶夫斯基《死屋手记》": "Fyodor Dostoevsky, The House of the Dead",
@@ -925,6 +947,7 @@ const sourceTranslations = {
 // ========== 出处（人物 / 作品）繁体 ==========
 // 繁體模式下，语录下方的出处也显示繁體；没有对应译名的沿用原文。
 const sourceHantTranslations = {
+    "加缪《笔记》": "加繆《筆記》",
     "加缪《致一位德国友人的信》": "加繆《致一位德國友人的信》",
     "尼采《曙光》": "尼采《曙光》",
     "陀思妥耶夫斯基《死屋手记》": "陀思妥耶夫斯基《死屋手記》",
