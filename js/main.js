@@ -833,12 +833,41 @@ const bilingualContent = [
     {zh: "具体来说，我认为意义疗法在于帮助他人看见生命的意义。但我们无法把意义“给”别人的生命。", en: "Specifically I see Logotherapy in helping others to see meaning in life. But we cannot \"give\" meaning to the life of others.", hant: "具體來說，我認為意義療法在於幫助他人看見生命的意義。但我們無法把意義「給」別人的生命。", source: "维克多·弗兰克尔"},
     {zh: "人是唯一一种动物：他自身的存在对他而言是一个问题，他必须解决，也无法逃避。", en: "Man is the only animal for whom his own existence is a problem which he has to solve and from which he cannot escape.", hant: "人是唯一一種動物：他自身的存在對他而言是一個問題，他必須解決，也無法逃避。", source: "弗洛姆《自为的人》"},
     {zh: "美德没有主人：尊崇她的人，将得到更多；轻慢她的人，将得到更少。责任在选择者身上。苍天无罪。", en: "Virtue owns no master: he who honors her shall have more of her, and he who slights her, less. The responsibility lies with the chooser. Heaven is guiltless.", hant: "美德沒有主人：尊崇她的人，將得到更多；輕慢她的人，將得到更少。責任在選擇者身上。蒼天無罪。", source: "柏拉图《理想国》"},
+    // ---- 2026-12-28 上新：存在主义 / 生存哲学（20 句，简 / 繁 / 英）----
+    {zh: "人性这根弯曲的木头，做不出任何笔直的东西。", en: "Out of the crooked timber of humanity, no straight thing was ever made.", hant: "人性這根彎曲的木頭，做不出任何筆直的東西。", source: "康德《世界公民观点之下的普遍历史观念》"},
+    {zh: "每个清晨，我都要重新思量那条界线——在爱的行动说“是”、权力的行动说“不”之间；并向前迈进，敬重现实。", en: "Every morning / I shall concern myself anew about the boundary / Between the love-deed-Yes and the power-deed-No / And pressing forward honor reality.", hant: "每個清晨，我都要重新思量那條界線——在愛的行動說「是」、權力的行動說「不」之間；並向前邁進，敬重現實。", source: "马丁·布伯《权力与爱》"},
+    {zh: "一个人能迎向焦虑的程度，取决于他的价值是否比威胁更强。", en: "A person can meet anxiety to the extent that his values are stronger than the threat.", hant: "一個人能迎向焦慮的程度，取決於他的價值是否比威脅更強。", source: "罗洛·梅《心理学与人的困境》"},
+    {zh: "生命在我看来，始终像一株靠根茎活着的植物。它真正的生命看不见，藏在根茎里。", en: "Life has always seemed to me like a plant that lives on its rhizome. Its true life is invisible, hidden in the rhizome.", hant: "生命在我看來，始終像一株靠根莖活著的植物。它真正的生命看不見，藏在根莖裡。", source: "荣格《回忆·梦·思考》"},
+    {zh: "无论我们做什么，我们的行动都是自己对人生处境的回答：它显露了我们认为什么是必要的、合适的、可能的、值得向往的。", en: "Whatever we do, our actions are our own answer to the situation of human life: they reveal what we think necessary, and fitting, and possible, and desirable.", hant: "無論我們做什麼，我們的行動都是自己對人生處境的回答：它顯露了我們認為什麼是必要的、合適的、可能的、值得嚮往的。", source: "阿德勒《生命对你意味着什么》"},
+    {zh: "教育，是学习成长，学习朝什么成长，学习什么是好、什么是坏，什么是值得向往、什么不值得，学习选择什么、不选择什么。", en: "Education is learning to grow, learning what to grow toward, learning what is good and bad, learning what is desirable and undesirable, learning what to choose and what not to choose.", hant: "教育，是學習成長，學習朝什麼成長，學習什麼是好、什麼是壞，什麼是值得嚮往、什麼不值得，學習選擇什麼、不選擇什麼。", source: "马斯洛《人性的远方》"},
+    {zh: "孩子会爱，也渴望被爱；比起仇恨式失败带来的胜利，他们更喜欢成就带来的喜悦。", en: "Children love and want to be loved and they very much prefer the joy of accomplishment to the triumph of hateful failure.", hant: "孩子會愛，也渴望被愛；比起仇恨式失敗帶來的勝利，他們更喜歡成就帶來的喜悅。", source: "埃里克森《童年与社会》"},
+    {zh: "嫉妒、猜忌、野心、种种贪婪，都是激情；爱则是一种行动，是人运用自身力量的实践，只能在自由中践行，永远不能出于强迫。", en: "Envy, jealousy, ambition, any kind of greed are passions; love is an action, the practice of human power, which can be practiced only in freedom and never as a result of compulsion.", hant: "嫉妒、猜忌、野心、種種貪婪，都是激情；愛則是一種行動，是人運用自身力量的實踐，只能在自由中踐行，永遠不能出於強迫。", source: "弗洛姆《爱的艺术》"},
+    {zh: "哲学则唤醒我们去面对自身存在与世界存在中成问题之处，以至于我们永远无法摆脱寻找解决之道的渴望。", en: "Philosophy, on the other hand, arouses us to what is problematic in our own existence and in that of the world, to such a point that we shall never be cured of searching for a solution.", hant: "哲學則喚醒我們去面對自身存在與世界存在中成問題之處，以至於我們永遠無法擺脫尋找解決之道的渴望。", source: "梅洛-庞蒂《赞美哲学》"},
+    {zh: "随着反抗，觉醒诞生了。", en: "With rebellion, awareness is born.", hant: "隨著反抗，覺醒誕生了。", source: "加缪《反抗者》"},
+    {zh: "我也许能活三十年，也许四十年，也许只有一天：因此我决心用好这一天——用好我在这三十年、或这仅有的一天里要说的话；我决心这样度过它：哪怕我过去的人生没有一天用得好，这一天，靠着上帝的帮助，也要过好。", en: "I may live for thirty years, or perhaps forty, or maybe just one day: therefore I have resolved to use this day, or whatever I have to say in these thirty years or whatever I have to say this one day I may have to live — I have resolved to use it in such a way that if not one day in my whole past life has been used well, this one by the help of God will be.", hant: "我也許能活三十年，也許四十年，也許只有一天：因此我決心用好這一天——用好我在這三十年、或這僅有的一天裡要說的話；我決心這樣度過它：哪怕我過去的人生沒有一天用得好，這一天，靠著上帝的幫助，也要過好。", source: "克尔凯郭尔《日记》"},
+    {zh: "人生难道不是短了百倍，根本不该拿来无聊吗？", en: "Is not life a hundred times too short for us — to bore ourselves?", hant: "人生難道不是短了百倍，根本不該拿來無聊嗎？", source: "尼采《善恶的彼岸》"},
+    {zh: "我们要为自己的存在向自己负责；因此，我们要做自己人生的真正掌舵者，不让它沦为一次无心的偶然。", en: "We are responsible to ourselves for our own existence; consequently we want to be the true helmsman of this existence and refuse to allow our existence to resemble a mindless act of chance.", hant: "我們要為自己的存在向自己負責；因此，我們要做自己人生的真正掌舵者，不讓它淪為一次無心的偶然。", source: "尼采《不合时宜的沉思·作为教育家的叔本华》"},
+    {zh: "生命只要是生命，就必然包含着正义。", en: "Life, in that it is life, necessarily entails justice.", hant: "生命只要是生命，就必然包含著正義。", source: "马丁·布伯"},
+    {zh: "一个人、乃至一个民族能达到的最高勇气，是敢于面对嘲笑；更进一步，是敢于让自己显得可笑，也不因此退缩。", en: "The greatest height of heroism to which an individual, like a people, can attain is to know how to face ridicule; better still, to know how to make oneself ridiculous and not to shrink from the ridicule.", hant: "一個人、乃至一個民族能達到的最高勇氣，是敢於面對嘲笑；更進一步，是敢於讓自己顯得可笑，也不因此退縮。", source: "乌纳穆诺《生命的悲剧意识》"},
+    {zh: "不确定、怀疑、与最终命运之谜的长久搏斗、内心的绝望、没有坚固根基——这些，恰恰可以成为一种伦理的根基。", en: "Uncertainty, doubt, perpetual wrestling with the mystery of our final destiny, mental despair, and the lack of any solid and stable foundation, may be the basis of an ethic.", hant: "不確定、懷疑、與最終命運之謎的長久搏鬥、內心的絕望、沒有堅固根基——這些，恰恰可以成為一種倫理的根基。", source: "乌纳穆诺《生命的悲剧意识》"},
+    {zh: "你会见到巨大的悲伤，而在那悲伤中，你会幸福。这是我留给你的最后的话：在悲伤中寻找幸福。", en: "You will see great sorrow, and in that sorrow you will be happy. This is my last message to you: in sorrow seek happiness.", hant: "你會見到巨大的悲傷，而在那悲傷中，你會幸福。這是我留給你的最後的話：在悲傷中尋找幸福。", source: "陀思妥耶夫斯基《卡拉马佐夫兄弟》"},
+    {zh: "没有人能毫无痛苦地成为一个完整的人。", en: "One does not become fully human painlessly.", hant: "沒有人能毫無痛苦地成為一個完整的人。", source: "罗洛·梅"},
+    {zh: "恨不是爱的对立面，冷漠才是。", en: "Hate is not the opposite of love; apathy is.", hant: "恨不是愛的對立面，冷漠才是。", source: "罗洛·梅《爱与意志》"},
+    {zh: "作为身体，每个人都是单一的；作为灵魂，从来不是。", en: "As a body everyone is single, as a soul never.", hant: "作為身體，每個人都是單一的；作為靈魂，從來不是。", source: "黑塞《荒原狼》"},
 ];
 
 // ========== 出处（人物 / 作品）英译 ==========
 // 英文模式下，语录下方的出处也显示英文；没有对应译名的沿用中文原文。
 // 双语模式显示“中文 · English”。
 const sourceTranslations = {
+    "康德《世界公民观点之下的普遍历史观念》": "Immanuel Kant, Idea for a Universal History with a Cosmopolitan Purpose",
+    "马丁·布伯《权力与爱》": "Martin Buber, Power and Love",
+    "罗洛·梅《心理学与人的困境》": "Rollo May, Psychology and the Human Dilemma",
+    "阿德勒《生命对你意味着什么》": "Alfred Adler, What Life Should Mean to You",
+    "马斯洛《人性的远方》": "Abraham Maslow, The Farther Reaches of Human Nature",
+    "埃里克森《童年与社会》": "Erik Erikson, Childhood and Society",
+    "尼采《不合时宜的沉思·作为教育家的叔本华》": "Friedrich Nietzsche, Untimely Meditations: Schopenhauer as Educator",
+    "罗洛·梅": "Rollo May",
     "雅斯贝尔斯《德国罪责问题》": "Karl Jaspers, The Question of German Guilt",
     "柏拉图《智者篇》": "Plato, Sophist",
     "维克多·弗兰克尔": "Viktor Frankl",
@@ -995,6 +1024,14 @@ const sourceTranslations = {
 // ========== 出处（人物 / 作品）繁体 ==========
 // 繁體模式下，语录下方的出处也显示繁體；没有对应译名的沿用原文。
 const sourceHantTranslations = {
+    "康德《世界公民观点之下的普遍历史观念》": "康德《世界公民觀點之下的普遍歷史觀念》",
+    "马丁·布伯《权力与爱》": "馬丁·布伯《權力與愛》",
+    "罗洛·梅《心理学与人的困境》": "羅洛·梅《心理學與人的困境》",
+    "阿德勒《生命对你意味着什么》": "阿德勒《生命對你意味著什麼》",
+    "马斯洛《人性的远方》": "馬斯洛《人性的遠方》",
+    "埃里克森《童年与社会》": "埃里克森《童年與社會》",
+    "尼采《不合时宜的沉思·作为教育家的叔本华》": "尼采《不合時宜的沉思·作為教育家的叔本華》",
+    "罗洛·梅": "羅洛·梅",
     "雅斯贝尔斯《德国罪责问题》": "雅斯貝爾斯《德國罪責問題》",
     "柏拉图《智者篇》": "柏拉圖《智者篇》",
     "维克多·弗兰克尔": "維克多·弗蘭克爾",
