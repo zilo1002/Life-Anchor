@@ -854,12 +854,36 @@ const bilingualContent = [
     {zh: "没有人能毫无痛苦地成为一个完整的人。", en: "One does not become fully human painlessly.", hant: "沒有人能毫無痛苦地成為一個完整的人。", source: "罗洛·梅"},
     {zh: "恨不是爱的对立面，冷漠才是。", en: "Hate is not the opposite of love; apathy is.", hant: "恨不是愛的對立面，冷漠才是。", source: "罗洛·梅《爱与意志》"},
     {zh: "作为身体，每个人都是单一的；作为灵魂，从来不是。", en: "As a body everyone is single, as a soul never.", hant: "作為身體，每個人都是單一的；作為靈魂，從來不是。", source: "黑塞《荒原狼》"},
+    // ---- 2026-12-29 上新：存在主义 / 生存哲学（20 句，简 / 繁 / 英）----
+    {zh: "神话是为想象而作的，好让想象把生命吹进它们里面。", en: "Myths are made for the imagination to breathe life into them.", hant: "神話是為想像而作的，好讓想像把生命吹進它們裡面。", source: "加缪《西西弗斯神话》"},
+    {zh: "先求上帝的国，也就是说，像百合与飞鸟一样，变得完全安静——其余的，便会加给你们。", en: "Seek first God's Kingdom, that is, become like the lilies and the birds, become perfectly silent — then shall the rest be added unto you.", hant: "先求上帝的國，也就是說，像百合與飛鳥一樣，變得完全安靜——其餘的，便會加給你們。", source: "克尔凯郭尔《田野的百合与空中的飞鸟》"},
+    {zh: "伟大的人，无论我们是在他工作最紧张的活动里，还是在他力量安然平衡时去理解他，都是有力量的——不由自主、沉着镇定的力量；但他并不渴求权力。他渴求的，是实现他心中的所想，是让精神成为血肉。", en: "The great man, whether we comprehend him in the most intense activity of his work or in the restful equipoise of his forces, is powerful, involuntarily and composedly powerful, but he is not avid for power. What he is avid for is the realization of what he has in mind, the incarnation of the spirit.", hant: "偉大的人，無論我們是在他工作最緊張的活動裡，還是在他力量安然平衡時去理解他，都是有力量的——不由自主、沉著鎮定的力量；但他並不渴求權力。他渴求的，是實現他心中的所想，是讓精神成為血肉。", source: "马丁·布伯《人与人之间》"},
+    {zh: "亲爱的不理解，多亏了你，我最终会成为我自己。", en: "Dear incomprehension, it's thanks to you I'll be myself, in the end.", hant: "親愛的不理解，多虧了你，我最終會成為我自己。", source: "塞缪尔·贝克特《无名者》"},
+    {zh: "说“我正在受苦”，比说“这风景真丑”要好。", en: "It is better to say, 'I am suffering' than 'this landscape is ugly'.", hant: "說「我正在受苦」，比說「這風景真醜」要好。", source: "薇依《重负与神恩》"},
+    {zh: "为了“无”而工作、创造，用黏土雕塑，明知自己的作品没有未来，眼看它一天之内被毁，同时清楚地知道，从根本上说，这并不比建造几个世纪的工程更重要——这正是荒谬思想所认可的艰难智慧。", en: "To work and create 'for nothing', to sculpt in clay, to know that one's creation has no future, to see one's work destroyed in a day, while being aware that fundamentally, this has no more importance than building for centuries - this is the difficult wisdom that absurd thought sanctions.", hant: "為了「無」而工作、創造，用黏土雕塑，明知自己的作品沒有未來，眼看它一天之內被毀，同時清楚地知道，從根本上說，這並不比建造幾個世紀的工程更重要——這正是荒謬思想所認可的艱難智慧。", source: "加缪《西西弗斯神话》"},
+    {zh: "我真正需要的，是弄清我必须做什么，而不是我必须知道什么，除非知识必须先于每一个行动。关键是找到一个目的，看清上帝究竟要我做什么；最要紧的，是找到一个对我而言为真的真理，找到那个我愿意为之生、为之死的观念。", en: "What I really need is to get clear about what I must do, not what I must know, except insofar as knowledge must precede every act. What matters is to find a purpose, to see what it really is that God wills that I shall do; the crucial thing is to find a truth which is truth for me, to find the idea for which I am willing to live and die.", hant: "我真正需要的，是弄清我必須做什麼，而不是我必須知道什麼，除非知識必須先於每一個行動。關鍵是找到一個目的，看清上帝究竟要我做什麼；最要緊的，是找到一個對我而言為真的真理，找到那個我願意為之生、為之死的觀念。", source: "克尔凯郭尔《日记》"},
+    {zh: "真正意义上的教师，是一个学习者。教导开始于你——教师——向学习者学习，把自己放在他的位置上，以便理解他所理解的，以及他理解的方式。", en: "To be a teacher in the right sense is to be a learner. Instruction begins when you, the teacher, learn from the learner, put yourself in his place so that you may understand what he understands and the way he understands it.", hant: "真正意義上的教師，是一個學習者。教導開始於你——教師——向學習者學習，把自己放在他的位置上，以便理解他所理解的，以及他理解的方式。", source: "克尔凯郭尔《观点》"},
+    {zh: "一个人受苦越多，我相信，他对喜剧的感受就越敏锐。唯有通过最深的苦难，人才能获得运用喜剧的真正权威——一种凭一句话、如魔法般把人这个理性的生灵变成漫画的权威。", en: "The more one suffers, the more, I believe, has one a sense for the comic. It is only by the deepest suffering that one acquires true authority in the use of the comic, an authority which by one word transforms as by magic the reasonable creature one calls man into a caricature.", hant: "一個人受苦越多，我相信，他對喜劇的感受就越敏銳。唯有通過最深的苦難，人才能獲得運用喜劇的真正權威——一種憑一句話、如魔法般把人這個理性的生靈變成漫畫的權威。", source: "克尔凯郭尔《人生道路诸阶段》"},
+    {zh: "没有艺术，我们就只剩下前景，完全活在那种视角的魔咒里——它让最近、最庸俗的东西看起来仿佛广大无比，仿佛就是现实本身。", en: "Without art we would be nothing but foreground and live entirely in the spell of that perspective which makes what is closest at hand and most vulgar appear as if it were vast, and reality itself.", hant: "沒有藝術，我們就只剩下前景，完全活在那種視角的魔咒裡——它讓最近、最庸俗的東西看起來彷彿廣大無比，彷彿就是現實本身。", source: "尼采《快乐的科学》"},
+    {zh: "任何超越另一秩序的秩序，只能以无限微小的形式进入其中。", en: "Every order which transcends another can only be introduced into it under the form of something infinitely small.", hant: "任何超越另一秩序的秩序，只能以無限微小的形式進入其中。", source: "薇依《重负与神恩》"},
+    {zh: "存在者对我还不够神圣。愿我永不玷污任何东西，哪怕我自己完全化作污泥。甚至在思想里也不要玷污。哪怕在最糟糕的时刻，我也不会毁掉一尊希腊雕像或一幅乔托的壁画。那么为何要毁掉别的东西？比如说，为何要毁掉一个人生命中的一个瞬间——那个本可以是幸福的瞬间？", en: "Beings are not sacred enough to me. May I never sully anything, even though I be utterly transformed into mud. To sully nothing, even in thought. Even in my worst moments I would not destroy a Greek statue or a fresco by Giotto. Why anything else then? Why, for example, a moment in the life of a human being who could have been happy for that moment.", hant: "存在者對我還不夠神聖。願我永不玷污任何東西，哪怕我自己完全化作污泥。甚至在思想裡也不要玷污。哪怕在最糟糕的時刻，我也不會毀掉一尊希臘雕像或一幅喬託的壁畫。那麼為何要毀掉別的東西？比如說，為何要毀掉一個人生命中的一個瞬間——那個本可以是幸福的瞬間？", source: "薇依《重负与神恩》"},
+    {zh: "没有什么命运，是不能以蔑视来克服的。", en: "There is no fate that cannot be surmounted by scorn.", hant: "沒有什麼命運，是不能以蔑視來克服的。", source: "加缪《西西弗斯神话》"},
+    {zh: "科学是死去观念的墓地，尽管生命可能从中诞生。", en: "Science is a cemetery of dead ideas, even though life may issue from them.", hant: "科學是死去觀念的墓地，儘管生命可能從中誕生。", source: "乌纳穆诺《生命的悲剧意识》"},
+    {zh: "基本词“我—你”只能用一个人的整个存在来说出。把自己凝聚、融合为一个完整的存在，既不能单靠我完成，也不能没有我而完成。我需要一个“你”才能成为我；成为我时，我说出“你”。", en: "The basic word I-Thou can be spoken only with one's whole being. The concentration and fusion into a whole being can never be accomplished by me, can never be accomplished without me. I require a Thou to become; becoming I, I say Thou.", hant: "基本詞「我—你」只能用一個人的整個存在來說出。把自己凝聚、融合為一個完整的存在，既不能單靠我完成，也不能沒有我而完成。我需要一個「你」才能成為我；成為我時，我說出「你」。", source: "马丁·布伯《我与你》"},
+    {zh: "哦，爱不是来让我们幸福的。我相信，它存在，是为了让我们看见自己能承受多少。", en: "Oh, love isn't there to make us happy. I believe it exists to show us how much we can endure.", hant: "哦，愛不是來讓我們幸福的。我相信，它存在，是為了讓我們看見自己能承受多少。", source: "黑塞《彼得·卡门青德》"},
+    {zh: "太初有神话。上帝在寻求自我表达时，把印度人、希腊人和德国人的灵魂赋予诗的形态，并且至今仍每天把诗注入每个孩子的灵魂。", en: "In the beginning was the myth. God, in his search for self-expression, invested the souls of Hindus, Greeks, and Germans with poetic shapes and continues to invest each child's soul with poetry every day.", hant: "太初有神話。上帝在尋求自我表達時，把印度人、希臘人和德國人的靈魂賦予詩的形態，並且至今仍每天把詩注入每個孩子的靈魂。", source: "黑塞《彼得·卡门青德》"},
+    {zh: "一个念头击中了我：我平生第一次看见了那被众多诗人唱成歌、被众多思想家宣称为最终智慧的真理。这真理是——爱是人所能向往的最终、最高的目标。", en: "A thought transfixed me: for the first time in my life I saw the truth as it is set into song by so many poets, proclaimed as the final wisdom by so many thinkers. The truth — that love is the ultimate and the highest goal to which man can aspire.", hant: "一個念頭擊中了我：我平生第一次看見了那被眾多詩人唱成歌、被眾多思想家宣稱為最終智慧的真理。這真理是——愛是人所能嚮往的最終、最高的目標。", source: "维克多·弗兰克尔《活出意义来》"},
+    {zh: "我们更容易被那个永远微笑的人弄得沮丧，而不是被那个诚实地悲伤的人。如果我们坦然、自由地承认自己的沮丧，身边的人从中得到的，将是一种自由的体验，而不是沮丧本身。", en: "We are more apt to feel depressed by the perpetually smiling individual than the one who is honestly sad. If we admit our depression openly and freely, those around us get from it an experience of freedom rather than the depression itself.", hant: "我們更容易被那個永遠微笑的人弄得沮喪，而不是被那個誠實地悲傷的人。如果我們坦然、自由地承認自己的沮喪，身邊的人從中得到的，將是一種自由的體驗，而不是沮喪本身。", source: "罗洛·梅"},
+    {zh: "道德勇气是纠正错误；创造性勇气则相反，是发现新的形式、新的象征、新的模式——一个新的社会可以在其上建立。", en: "Whereas moral courage is the righting of wrongs, creative courage, in contrast, is the discovering of new forms, new symbols, new patterns on which a new society can be built.", hant: "道德勇氣是糾正錯誤；創造性勇氣則相反，是發現新的形式、新的象徵、新的模式——一個新的社會可以在其上建立。", source: "罗洛·梅《创造的勇气》"},
 ];
 
 // ========== 出处（人物 / 作品）英译 ==========
 // 英文模式下，语录下方的出处也显示英文；没有对应译名的沿用中文原文。
 // 双语模式显示“中文 · English”。
 const sourceTranslations = {
+    "克尔凯郭尔《人生道路诸阶段》": "Søren Kierkegaard, Stages on Life's Way",
+    "克尔凯郭尔《观点》": "Søren Kierkegaard, The Point of View for My Work as an Author",
+    "克尔凯郭尔《田野的百合与空中的飞鸟》": "Søren Kierkegaard, The Lily of the Field and the Bird of the Air",
     "康德《世界公民观点之下的普遍历史观念》": "Immanuel Kant, Idea for a Universal History with a Cosmopolitan Purpose",
     "马丁·布伯《权力与爱》": "Martin Buber, Power and Love",
     "罗洛·梅《心理学与人的困境》": "Rollo May, Psychology and the Human Dilemma",
@@ -1024,6 +1048,9 @@ const sourceTranslations = {
 // ========== 出处（人物 / 作品）繁体 ==========
 // 繁體模式下，语录下方的出处也显示繁體；没有对应译名的沿用原文。
 const sourceHantTranslations = {
+    "克尔凯郭尔《人生道路诸阶段》": "克爾凱郭爾《人生道路諸階段》",
+    "克尔凯郭尔《观点》": "克爾凱郭爾《觀點》",
+    "克尔凯郭尔《田野的百合与空中的飞鸟》": "克爾凱郭爾《田野的百合與空中的飛鳥》",
     "康德《世界公民观点之下的普遍历史观念》": "康德《世界公民觀點之下的普遍歷史觀念》",
     "马丁·布伯《权力与爱》": "馬丁·布伯《權力與愛》",
     "罗洛·梅《心理学与人的困境》": "羅洛·梅《心理學與人的困境》",
