@@ -896,12 +896,39 @@ const bilingualContent = [
     {zh: "我相信，一个世界是有可能实现的：在那里，人即使拥有的很少，也可以成为很多；在那里，存在的主导动机不是消费；在那里，“人”是目的，是最初也是最后；在那里，人能找到赋予自己生命目的的方法，也能找到自由而无幻觉地生活的力量。", en: "I believe in the possible realization of a world in which man can be much, even if he has little; a world in which the dominant motivation of existence is not consumption; a world in which \"man\" is the end, first and last; a world in which man can find the way of giving a purpose to his life as well as the strength to live free and without illusions.", hant: "我相信，一個世界是有可能實現的：在那裡，人即使擁有的很少，也可以成為很多；在那裡，存在的主導動機不是消費；在那裡，「人」是目的，是最初也是最後；在那裡，人能找到賦予自己生命目的的方法，也能找到自由而無幻覺地生活的力量。", source: "弗洛姆"},
     {zh: "除非一个人本来也可以说“不”，否则他的“是”就没有意义。", en: "There is no meaningful \"yes\" unless the individual could also have said \"no.\"", hant: "除非一個人本來也可以說「不」，否則他的「是」就沒有意義。", source: "罗洛·梅"},
     {zh: "温柔的体验源于这样一个事实：两个人——如所有个体一样，渴望克服我们因身为个体而注定要继承的分离与孤立——能够参与一种关系，在那一刻，它不再是两个孤立自我的关系，而是一种结合。", en: "The experience of tenderness emerges from the fact that the two persons, longing, as all individuals do, to overcome the separateness and isolation to which we are all heir because we are individuals, can participate in a relationship that, for the moment, is not of two isolated selves but a union.", hant: "溫柔的體驗源於這樣一個事實：兩個人——如所有個體一樣，渴望克服我們因身為個體而註定要繼承的分離與孤立——能夠參與一種關係，在那一刻，它不再是兩個孤立自我的關係，而是一種結合。", source: "罗洛·梅《爱与意志》"},
+    // ---- 2026-12-31 上新：存在主义 / 生存哲学（20 句，简 / 繁 / 英）----
+    {zh: "如今，应许实现，使他得到解脱；但不久，他又被派去守望期待；然后他再次得到解脱，但只要他还有未来，他的服役就还没有结束。", en: "Now comes the fulfillment and relieves him, but soon he is again placed on reconnaissance for expectancy; then he is again relieved, but as long as there is any future for him, he has not yet finished his service.", hant: "如今，應許實現，使他得到解脫；但不久，他又被派去守望期待；然後他再次得到解脫，但只要他還有未來，他的服役就還沒有結束。", source: "克尔凯郭尔《十八篇造就讲道》"},
+    {zh: "尽一切力量避开忧郁。它对侍奉上帝的伤害，比罪还要大。", en: "Avoid melancholy with all your might. It hurts the service of God more than sin.", hant: "盡一切力量避開憂鬱。它對侍奉上帝的傷害，比罪還要大。", source: "马丁·布伯《为了天国》"},
+    {zh: "人身上的存在性分裂本是难以承受的，若不是人能在自身之内、以及与外在的自然世界和人类世界之间，建立起一种统一感。", en: "The existential split in man would be unbearable could he not establish a sense of unity within himself and with the natural and human world outside.", hant: "人身上的存在性分裂本是難以承受的，若不是人能在自身之內、以及與外在的自然世界和人類世界之間，建立起一種統一感。", source: "弗洛姆《人类破坏性的剖析》"},
+    {zh: "蒙田放在人类存在核心的，不是自满的理解，而是一种对自身感到惊异的意识。", en: "Montaigne [puts] not self-satisfied understanding but a consciousness astonished at itself at the core of human existence.", hant: "蒙田放在人類存在核心的，不是自滿的理解，而是一種對自身感到驚異的意識。", source: "梅洛-庞蒂《符号》"},
+    {zh: "没有美、爱或危险，活着几乎是容易的。", en: "Without beauty, love, or danger it would be almost easy to live.", hant: "沒有美、愛或危險，活著幾乎是容易的。", source: "加缪《评〈恶心〉》"},
+    {zh: "在那日常的努力中，理智与激情交融、彼此愉悦，荒谬的人发现了一种纪律，它将构成他最伟大的力量。", en: "In that daily effort in which intelligence and passion mingle and delight each other, the absurd man discovers a discipline that will make up the greatest of his strengths.", hant: "在那日常的努力中，理智與激情交融、彼此愉悅，荒謬的人發現了一種紀律，它將構成他最偉大的力量。", source: "加缪《西西弗斯神话》"},
+    {zh: "于是我们明白，反抗不能没有一种奇异的爱。那些在上帝或历史中找不到安息的人，注定要为那些像他们一样无法活下去的人而活；事实上，是为受屈辱的人而活。", en: "Then we understand that rebellion cannot exist without a strange form of love. Those who find no rest in God or in history are condemned to live for those who, like themselves, cannot live; in fact, for the humiliated.", hant: "於是我們明白，反抗不能沒有一種奇異的愛。那些在上帝或歷史中找不到安息的人，註定要為那些像他們一樣無法活下去的人而活；事實上，是為受屈辱的人而活。", source: "加缪《反抗者》"},
+    {zh: "今天和以往一样，人分为两类：奴隶和自由人。谁若不能把一天的三分之二留给自己，谁就是奴隶，无论他是什么人：政治家、商人、官员，还是学者。", en: "Today as always, men fall into two groups: slaves and free men. Whoever does not have two-thirds of his day for himself, is a slave, whatever he may be: a statesman, a businessman, an official, or a scholar.", hant: "今天和以往一樣，人分為兩類：奴隸和自由人。誰若不能把一天的三分之二留給自己，誰就是奴隸，無論他是什麼人：政治家、商人、官員，還是學者。", source: "尼采《人性的，太人性的》"},
+    {zh: "爱中总有一些疯狂。但疯狂中也总有一些理性。", en: "There is always some madness in love. But there is also always some reason in madness.", hant: "愛中總有一些瘋狂。但瘋狂中也總有一些理性。", source: "尼采《查拉图斯特拉如是说》"},
+    {zh: "艺术是这生命中至高无上的任务，也是真正形而上的活动。", en: "Art is the supreme task and the truly metaphysical activity in this life.", hant: "藝術是這生命中至高無上的任務，也是真正形而上的活動。", source: "尼采《悲剧的诞生》"},
+    {zh: "总之，无论有理、无理，还是违背理性，我都决心不死。", en: "In a word, be it with reason or without reason or against reason, I am resolved not to die.", hant: "總之，無論有理、無理，還是違背理性，我都決心不死。", source: "乌纳穆诺《生命的悲剧意识》"},
+    {zh: "无论一个人还是一个民族，没有某种更高的观念，都无法存在。", en: "Neither a person nor a nation can exist without some higher idea.", hant: "無論一個人還是一個民族，沒有某種更高的觀念，都無法存在。", source: "陀思妥耶夫斯基《作家日记》"},
+    {zh: "因为人是为幸福而造的，任何完全幸福的人都有权对自己说：“我正在地上遵行上帝的旨意。”", en: "For men are made for happiness, and anyone who is completely happy has a right to say to himself, 'I am doing God's will on earth.'", hant: "因為人是為幸福而造的，任何完全幸福的人都有權對自己說：「我正在地上遵行上帝的旨意。」", source: "陀思妥耶夫斯基《卡拉马佐夫兄弟》"},
+    {zh: "最重要的是像爱自己一样爱他人，这就是最要紧的，这就是一切；再不需要别的了——你会立刻发现如何把一切都安排好。", en: "The chief thing is to love others like yourself, that's the chief thing, and that's everything; nothing else is wanted — you will find out at once how to arrange it all.", hant: "最重要的是像愛自己一樣愛他人，這就是最要緊的，這就是一切；再不需要別的了——你會立刻發現如何把一切都安排好。", source: "陀思妥耶夫斯基《荒唐人的梦》"},
+    {zh: "创造力源于自发性与限制之间的张力，后者（如河岸）迫使自发性进入各种形式，而这些形式对艺术作品或诗歌至关重要。", en: "Creativity arises out of the tension between spontaneity and limitations, the latter (like the river banks) forcing the spontaneity into the various forms which are essential to the work of art or poem.", hant: "創造力源於自發性與限制之間的張力，後者（如河岸）迫使自發性進入各種形式，而這些形式對藝術作品或詩歌至關重要。", source: "罗洛·梅《创造的勇气》"},
+    {zh: "自我在其生长的边缘，由榜样、形式、隐喻、神话以及一切其他心理内容构成，它们为自我的创造指明方向。这是一个持续不断的过程。", en: "The self is made up, on its growing edge, of the models, forms, metaphors, myths, and all other kinds of psychic content which give it direction in its self-creation. This is a process that goes on continuously.", hant: "自我在其生長的邊緣，由榜樣、形式、隱喻、神話以及一切其他心理內容構成，它們為自我的創造指明方向。這是一個持續不斷的過程。", source: "罗洛·梅《创造的勇气》"},
+    {zh: "只有我们真正活出来的观念，才有任何价值。", en: "Only the ideas that we actually live are of any value.", hant: "只有我們真正活出來的觀念，才有任何價值。", source: "黑塞《德米安》"},
+    {zh: "在吸气与呼气的交替中，在天与地之间，在阴与阳之间，神圣永远在被创造。", en: "In the alternation between inhaling and exhaling, between heaven and earth, between Yin and Yang, holiness is forever being created.", hant: "在吸氣與呼氣的交替中，在天與地之間，在陰與陽之間，神聖永遠在被創造。", source: "黑塞《玻璃球游戏》"},
+    {zh: "人需要的是沉默与温暖；他得到的却是一片冰冷的喧嚣。", en: "What man needs is silence and warmth; what he is given is an icy pandemonium.", hant: "人需要的是沉默與溫暖；他得到的卻是一片冰冷的喧囂。", source: "薇依《人的位格》"},
+    {zh: "我相信，爱是打开人的“成长”之门的主要钥匙。爱，以及与自身之外的某人或某物结合——这种结合使人能与他人建立关系、感到与他人合一，同时不限制自己的完整感与独立性。", en: "I believe that love is the main key to open the doors to the \"growth\" of man. Love and union with someone or something outside of oneself, union that allows one to put oneself into relationship with others, to feel one with others, without limiting the sense of integrity and independence.", hant: "我相信，愛是打開人的「成長」之門的主要鑰匙。愛，以及與自身之外的某人或某物結合——這種結合使人能與他人建立關係、感到與他人合一，同時不限制自己的完整感與獨立性。", source: "弗洛姆"},
 ];
 
 // ========== 出处（人物 / 作品）英译 ==========
 // 英文模式下，语录下方的出处也显示英文；没有对应译名的沿用中文原文。
 // 双语模式显示“中文 · English”。
 const sourceTranslations = {
+    "马丁·布伯《为了天国》": "Martin Buber, For the Sake of Heaven",
+    "弗洛姆《人类破坏性的剖析》": "Erich Fromm, The Anatomy of Human Destructiveness",
+    "梅洛-庞蒂《符号》": "Maurice Merleau-Ponty, Signs",
+    "加缪《评〈恶心〉》": "Albert Camus, Review of Nausea",
+    "尼采《悲剧的诞生》": "Friedrich Nietzsche, The Birth of Tragedy",
+    "陀思妥耶夫斯基《作家日记》": "Fyodor Dostoevsky, A Writer's Diary",
     "加缪《艺术家和他的时代》": "Albert Camus, The Artist and His Time",
     "尼采《人性的，太人性的》": "Friedrich Nietzsche, Human, All Too Human",
     "克尔凯郭尔《人生道路诸阶段》": "Søren Kierkegaard, Stages on Life's Way",
@@ -1071,6 +1098,12 @@ const sourceTranslations = {
 // ========== 出处（人物 / 作品）繁体 ==========
 // 繁體模式下，语录下方的出处也显示繁體；没有对应译名的沿用原文。
 const sourceHantTranslations = {
+    "马丁·布伯《为了天国》": "馬丁·布伯《為了天國》",
+    "弗洛姆《人类破坏性的剖析》": "弗洛姆《人類破壞性的剖析》",
+    "梅洛-庞蒂《符号》": "梅洛-龐蒂《符號》",
+    "加缪《评〈恶心〉》": "加繆《評〈噁心〉》",
+    "尼采《悲剧的诞生》": "尼采《悲劇的誕生》",
+    "陀思妥耶夫斯基《作家日记》": "陀思妥耶夫斯基《作家日記》",
     "加缪《艺术家和他的时代》": "加繆《藝術家和他的時代》",
     "尼采《人性的，太人性的》": "尼采《人性的，太人性的》",
     "克尔凯郭尔《人生道路诸阶段》": "克爾凱郭爾《人生道路諸階段》",
